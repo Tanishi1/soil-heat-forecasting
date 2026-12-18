@@ -1,0 +1,65 @@
+{
+  "cached_benchmark_status": "ok",
+  "cached_benchmark_A": 776.3025760650635,
+  "cached_benchmark_numerical_calls": 0,
+  "cache_key_binds_source_or_model": false,
+  "typed_solver_failure_becomes": "out_of_scope_wet",
+  "new_job_save": false,
+  "new_job_has_journal": false,
+  "returned_environment_provenance": false,
+  "unverified_displayed_as_safe": true,
+  "real_forecast": {
+    "model": "GRUr_V4",
+    "backend": "torch",
+    "depths": 5,
+    "horizon": 72,
+    "history_plus_future": 240,
+    "stations": 39
+  },
+  "real_short_physical_smoke": {
+    "status": "ok",
+    "peak_C": 20.874555215605216,
+    "runtime_s": 1.9
+  },
+  "http": {
+    "/": {
+      "status": 200,
+      "bytes": 900800
+    },
+    "/api/health": {
+      "status": 200,
+      "bytes": 285
+    },
+    "/api/stations": {
+      "status": 200,
+      "bytes": 847
+    },
+    "/api/results": {
+      "status": 200,
+      "bytes": 21766
+    },
+    "cached_assessment": {
+      "state": "done",
+      "I_star_A": 776.3025760650635
+    }
+  },
+  "reviewed_pr_head": "c01632b27457b5f89cc9e91bb51f208b19eb870e",
+  "backend_checkpoint": "9eef56c615db7a83834db368c9407d9e84ae9590",
+  "scope": "Isolated PR adapter smoke/probe tests; no fresh full72h rating, no browser visual test, no NumPy parity validation.",
+  "actual_ui_checkout_http_smoke": {
+    "health": {
+      "status": "ok",
+      "backend": "torch",
+      "commit": "c01632b",
+      "design_id": "consolidated_design_20261218_v1",
+      "default_model": "GRUr_V4",
+      "scope": "SoilSens targets hot and dry soil conditions. Wet soil outside the measured Darmstadt sand curve is refused on purpose and is future scope."
+    },
+    "forecast_model": "GRUr_V4",
+    "forecast_depths": 5,
+    "forecast_horizon": 72,
+    "cached_rating_A": 776.3025760650635,
+    "cached_state": "done",
+    "source": "Actual CLI server launched from complete UI checkout; no 72h recomputation"
+  }
+}

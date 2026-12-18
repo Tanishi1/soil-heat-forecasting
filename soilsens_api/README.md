@@ -1,3 +1,5 @@
+> Review status: smoke tests pass, but engineering-use blockers remain. See [REVIEW.md](REVIEW.md) and [test results](review_smoke_results.json). This integration is isolated on branch `UI`; the research correction branch and main are unchanged.
+
 # SoilSens: website ↔ back end connection
 
 This folder connects the SoilSens website (front end) to the repository's Python code (back end).
