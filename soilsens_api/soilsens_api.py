@@ -227,14 +227,24 @@ class Jobs:
 
 
 def make_handler(site, jobs):
+    # Finish cold imports before announcing/listening: browser discovery must be cheap.
+    from soilsens.src.assessment import design_manifest
+    manifest = design_manifest()
+    health = dict(status='ok', backend=BACKEND, commit=git_commit(),
+                  design_id=manifest['design_id'], default_model=manifest['default_forecast'], scope=SCOPE)
+
     class H(BaseHTTPRequestHandler):
         def log_message(self, fmt, *a): sys.stderr.write('[api] ' + fmt % a + '\n')
 
         def _send(self, code, body, ctype='application/json'):
             data = body if isinstance(body, bytes) else json.dumps(_clean(body)).encode()
-            self.send_response(code); self.send_header('Content-Type', ctype)
-            self.send_header('Access-Control-Allow-Origin', '*'); self.send_header('Access-Control-Allow-Headers', 'Content-Type')
-            self.send_header('Content-Length', str(len(data))); self.end_headers(); self.wfile.write(data)
+            try:
+                self.send_response(code); self.send_header('Content-Type', ctype)
+                self.send_header('Access-Control-Allow-Origin', '*'); self.send_header('Access-Control-Allow-Headers', 'Content-Type')
+                self.send_header('Content-Length', str(len(data))); self.end_headers(); self.wfile.write(data)
+            except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
+                # The browser may cancel discovery or navigate away mid-response.
+                return
 
         def do_OPTIONS(self): self._send(204, b'', 'text/plain')
 
@@ -244,10 +254,7 @@ def make_handler(site, jobs):
                 if u.path in ('/', '/index.html'):
                     return self._send(200, Path(site).read_bytes(), 'text/html; charset=utf-8')
                 if u.path == '/api/health':
-                    from soilsens.src.assessment import design_manifest
-                    m = design_manifest()
-                    return self._send(200, dict(status='ok', backend=BACKEND, commit=git_commit(), design_id=m['design_id'],
-                                                default_model=m['default_forecast'], scope=SCOPE))
+                    return self._send(200, health)
                 if u.path == '/api/design':
                     from soilsens.src.assessment import design_manifest
                     return self._send(200, design_manifest())
