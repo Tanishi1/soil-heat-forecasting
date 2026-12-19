@@ -1,0 +1,6308 @@
+[
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\fetch_pge.py",
+    "numeric_literals": 4,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\inspect_workbook.py",
+    "numeric_literals": 5,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\pge_links.py",
+    "numeric_literals": 0,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\fetch_oa_pdfs.py",
+    "numeric_literals": 4,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\fetch_alt_copies.py",
+    "numeric_literals": 7,
+    "functions": [
+      {
+        "name": "get",
+        "line": 4,
+        "defaults": [
+          "None",
+          "'papers'"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\extract_papers.py",
+    "numeric_literals": 3,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\render_figs.py",
+    "numeric_literals": 8,
+    "functions": [
+      {
+        "name": "find_pages",
+        "line": 4,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\read_greenbook_pages.py",
+    "numeric_literals": 10,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\locate_oa.py",
+    "numeric_literals": 4,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\open_user_zip.py",
+    "numeric_literals": 7,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\audit_workbook.py",
+    "numeric_literals": 23,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\grep_greenbook.py",
+    "numeric_literals": 16,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\fetch_sources.py",
+    "numeric_literals": 7,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\bates_page_index.py",
+    "numeric_literals": 1,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\extract_bates.py",
+    "numeric_literals": 1,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\extract_pge_eds.py",
+    "numeric_literals": 1,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\render_darmstadt_fig11.py",
+    "numeric_literals": 8,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\render_bracale_tables.py",
+    "numeric_literals": 8,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\fetch_bates.py",
+    "numeric_literals": 1,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\56b_forecast_tail.py",
+    "numeric_literals": 16,
+    "functions": [
+      {
+        "name": "say",
+        "line": 14,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "cluster_bootstrap",
+        "line": 18,
+        "defaults": [
+          "2000",
+          "42"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\pilotA_estimator.py",
+    "numeric_literals": 49,
+    "functions": [
+      {
+        "name": "getwin",
+        "line": 9,
+        "defaults": []
+      },
+      {
+        "name": "fit_window",
+        "line": 18,
+        "defaults": [
+          "SC_BASE",
+          "6"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\55_forecast_verification.py",
+    "numeric_literals": 164,
+    "functions": [
+      {
+        "name": "say",
+        "line": 8,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "check",
+        "line": 9,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "run",
+        "line": 15,
+        "defaults": [
+          "False"
+        ]
+      },
+      {
+        "name": "exact",
+        "line": 54,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\heatsolver.py",
+    "numeric_literals": 57,
+    "functions": [
+      {
+        "name": "_cn",
+        "line": 7,
+        "defaults": []
+      },
+      {
+        "name": "make_grid",
+        "line": 33,
+        "defaults": [
+          "0.05",
+          "1.0",
+          "38"
+        ]
+      },
+      {
+        "name": "init_profile",
+        "line": 36,
+        "defaults": []
+      },
+      {
+        "name": "simulate",
+        "line": 39,
+        "defaults": [
+          "3600.0"
+        ]
+      },
+      {
+        "name": "sample",
+        "line": 43,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\forecastlib.py",
+    "numeric_literals": 93,
+    "functions": [
+      {
+        "name": "load_station",
+        "line": 10,
+        "defaults": []
+      },
+      {
+        "name": "daily",
+        "line": 17,
+        "defaults": [
+          "20"
+        ]
+      },
+      {
+        "name": "doy_stat",
+        "line": 20,
+        "defaults": [
+          "7",
+          "DEVYEARS"
+        ]
+      },
+      {
+        "name": "detect_spells",
+        "line": 41,
+        "defaults": []
+      },
+      {
+        "name": "last_valid",
+        "line": 54,
+        "defaults": [
+          "3"
+        ]
+      },
+      {
+        "name": "validity",
+        "line": 57,
+        "defaults": []
+      },
+      {
+        "name": "f_persistence",
+        "line": 68,
+        "defaults": []
+      },
+      {
+        "name": "f_clim_anomaly",
+        "line": 71,
+        "defaults": []
+      },
+      {
+        "name": "boundary_forecast",
+        "line": 79,
+        "defaults": [
+          "168"
+        ]
+      },
+      {
+        "name": "conduction_forecast",
+        "line": 91,
+        "defaults": [
+          "None",
+          "None"
+        ]
+      },
+      {
+        "name": "fit_alpha_past",
+        "line": 99,
+        "defaults": []
+      },
+      {
+        "name": "forecast_all",
+        "line": 108,
+        "defaults": [
+          "False"
+        ]
+      },
+      {
+        "name": "development_alphas",
+        "line": 121,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 33,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\54_forecast_inventory.py",
+    "numeric_literals": 33,
+    "functions": [
+      {
+        "name": "say",
+        "line": 36,
+        "defaults": [
+          "''"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\57_forecast_figure.py",
+    "numeric_literals": 126,
+    "functions": [
+      {
+        "name": "pick_event",
+        "line": 35,
+        "defaults": []
+      },
+      {
+        "name": "get_traces",
+        "line": 52,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\56_forecast_scores.py",
+    "numeric_literals": 36,
+    "functions": [
+      {
+        "name": "mae",
+        "line": 36,
+        "defaults": []
+      },
+      {
+        "name": "bias",
+        "line": 39,
+        "defaults": []
+      },
+      {
+        "name": "cluster_bootstrap",
+        "line": 118,
+        "defaults": [
+          "2000",
+          "42"
+        ]
+      },
+      {
+        "name": "say",
+        "line": 134,
+        "defaults": [
+          "''"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\supporting_physics\\layeredsolver.py",
+    "numeric_literals": 61,
+    "functions": [
+      {
+        "name": "element_properties",
+        "line": 9,
+        "defaults": []
+      },
+      {
+        "name": "_cn_layered",
+        "line": 23,
+        "defaults": []
+      },
+      {
+        "name": "simulate_layered",
+        "line": 49,
+        "defaults": [
+          "3600.0"
+        ]
+      },
+      {
+        "name": "element_fluxes",
+        "line": 54,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\supporting_physics\\pilotA_estimator.py",
+    "numeric_literals": 49,
+    "functions": [
+      {
+        "name": "getwin",
+        "line": 9,
+        "defaults": []
+      },
+      {
+        "name": "fit_window",
+        "line": 18,
+        "defaults": [
+          "SC_BASE",
+          "6"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\53_ident_diag_extra.py",
+    "numeric_literals": 8,
+    "functions": [
+      {
+        "name": "say",
+        "line": 9,
+        "defaults": [
+          "''"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\52_ident_diagnostic.py",
+    "numeric_literals": 155,
+    "functions": [
+      {
+        "name": "say",
+        "line": 12,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "interior",
+        "line": 26,
+        "defaults": [
+          "True"
+        ]
+      },
+      {
+        "name": "ident_c",
+        "line": 29,
+        "defaults": [
+          "0.6",
+          "'interval'"
+        ]
+      },
+      {
+        "name": "load_hourly",
+        "line": 42,
+        "defaults": []
+      },
+      {
+        "name": "cboot",
+        "line": 60,
+        "defaults": [
+          "'d'",
+          "1000"
+        ]
+      },
+      {
+        "name": "contrast",
+        "line": 69,
+        "defaults": [
+          "'d'"
+        ]
+      },
+      {
+        "name": "trimmed",
+        "line": 120,
+        "defaults": []
+      },
+      {
+        "name": "hl",
+        "line": 122,
+        "defaults": []
+      },
+      {
+        "name": "cmp",
+        "line": 78,
+        "defaults": [
+          "'{:.2f}'"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\51_layered_extra_stats.py",
+    "numeric_literals": 8,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\50_observed_selection_checks.py",
+    "numeric_literals": 24,
+    "functions": [
+      {
+        "name": "cb",
+        "line": 7,
+        "defaults": [
+          "2000"
+        ]
+      },
+      {
+        "name": "ct",
+        "line": 16,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\49_layered_analysis.py",
+    "numeric_literals": 75,
+    "functions": [
+      {
+        "name": "cboot_contrast",
+        "line": 11,
+        "defaults": [
+          "2000"
+        ]
+      },
+      {
+        "name": "contrast",
+        "line": 20,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\48_layered_verification.py",
+    "numeric_literals": 220,
+    "functions": [
+      {
+        "name": "say",
+        "line": 11,
+        "defaults": []
+      },
+      {
+        "name": "check",
+        "line": 12,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "fit_amp_phase",
+        "line": 16,
+        "defaults": []
+      },
+      {
+        "name": "phase_err_h",
+        "line": 18,
+        "defaults": []
+      },
+      {
+        "name": "two_layer_exact",
+        "line": 20,
+        "defaults": []
+      },
+      {
+        "name": "run_periodic",
+        "line": 33,
+        "defaults": [
+          "14",
+          "8.0"
+        ]
+      },
+      {
+        "name": "exact_profile",
+        "line": 89,
+        "defaults": []
+      },
+      {
+        "name": "err_measure",
+        "line": 96,
+        "defaults": []
+      },
+      {
+        "name": "phi",
+        "line": 28,
+        "defaults": []
+      },
+      {
+        "name": "dphi",
+        "line": 30,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\46_layered_diagnostic.py",
+    "numeric_literals": 91,
+    "functions": [
+      {
+        "name": "load_hourly",
+        "line": 28,
+        "defaults": []
+      },
+      {
+        "name": "S_col",
+        "line": 36,
+        "defaults": []
+      },
+      {
+        "name": "fixed_col",
+        "line": 39,
+        "defaults": []
+      },
+      {
+        "name": "columns_for",
+        "line": 43,
+        "defaults": []
+      },
+      {
+        "name": "generate",
+        "line": 51,
+        "defaults": []
+      },
+      {
+        "name": "spec",
+        "line": 57,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\45_frozen_columns.py",
+    "numeric_literals": 109,
+    "functions": [
+      {
+        "name": "key",
+        "line": 11,
+        "defaults": []
+      },
+      {
+        "name": "hourly",
+        "line": 14,
+        "defaults": []
+      },
+      {
+        "name": "kJ",
+        "line": 20,
+        "defaults": []
+      },
+      {
+        "name": "layer_prop",
+        "line": 32,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\17_multistation_pilot.py",
+    "numeric_literals": 151,
+    "functions": [
+      {
+        "name": "sim",
+        "line": 45,
+        "defaults": []
+      },
+      {
+        "name": "build",
+        "line": 65,
+        "defaults": [
+          "(2019, 2020, 2021)"
+        ]
+      },
+      {
+        "name": "means",
+        "line": 92,
+        "defaults": []
+      },
+      {
+        "name": "seg_pred",
+        "line": 95,
+        "defaults": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      {
+        "name": "fit_shared",
+        "line": 99,
+        "defaults": [
+          "None",
+          "0.0",
+          "0.0"
+        ]
+      },
+      {
+        "name": "fit_intercept",
+        "line": 118,
+        "defaults": []
+      },
+      {
+        "name": "seg_errors",
+        "line": 122,
+        "defaults": []
+      },
+      {
+        "name": "unpack",
+        "line": 103,
+        "defaults": []
+      },
+      {
+        "name": "res",
+        "line": 105,
+        "defaults": []
+      },
+      {
+        "name": "res",
+        "line": 119,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\14_contrast_audit.py",
+    "numeric_literals": 75,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\12_four_model_rerun.py",
+    "numeric_literals": 205,
+    "functions": [
+      {
+        "name": "sim",
+        "line": 43,
+        "defaults": []
+      },
+      {
+        "name": "alpha_series",
+        "line": 66,
+        "defaults": []
+      },
+      {
+        "name": "predict",
+        "line": 70,
+        "defaults": []
+      },
+      {
+        "name": "ep_mse",
+        "line": 77,
+        "defaults": []
+      },
+      {
+        "name": "fit",
+        "line": 79,
+        "defaults": []
+      },
+      {
+        "name": "centers",
+        "line": 101,
+        "defaults": []
+      },
+      {
+        "name": "amp_phase",
+        "line": 105,
+        "defaults": []
+      },
+      {
+        "name": "paired",
+        "line": 149,
+        "defaults": [
+          "5000"
+        ]
+      },
+      {
+        "name": "resid",
+        "line": 80,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\10_windowed_alpha.py",
+    "numeric_literals": 116,
+    "functions": [
+      {
+        "name": "load",
+        "line": 15,
+        "defaults": []
+      },
+      {
+        "name": "cn",
+        "line": 35,
+        "defaults": []
+      },
+      {
+        "name": "amp",
+        "line": 45,
+        "defaults": []
+      },
+      {
+        "name": "episodes",
+        "line": 53,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\09_amplitude_check.py",
+    "numeric_literals": 199,
+    "functions": [
+      {
+        "name": "load_station",
+        "line": 21,
+        "defaults": []
+      },
+      {
+        "name": "cn",
+        "line": 38,
+        "defaults": [
+          "1"
+        ]
+      },
+      {
+        "name": "harm_amp",
+        "line": 85,
+        "defaults": [
+          "24"
+        ]
+      },
+      {
+        "name": "metrics",
+        "line": 91,
+        "defaults": []
+      },
+      {
+        "name": "scan",
+        "line": 100,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier2_pilotA_soil\\32_event_inventory.py",
+    "numeric_literals": 333,
+    "functions": [
+      {
+        "name": "load",
+        "line": 21,
+        "defaults": []
+      },
+      {
+        "name": "doy_clim",
+        "line": 41,
+        "defaults": [
+          "7"
+        ]
+      },
+      {
+        "name": "runs",
+        "line": 55,
+        "defaults": []
+      },
+      {
+        "name": "consec",
+        "line": 66,
+        "defaults": [
+          "2"
+        ]
+      },
+      {
+        "name": "validfrac",
+        "line": 72,
+        "defaults": []
+      },
+      {
+        "name": "clusters",
+        "line": 261,
+        "defaults": []
+      },
+      {
+        "name": "agg",
+        "line": 32,
+        "defaults": [
+          "MINH"
+        ]
+      },
+      {
+        "name": "epis",
+        "line": 240,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier2_pilotA_soil\\26_wilson_table.py",
+    "numeric_literals": 42,
+    "functions": [
+      {
+        "name": "val",
+        "line": 9,
+        "defaults": []
+      },
+      {
+        "name": "ckey",
+        "line": 42,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier2_pilotA_soil\\39_pilotA_solver_check.py",
+    "numeric_literals": 52,
+    "functions": [
+      {
+        "name": "exact",
+        "line": 10,
+        "defaults": []
+      },
+      {
+        "name": "run",
+        "line": 12,
+        "defaults": [
+          "12"
+        ]
+      },
+      {
+        "name": "fit_amp_phase",
+        "line": 16,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier2_pilotA_soil\\40_pilotA_run.py",
+    "numeric_literals": 220,
+    "functions": [
+      {
+        "name": "load_hourly",
+        "line": 29,
+        "defaults": []
+      },
+      {
+        "name": "daily_from_hourly",
+        "line": 36,
+        "defaults": []
+      },
+      {
+        "name": "clim_median",
+        "line": 38,
+        "defaults": [
+          "7"
+        ]
+      },
+      {
+        "name": "pre_theta",
+        "line": 72,
+        "defaults": []
+      },
+      {
+        "name": "clay_of",
+        "line": 79,
+        "defaults": []
+      },
+      {
+        "name": "cboot",
+        "line": 84,
+        "defaults": [
+          "2000"
+        ]
+      },
+      {
+        "name": "getwin",
+        "line": 122,
+        "defaults": []
+      },
+      {
+        "name": "fit_window",
+        "line": 130,
+        "defaults": []
+      },
+      {
+        "name": "contrast",
+        "line": 175,
+        "defaults": [
+          "'base'"
+        ]
+      },
+      {
+        "name": "props",
+        "line": 190,
+        "defaults": []
+      },
+      {
+        "name": "kJ",
+        "line": 196,
+        "defaults": []
+      },
+      {
+        "name": "alphaJ",
+        "line": 207,
+        "defaults": [
+          "2000000.0"
+        ]
+      },
+      {
+        "name": "pred_J",
+        "line": 211,
+        "defaults": [
+          "2000000.0"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\reproduce_check.py",
+    "numeric_literals": 3,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\pilotA_estimator.py",
+    "numeric_literals": 49,
+    "functions": [
+      {
+        "name": "getwin",
+        "line": 9,
+        "defaults": []
+      },
+      {
+        "name": "fit_window",
+        "line": 18,
+        "defaults": [
+          "SC_BASE",
+          "6"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\layeredsolver.py",
+    "numeric_literals": 61,
+    "functions": [
+      {
+        "name": "element_properties",
+        "line": 9,
+        "defaults": []
+      },
+      {
+        "name": "_cn_layered",
+        "line": 23,
+        "defaults": []
+      },
+      {
+        "name": "simulate_layered",
+        "line": 49,
+        "defaults": [
+          "3600.0"
+        ]
+      },
+      {
+        "name": "element_fluxes",
+        "line": 54,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\heatsolver.py",
+    "numeric_literals": 57,
+    "functions": [
+      {
+        "name": "_cn",
+        "line": 7,
+        "defaults": []
+      },
+      {
+        "name": "make_grid",
+        "line": 33,
+        "defaults": [
+          "0.05",
+          "1.0",
+          "38"
+        ]
+      },
+      {
+        "name": "init_profile",
+        "line": 36,
+        "defaults": []
+      },
+      {
+        "name": "simulate",
+        "line": 39,
+        "defaults": [
+          "3600.0"
+        ]
+      },
+      {
+        "name": "sample",
+        "line": 43,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\forecastlib.py",
+    "numeric_literals": 94,
+    "functions": [
+      {
+        "name": "load_station",
+        "line": 15,
+        "defaults": []
+      },
+      {
+        "name": "daily",
+        "line": 22,
+        "defaults": [
+          "20"
+        ]
+      },
+      {
+        "name": "doy_stat",
+        "line": 25,
+        "defaults": [
+          "7",
+          "DEVYEARS"
+        ]
+      },
+      {
+        "name": "detect_spells",
+        "line": 46,
+        "defaults": []
+      },
+      {
+        "name": "last_valid",
+        "line": 59,
+        "defaults": [
+          "3"
+        ]
+      },
+      {
+        "name": "validity",
+        "line": 62,
+        "defaults": []
+      },
+      {
+        "name": "f_persistence",
+        "line": 73,
+        "defaults": []
+      },
+      {
+        "name": "f_clim_anomaly",
+        "line": 76,
+        "defaults": []
+      },
+      {
+        "name": "boundary_forecast",
+        "line": 84,
+        "defaults": [
+          "168"
+        ]
+      },
+      {
+        "name": "conduction_forecast",
+        "line": 96,
+        "defaults": [
+          "None",
+          "None"
+        ]
+      },
+      {
+        "name": "fit_alpha_past",
+        "line": 104,
+        "defaults": []
+      },
+      {
+        "name": "forecast_all",
+        "line": 113,
+        "defaults": [
+          "False"
+        ]
+      },
+      {
+        "name": "development_alphas",
+        "line": 126,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 38,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\config.py",
+    "numeric_literals": 0,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\run_earlier_stages.py",
+    "numeric_literals": 9,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\setup_workspace.py",
+    "numeric_literals": 4,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\compare_outputs.py",
+    "numeric_literals": 6,
+    "functions": [
+      {
+        "name": "h",
+        "line": 8,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\57_forecast_figure.py",
+    "numeric_literals": 127,
+    "functions": [
+      {
+        "name": "pick_event",
+        "line": 40,
+        "defaults": []
+      },
+      {
+        "name": "get_traces",
+        "line": 57,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\56_forecast_scores.py",
+    "numeric_literals": 37,
+    "functions": [
+      {
+        "name": "mae",
+        "line": 41,
+        "defaults": []
+      },
+      {
+        "name": "bias",
+        "line": 44,
+        "defaults": []
+      },
+      {
+        "name": "cluster_bootstrap",
+        "line": 123,
+        "defaults": [
+          "2000",
+          "42"
+        ]
+      },
+      {
+        "name": "say",
+        "line": 139,
+        "defaults": [
+          "''"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\56b_forecast_tail.py",
+    "numeric_literals": 17,
+    "functions": [
+      {
+        "name": "say",
+        "line": 19,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "cluster_bootstrap",
+        "line": 23,
+        "defaults": [
+          "2000",
+          "42"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\55_forecast_verification.py",
+    "numeric_literals": 165,
+    "functions": [
+      {
+        "name": "say",
+        "line": 13,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "check",
+        "line": 14,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "run",
+        "line": 20,
+        "defaults": [
+          "False"
+        ]
+      },
+      {
+        "name": "exact",
+        "line": 59,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\54_forecast_inventory.py",
+    "numeric_literals": 34,
+    "functions": [
+      {
+        "name": "say",
+        "line": 41,
+        "defaults": [
+          "''"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\patch_v11_rerun_and_audit.py",
+    "numeric_literals": 4,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\patch_reference_installations.py",
+    "numeric_literals": 8,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\patch_reference_cases.py",
+    "numeric_literals": 3,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\patch_data_dictionary.py",
+    "numeric_literals": 0,
+    "functions": [
+      {
+        "name": "dd",
+        "line": 35,
+        "defaults": [
+          "''"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part4_documentation.py",
+    "numeric_literals": 28,
+    "functions": [
+      {
+        "name": "unit_of",
+        "line": 96,
+        "defaults": []
+      },
+      {
+        "name": "add",
+        "line": 102,
+        "defaults": []
+      },
+      {
+        "name": "miss_str",
+        "line": 118,
+        "defaults": []
+      },
+      {
+        "name": "flag",
+        "line": 146,
+        "defaults": []
+      },
+      {
+        "name": "nrows",
+        "line": 181,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part3_sensors_cases.py",
+    "numeric_literals": 21,
+    "functions": [
+      {
+        "name": "step_min",
+        "line": 19,
+        "defaults": []
+      },
+      {
+        "name": "stats",
+        "line": 61,
+        "defaults": [
+          "None"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part2b_catalogues.py",
+    "numeric_literals": 317,
+    "functions": [
+      {
+        "name": "inst",
+        "line": 128,
+        "defaults": []
+      },
+      {
+        "name": "spec",
+        "line": 193,
+        "defaults": [
+          "''"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part1_soil_climate.py",
+    "numeric_literals": 23,
+    "functions": [
+      {
+        "name": "norm",
+        "line": 40,
+        "defaults": []
+      },
+      {
+        "name": "load_wilson",
+        "line": 43,
+        "defaults": []
+      },
+      {
+        "name": "load_station_meta",
+        "line": 46,
+        "defaults": []
+      },
+      {
+        "name": "load_npz",
+        "line": 54,
+        "defaults": []
+      },
+      {
+        "name": "build_stations_csv",
+        "line": 73,
+        "defaults": []
+      },
+      {
+        "name": "build_soil_properties_csv",
+        "line": 109,
+        "defaults": []
+      },
+      {
+        "name": "build_uscrn_hourly",
+        "line": 142,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\06_forecast_benchmark\\diag4.py",
+    "numeric_literals": 147,
+    "functions": [
+      {
+        "name": "say",
+        "line": 8,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "check",
+        "line": 9,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "run",
+        "line": 15,
+        "defaults": [
+          "False"
+        ]
+      },
+      {
+        "name": "exact",
+        "line": 54,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_numerics_fixes.py",
+    "numeric_literals": 49,
+    "functions": [
+      {
+        "name": "conductor_after",
+        "line": 19,
+        "defaults": [
+          "24",
+          "450.0"
+        ]
+      },
+      {
+        "name": "test_footprint_correction_reduces_mesh_dependence",
+        "line": 28,
+        "defaults": []
+      },
+      {
+        "name": "test_footprint_correction_bookkeeping_is_consistent",
+        "line": 35,
+        "defaults": []
+      },
+      {
+        "name": "test_singular_jacobian_becomes_substep_halving_not_a_crash",
+        "line": 47,
+        "defaults": []
+      },
+      {
+        "name": "test_search_records_unresolved_candidates_and_remains_bracketed",
+        "line": 64,
+        "defaults": []
+      },
+      {
+        "name": "test_k_scale_and_field_multiplier_change_the_solution",
+        "line": 81,
+        "defaults": []
+      },
+      {
+        "name": "test_water_mass_is_conserved_in_a_closed_domain_with_heating",
+        "line": 91,
+        "defaults": []
+      },
+      {
+        "name": "flaky",
+        "line": 52,
+        "defaults": []
+      },
+      {
+        "name": "failing",
+        "line": 68,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_inference_matches_stored.py",
+    "numeric_literals": 5,
+    "functions": [
+      {
+        "name": "eval_set",
+        "line": 14,
+        "defaults": []
+      },
+      {
+        "name": "test_served_forecast_matches_stored_prediction",
+        "line": 20,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_hydro_tables.py",
+    "numeric_literals": 20,
+    "functions": [
+      {
+        "name": "test_capacity_is_bounded_and_positive",
+        "line": 11,
+        "defaults": []
+      },
+      {
+        "name": "test_psi_of_is_the_exact_inverse_of_theta_of",
+        "line": 19,
+        "defaults": []
+      },
+      {
+        "name": "test_dK_matches_finite_difference",
+        "line": 26,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_hydro.py",
+    "numeric_literals": 148,
+    "functions": [
+      {
+        "name": "grid",
+        "line": 18,
+        "defaults": [
+          "3",
+          "24",
+          "0.02",
+          "0.02",
+          "None",
+          "0.2"
+        ]
+      },
+      {
+        "name": "test_retention_follows_the_measured_curve_and_continuation_quality_is_reported",
+        "line": 26,
+        "defaults": []
+      },
+      {
+        "name": "test_hydrostatic_column_stays_in_equilibrium_with_gravity",
+        "line": 39,
+        "defaults": []
+      },
+      {
+        "name": "test_equal_moisture_across_two_materials_is_not_equilibrium_but_equal_head_is",
+        "line": 54,
+        "defaults": []
+      },
+      {
+        "name": "test_closed_domain_conserves_water_to_round_off_even_with_vapour_and_thermal_gradient",
+        "line": 74,
+        "defaults": []
+      },
+      {
+        "name": "test_head_boundary_inflow_equals_stored_change",
+        "line": 87,
+        "defaults": []
+      },
+      {
+        "name": "test_thermal_vapour_moves_water_from_hot_to_cold_and_cools_the_source_cell",
+        "line": 99,
+        "defaults": []
+      },
+      {
+        "name": "test_cable_and_duct_cells_are_impermeable_and_theta_is_not_clipped",
+        "line": 118,
+        "defaults": []
+      },
+      {
+        "name": "test_energy_source_signs_evaporation_cools_condensation_heats",
+        "line": 128,
+        "defaults": []
+      },
+      {
+        "name": "vapour_mass",
+        "line": 103,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_forecast_data.py",
+    "numeric_literals": 64,
+    "functions": [
+      {
+        "name": "setup",
+        "line": 13,
+        "defaults": []
+      },
+      {
+        "name": "_copy",
+        "line": 20,
+        "defaults": []
+      },
+      {
+        "name": "test_shapes_and_feature_counts",
+        "line": 28,
+        "defaults": []
+      },
+      {
+        "name": "test_no_future_leakage",
+        "line": 36,
+        "defaults": []
+      },
+      {
+        "name": "test_moisture_not_in_temperature_variants",
+        "line": 49,
+        "defaults": []
+      },
+      {
+        "name": "test_rain_not_in_v1",
+        "line": 57,
+        "defaults": []
+      },
+      {
+        "name": "test_v3_has_context_but_not_history",
+        "line": 64,
+        "defaults": []
+      },
+      {
+        "name": "test_targets_never_filled",
+        "line": 74,
+        "defaults": []
+      },
+      {
+        "name": "test_temperature_target_is_change_from_issue",
+        "line": 83,
+        "defaults": []
+      },
+      {
+        "name": "test_issue_hour_and_history_bounds",
+        "line": 95,
+        "defaults": []
+      },
+      {
+        "name": "test_v3_and_v4_share_identical_current_moisture_context_and_lgbm_summaries",
+        "line": 101,
+        "defaults": []
+      },
+      {
+        "name": "test_purged_audit_zero_boundary_crossing",
+        "line": 116,
+        "defaults": []
+      },
+      {
+        "name": "test_empty_targets_excluded_not_zero_error",
+        "line": 127,
+        "defaults": []
+      },
+      {
+        "name": "test_plus_pm_hybrid_forecast_uses_learned_temp_and_persistence_moisture",
+        "line": 139,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_coupled.py",
+    "numeric_literals": 155,
+    "functions": [
+      {
+        "name": "small_cfg",
+        "line": 22,
+        "defaults": []
+      },
+      {
+        "name": "model",
+        "line": 32,
+        "defaults": [
+          "True"
+        ]
+      },
+      {
+        "name": "test_property_update_actually_changes_the_temperature_solution",
+        "line": 37,
+        "defaults": []
+      },
+      {
+        "name": "fake_fc",
+        "line": 64,
+        "defaults": [
+          "168",
+          "72",
+          "None"
+        ]
+      },
+      {
+        "name": "test_future_measured_rain_is_never_input_to_a_forecast_mode",
+        "line": 75,
+        "defaults": []
+      },
+      {
+        "name": "test_missing_moisture_is_an_error_not_a_fill",
+        "line": 85,
+        "defaults": []
+      },
+      {
+        "name": "test_background_profile_is_held_below_the_deepest_sensor_and_flagged",
+        "line": 90,
+        "defaults": []
+      },
+      {
+        "name": "test_dry_range_below_the_measured_curve_is_refused_not_interpolated",
+        "line": 97,
+        "defaults": []
+      },
+      {
+        "name": "_force_dry",
+        "line": 111,
+        "defaults": []
+      },
+      {
+        "name": "test_local_cell_state_is_not_overwritten_by_the_background",
+        "line": 117,
+        "defaults": []
+      },
+      {
+        "name": "test_current_search_matches_an_independent_evaluation_with_the_solvers_own_simulate",
+        "line": 126,
+        "defaults": []
+      },
+      {
+        "name": "test_search_reports_explicit_statuses",
+        "line": 140,
+        "defaults": []
+      },
+      {
+        "name": "test_load_shape_multiplier_search_scales_linearly_in_the_constant_case",
+        "line": 153,
+        "defaults": []
+      },
+      {
+        "name": "test_surface_rain_is_capacity_limited_and_runoff_is_counted",
+        "line": 161,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\53_ident_diag_extra.py",
+    "numeric_literals": 9,
+    "functions": [
+      {
+        "name": "say",
+        "line": 14,
+        "defaults": [
+          "''"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\52_ident_diagnostic.py",
+    "numeric_literals": 156,
+    "functions": [
+      {
+        "name": "say",
+        "line": 17,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "interior",
+        "line": 31,
+        "defaults": [
+          "True"
+        ]
+      },
+      {
+        "name": "ident_c",
+        "line": 34,
+        "defaults": [
+          "0.6",
+          "'interval'"
+        ]
+      },
+      {
+        "name": "load_hourly",
+        "line": 47,
+        "defaults": []
+      },
+      {
+        "name": "cboot",
+        "line": 65,
+        "defaults": [
+          "'d'",
+          "1000"
+        ]
+      },
+      {
+        "name": "contrast",
+        "line": 74,
+        "defaults": [
+          "'d'"
+        ]
+      },
+      {
+        "name": "trimmed",
+        "line": 125,
+        "defaults": []
+      },
+      {
+        "name": "hl",
+        "line": 127,
+        "defaults": []
+      },
+      {
+        "name": "cmp",
+        "line": 83,
+        "defaults": [
+          "'{:.2f}'"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\51_layered_extra_stats.py",
+    "numeric_literals": 9,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\50_observed_selection_checks.py",
+    "numeric_literals": 25,
+    "functions": [
+      {
+        "name": "cb",
+        "line": 12,
+        "defaults": [
+          "2000"
+        ]
+      },
+      {
+        "name": "ct",
+        "line": 21,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\49_layered_analysis.py",
+    "numeric_literals": 76,
+    "functions": [
+      {
+        "name": "cboot_contrast",
+        "line": 16,
+        "defaults": [
+          "2000"
+        ]
+      },
+      {
+        "name": "contrast",
+        "line": 25,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\48_layered_verification.py",
+    "numeric_literals": 221,
+    "functions": [
+      {
+        "name": "say",
+        "line": 16,
+        "defaults": []
+      },
+      {
+        "name": "check",
+        "line": 17,
+        "defaults": [
+          "''"
+        ]
+      },
+      {
+        "name": "fit_amp_phase",
+        "line": 21,
+        "defaults": []
+      },
+      {
+        "name": "phase_err_h",
+        "line": 23,
+        "defaults": []
+      },
+      {
+        "name": "two_layer_exact",
+        "line": 25,
+        "defaults": []
+      },
+      {
+        "name": "run_periodic",
+        "line": 38,
+        "defaults": [
+          "14",
+          "8.0"
+        ]
+      },
+      {
+        "name": "exact_profile",
+        "line": 94,
+        "defaults": []
+      },
+      {
+        "name": "err_measure",
+        "line": 101,
+        "defaults": []
+      },
+      {
+        "name": "phi",
+        "line": 33,
+        "defaults": []
+      },
+      {
+        "name": "dphi",
+        "line": 35,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\47_compare_repro.py",
+    "numeric_literals": 6,
+    "functions": [
+      {
+        "name": "sha",
+        "line": 11,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\46_layered_diagnostic.py",
+    "numeric_literals": 92,
+    "functions": [
+      {
+        "name": "load_hourly",
+        "line": 33,
+        "defaults": []
+      },
+      {
+        "name": "S_col",
+        "line": 41,
+        "defaults": []
+      },
+      {
+        "name": "fixed_col",
+        "line": 44,
+        "defaults": []
+      },
+      {
+        "name": "columns_for",
+        "line": 48,
+        "defaults": []
+      },
+      {
+        "name": "generate",
+        "line": 56,
+        "defaults": []
+      },
+      {
+        "name": "spec",
+        "line": 62,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\45_frozen_columns.py",
+    "numeric_literals": 110,
+    "functions": [
+      {
+        "name": "key",
+        "line": 16,
+        "defaults": []
+      },
+      {
+        "name": "hourly",
+        "line": 19,
+        "defaults": []
+      },
+      {
+        "name": "kJ",
+        "line": 25,
+        "defaults": []
+      },
+      {
+        "name": "layer_prop",
+        "line": 37,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\44_archive_and_repro_setup.py",
+    "numeric_literals": 3,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\40_pilotA_run.py",
+    "numeric_literals": 221,
+    "functions": [
+      {
+        "name": "load_hourly",
+        "line": 34,
+        "defaults": []
+      },
+      {
+        "name": "daily_from_hourly",
+        "line": 41,
+        "defaults": []
+      },
+      {
+        "name": "clim_median",
+        "line": 43,
+        "defaults": [
+          "7"
+        ]
+      },
+      {
+        "name": "pre_theta",
+        "line": 77,
+        "defaults": []
+      },
+      {
+        "name": "clay_of",
+        "line": 84,
+        "defaults": []
+      },
+      {
+        "name": "cboot",
+        "line": 89,
+        "defaults": [
+          "2000"
+        ]
+      },
+      {
+        "name": "getwin",
+        "line": 127,
+        "defaults": []
+      },
+      {
+        "name": "fit_window",
+        "line": 135,
+        "defaults": []
+      },
+      {
+        "name": "contrast",
+        "line": 180,
+        "defaults": [
+          "'base'"
+        ]
+      },
+      {
+        "name": "props",
+        "line": 195,
+        "defaults": []
+      },
+      {
+        "name": "kJ",
+        "line": 201,
+        "defaults": []
+      },
+      {
+        "name": "alphaJ",
+        "line": 212,
+        "defaults": [
+          "2000000.0"
+        ]
+      },
+      {
+        "name": "pred_J",
+        "line": 216,
+        "defaults": [
+          "2000000.0"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\39_pilotA_solver_check.py",
+    "numeric_literals": 53,
+    "functions": [
+      {
+        "name": "exact",
+        "line": 15,
+        "defaults": []
+      },
+      {
+        "name": "run",
+        "line": 17,
+        "defaults": [
+          "12"
+        ]
+      },
+      {
+        "name": "fit_amp_phase",
+        "line": 21,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\35_c_feasibility.py",
+    "numeric_literals": 79,
+    "functions": [
+      {
+        "name": "get",
+        "line": 17,
+        "defaults": [
+          "None",
+          "3"
+        ]
+      },
+      {
+        "name": "coords",
+        "line": 35,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\33_thermal_check.py",
+    "numeric_literals": 42,
+    "functions": [
+      {
+        "name": "daily_ST",
+        "line": 16,
+        "defaults": []
+      },
+      {
+        "name": "clim_median",
+        "line": 24,
+        "defaults": [
+          "7"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\32_event_inventory.py",
+    "numeric_literals": 334,
+    "functions": [
+      {
+        "name": "load",
+        "line": 26,
+        "defaults": []
+      },
+      {
+        "name": "doy_clim",
+        "line": 46,
+        "defaults": [
+          "7"
+        ]
+      },
+      {
+        "name": "runs",
+        "line": 60,
+        "defaults": []
+      },
+      {
+        "name": "consec",
+        "line": 71,
+        "defaults": [
+          "2"
+        ]
+      },
+      {
+        "name": "validfrac",
+        "line": 77,
+        "defaults": []
+      },
+      {
+        "name": "clusters",
+        "line": 266,
+        "defaults": []
+      },
+      {
+        "name": "agg",
+        "line": 37,
+        "defaults": [
+          "MINH"
+        ]
+      },
+      {
+        "name": "epis",
+        "line": 245,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\31_phase3_download.py",
+    "numeric_literals": 64,
+    "functions": [
+      {
+        "name": "parse",
+        "line": 30,
+        "defaults": []
+      },
+      {
+        "name": "job",
+        "line": 48,
+        "defaults": []
+      },
+      {
+        "name": "f",
+        "line": 35,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\soil\\s01_coverage.py",
+    "numeric_literals": 20,
+    "functions": [
+      {
+        "name": "coverage_dataframe",
+        "line": 19,
+        "defaults": []
+      },
+      {
+        "name": "coverage_pivot",
+        "line": 47,
+        "defaults": [
+          "'ST'"
+        ]
+      },
+      {
+        "name": "station_year_coverage",
+        "line": 54,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\registry.py",
+    "numeric_literals": 0,
+    "functions": [
+      {
+        "name": "_load",
+        "line": 18,
+        "defaults": []
+      },
+      {
+        "name": "all_experiments",
+        "line": 22,
+        "defaults": []
+      },
+      {
+        "name": "get",
+        "line": 26,
+        "defaults": []
+      },
+      {
+        "name": "by_category",
+        "line": 33,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\test_radial_thermal_solver.py",
+    "numeric_literals": 267,
+    "functions": [
+      {
+        "name": "mat_const",
+        "line": 24,
+        "defaults": []
+      },
+      {
+        "name": "simple_cfg",
+        "line": 29,
+        "defaults": [
+          "0.002",
+          "0.02",
+          "0.3",
+          "3.0",
+          "1000000.0",
+          "0.5",
+          "1.5",
+          "1.0",
+          "2000000.0",
+          "300.0",
+          "15.0",
+          "0.0",
+          "None",
+          "96.0",
+          "72.0",
+          "False"
+        ]
+      },
+      {
+        "name": "test_cylindrical_steady_state_resistance_matches_analytic",
+        "line": 60,
+        "defaults": []
+      },
+      {
+        "name": "test_interface_heat_flow_continuity_in_steady_state",
+        "line": 73,
+        "defaults": []
+      },
+      {
+        "name": "test_uniform_material_limit_logarithmic_profile",
+        "line": 81,
+        "defaults": []
+      },
+      {
+        "name": "test_energy_conservation_exact_to_round_off",
+        "line": 91,
+        "defaults": []
+      },
+      {
+        "name": "test_transient_matches_infinite_line_source_solution",
+        "line": 101,
+        "defaults": []
+      },
+      {
+        "name": "test_time_step_convergence_is_first_order",
+        "line": 119,
+        "defaults": []
+      },
+      {
+        "name": "test_mesh_convergence",
+        "line": 134,
+        "defaults": []
+      },
+      {
+        "name": "test_zero_load_returns_background_exactly",
+        "line": 145,
+        "defaults": []
+      },
+      {
+        "name": "test_local_initial_state_relaxes_toward_background_without_overshoot",
+        "line": 154,
+        "defaults": []
+      },
+      {
+        "name": "test_background_moisture_series_does_not_change_local_cells",
+        "line": 164,
+        "defaults": []
+      },
+      {
+        "name": "test_background_temperature_enters_only_through_the_far_boundary",
+        "line": 178,
+        "defaults": []
+      },
+      {
+        "name": "test_background_cannot_be_applied_at_cable_surface",
+        "line": 189,
+        "defaults": []
+      },
+      {
+        "name": "test_bulk_porous_heat_capacity_basis_not_grain_basis",
+        "line": 197,
+        "defaults": []
+      },
+      {
+        "name": "test_moisture_curve_gap_and_range_are_not_interpolated_silently",
+        "line": 206,
+        "defaults": []
+      },
+      {
+        "name": "test_unsupported_geometries_are_refused",
+        "line": 218,
+        "defaults": []
+      },
+      {
+        "name": "test_no_dry_out_outputs_and_scenario_labelling",
+        "line": 229,
+        "defaults": []
+      },
+      {
+        "name": "test_homogeneous_steady_state_equals_corrected_image_source_resistance",
+        "line": 236,
+        "defaults": []
+      },
+      {
+        "name": "test_old_earth_resistance_formula_is_low_by_ln2",
+        "line": 257,
+        "defaults": []
+      },
+      {
+        "name": "test_current_search_is_monotone_and_respects_the_limit",
+        "line": 271,
+        "defaults": []
+      },
+      {
+        "name": "test_infeasible_initial_state_is_reported_not_rated",
+        "line": 280,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\test_model_step_interface.py",
+    "numeric_literals": 58,
+    "functions": [
+      {
+        "name": "built_model",
+        "line": 33,
+        "defaults": []
+      },
+      {
+        "name": "test_properties",
+        "line": 50,
+        "defaults": []
+      },
+      {
+        "name": "test_initialise",
+        "line": 67,
+        "defaults": []
+      },
+      {
+        "name": "test_thermal_step_requires_initialise",
+        "line": 79,
+        "defaults": []
+      },
+      {
+        "name": "test_thermal_step_heats_conductor",
+        "line": 95,
+        "defaults": []
+      },
+      {
+        "name": "test_T_field_shape_and_footprint",
+        "line": 113,
+        "defaults": []
+      },
+      {
+        "name": "test_update_k_from_theta_invalidates_cache",
+        "line": 132,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\test_local_moisture_transport.py",
+    "numeric_literals": 146,
+    "functions": [
+      {
+        "name": "simple_params",
+        "line": 33,
+        "defaults": [
+          "SAND_ID",
+          "0.38",
+          "0.01"
+        ]
+      },
+      {
+        "name": "simple_grid",
+        "line": 37,
+        "defaults": [
+          "4",
+          "4",
+          "0.15",
+          "'B'",
+          "None",
+          "None",
+          "SAND_ID"
+        ]
+      },
+      {
+        "name": "test_vg_retention_fit_quality",
+        "line": 56,
+        "defaults": []
+      },
+      {
+        "name": "test_vg_K_monotone",
+        "line": 71,
+        "defaults": []
+      },
+      {
+        "name": "test_vg_psi_monotone",
+        "line": 80,
+        "defaults": []
+      },
+      {
+        "name": "test_K_liq_uses_measured_data_in_range",
+        "line": 90,
+        "defaults": []
+      },
+      {
+        "name": "test_K_liq_extrapolates_dry",
+        "line": 103,
+        "defaults": []
+      },
+      {
+        "name": "test_mass_conservation_stage_B",
+        "line": 112,
+        "defaults": []
+      },
+      {
+        "name": "test_uniform_field_no_flux",
+        "line": 122,
+        "defaults": []
+      },
+      {
+        "name": "test_gradient_drives_moisture_wet_to_dry",
+        "line": 131,
+        "defaults": []
+      },
+      {
+        "name": "test_symmetric_gradient_cancels",
+        "line": 143,
+        "defaults": []
+      },
+      {
+        "name": "test_stage_B_reduces_gradient",
+        "line": 159,
+        "defaults": []
+      },
+      {
+        "name": "test_stage_C_uniform_T_no_thermal_vapour",
+        "line": 170,
+        "defaults": []
+      },
+      {
+        "name": "test_stage_C_T_gradient_drives_vapour",
+        "line": 189,
+        "defaults": []
+      },
+      {
+        "name": "test_stage_C_mass_conservation",
+        "line": 211,
+        "defaults": []
+      },
+      {
+        "name": "test_cable_cells_unaffected",
+        "line": 226,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\test_cross_section_solver.py",
+    "numeric_literals": 342,
+    "functions": [
+      {
+        "name": "mat_const",
+        "line": 22,
+        "defaults": []
+      },
+      {
+        "name": "cfg2d",
+        "line": 27,
+        "defaults": [
+          "((0.0, 1.0),)",
+          "1.2",
+          "0.4",
+          "2000000.0",
+          "40.0",
+          "40.0",
+          "0.003",
+          "2.0",
+          "300.0",
+          "25.0",
+          "None",
+          "'dirichlet_profile'",
+          "'dirichlet_profile'",
+          "0.005",
+          "0.017",
+          "96.0",
+          "72.0",
+          "15.0"
+        ]
+      },
+      {
+        "name": "cond_dT",
+        "line": 60,
+        "defaults": [
+          "0"
+        ]
+      },
+      {
+        "name": "test_single_cable_matches_image_source_solution",
+        "line": 67,
+        "defaults": []
+      },
+      {
+        "name": "test_mutual_heating_matches_kennelly_superposition",
+        "line": 78,
+        "defaults": []
+      },
+      {
+        "name": "test_series_resistance_of_horizontal_layers_and_interface_continuity",
+        "line": 92,
+        "defaults": []
+      },
+      {
+        "name": "test_duct_wall_and_interior_resistance_against_series_formula",
+        "line": 114,
+        "defaults": []
+      },
+      {
+        "name": "test_heat_body_with_fixed_outer_temperature_matches_logarithmic_solution",
+        "line": 131,
+        "defaults": []
+      },
+      {
+        "name": "test_energy_conservation_exact_to_round_off",
+        "line": 150,
+        "defaults": []
+      },
+      {
+        "name": "test_zero_load_keeps_uniform_and_linear_backgrounds_unchanged",
+        "line": 158,
+        "defaults": []
+      },
+      {
+        "name": "test_time_step_convergence_first_order",
+        "line": 183,
+        "defaults": []
+      },
+      {
+        "name": "test_mesh_convergence",
+        "line": 196,
+        "defaults": []
+      },
+      {
+        "name": "test_local_moisture_matters_and_background_moisture_does_not",
+        "line": 206,
+        "defaults": []
+      },
+      {
+        "name": "pge_to_2d",
+        "line": 220,
+        "defaults": []
+      },
+      {
+        "name": "test_two_dimensional_trench_runs_and_differs_from_radial_approximation",
+        "line": 237,
+        "defaults": []
+      },
+      {
+        "name": "test_guards",
+        "line": 250,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\radial_thermal_solver.py",
+    "numeric_literals": 153,
+    "functions": [
+      {
+        "name": "val",
+        "line": 61,
+        "defaults": []
+      },
+      {
+        "name": "validate_config",
+        "line": 69,
+        "defaults": []
+      },
+      {
+        "name": "load_config",
+        "line": 95,
+        "defaults": []
+      },
+      {
+        "name": "measured_curve",
+        "line": 105,
+        "defaults": []
+      },
+      {
+        "name": "curve_gap_at",
+        "line": 125,
+        "defaults": []
+      },
+      {
+        "name": "johansen_k",
+        "line": 131,
+        "defaults": []
+      },
+      {
+        "name": "conductivity",
+        "line": 147,
+        "defaults": [
+          "None"
+        ]
+      },
+      {
+        "name": "heat_capacity",
+        "line": 167,
+        "defaults": [
+          "None",
+          "20.0"
+        ]
+      },
+      {
+        "name": "build_regions",
+        "line": 180,
+        "defaults": [
+          "1"
+        ]
+      },
+      {
+        "name": "build_grid",
+        "line": 219,
+        "defaults": [
+          "1"
+        ]
+      },
+      {
+        "name": "conductor_loss_per_m",
+        "line": 250,
+        "defaults": []
+      },
+      {
+        "name": "source_vector",
+        "line": 257,
+        "defaults": []
+      },
+      {
+        "name": "_series_hold",
+        "line": 281,
+        "defaults": []
+      },
+      {
+        "name": "_series_lin",
+        "line": 287,
+        "defaults": []
+      },
+      {
+        "name": "simulate",
+        "line": 292,
+        "defaults": [
+          "600.0",
+          "1",
+          "None",
+          "False",
+          "20",
+          "True"
+        ]
+      },
+      {
+        "name": "steady_state",
+        "line": 425,
+        "defaults": [
+          "1",
+          "40"
+        ]
+      },
+      {
+        "name": "peak_conductor_temperature",
+        "line": 452,
+        "defaults": [
+          "600.0",
+          "1"
+        ]
+      },
+      {
+        "name": "max_constant_current",
+        "line": 457,
+        "defaults": [
+          "600.0",
+          "1",
+          "1.0",
+          "0.05",
+          "True"
+        ]
+      },
+      {
+        "name": "capacities",
+        "line": 320,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\patch_radial_solver.py",
+    "numeric_literals": 6,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\patch2_radial_solver.py",
+    "numeric_literals": 2,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\make_examples.py",
+    "numeric_literals": 143,
+    "functions": [
+      {
+        "name": "sn",
+        "line": 18,
+        "defaults": []
+      },
+      {
+        "name": "ser",
+        "line": 22,
+        "defaults": []
+      },
+      {
+        "name": "pge_example",
+        "line": 33,
+        "defaults": []
+      },
+      {
+        "name": "darmstadt_trefoil",
+        "line": 124,
+        "defaults": []
+      },
+      {
+        "name": "darmstadt_lv",
+        "line": 163,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\local_moisture_transport.py",
+    "numeric_literals": 151,
+    "functions": [
+      {
+        "name": "_load_curves",
+        "line": 85,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 129,
+        "defaults": [
+          "0.01",
+          "1e-06"
+        ]
+      },
+      {
+        "name": "_fit",
+        "line": 151,
+        "defaults": []
+      },
+      {
+        "name": "_anchor_K_s",
+        "line": 174,
+        "defaults": []
+      },
+      {
+        "name": "psi",
+        "line": 186,
+        "defaults": []
+      },
+      {
+        "name": "dpsi_dtheta",
+        "line": 192,
+        "defaults": []
+      },
+      {
+        "name": "K",
+        "line": 197,
+        "defaults": []
+      },
+      {
+        "name": "__post_init__",
+        "line": 220,
+        "defaults": []
+      },
+      {
+        "name": "psi",
+        "line": 223,
+        "defaults": []
+      },
+      {
+        "name": "dpsi_dtheta",
+        "line": 226,
+        "defaults": []
+      },
+      {
+        "name": "K_liq",
+        "line": 229,
+        "defaults": []
+      },
+      {
+        "name": "D_liq",
+        "line": 239,
+        "defaults": []
+      },
+      {
+        "name": "sat_vapour_density",
+        "line": 245,
+        "defaults": []
+      },
+      {
+        "name": "dsat_vapour_density_dT",
+        "line": 252,
+        "defaults": []
+      },
+      {
+        "name": "relative_humidity",
+        "line": 258,
+        "defaults": []
+      },
+      {
+        "name": "D_a",
+        "line": 264,
+        "defaults": []
+      },
+      {
+        "name": "D_vT",
+        "line": 271,
+        "defaults": []
+      },
+      {
+        "name": "D_vtheta",
+        "line": 285,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 313,
+        "defaults": [
+          "'B'"
+        ]
+      },
+      {
+        "name": "_params",
+        "line": 332,
+        "defaults": []
+      },
+      {
+        "name": "_D_liq",
+        "line": 337,
+        "defaults": []
+      },
+      {
+        "name": "_total_mass",
+        "line": 343,
+        "defaults": []
+      },
+      {
+        "name": "step",
+        "line": 349,
+        "defaults": [
+          "None"
+        ]
+      },
+      {
+        "name": "_explicit_step",
+        "line": 379,
+        "defaults": []
+      },
+      {
+        "name": "mass_residual",
+        "line": 475,
+        "defaults": []
+      },
+      {
+        "name": "mean_theta",
+        "line": 480,
+        "defaults": []
+      },
+      {
+        "name": "vg_psi",
+        "line": 160,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\fix_gap_policy.py",
+    "numeric_literals": 1,
+    "functions": [
+      {
+        "name": "fix",
+        "line": 9,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\26_wilson_table.py",
+    "numeric_literals": 42,
+    "functions": [
+      {
+        "name": "val",
+        "line": 9,
+        "defaults": []
+      },
+      {
+        "name": "ckey",
+        "line": 42,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\25_bell_text.py",
+    "numeric_literals": 3,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\24_soil_lab_audit.py",
+    "numeric_literals": 10,
+    "functions": [
+      {
+        "name": "q",
+        "line": 16,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\23_sda_projects.py",
+    "numeric_literals": 7,
+    "functions": [
+      {
+        "name": "q",
+        "line": 10,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\22_sda_probe2.py",
+    "numeric_literals": 3,
+    "functions": [
+      {
+        "name": "q",
+        "line": 4,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\21_sda_probe.py",
+    "numeric_literals": 7,
+    "functions": [
+      {
+        "name": "q",
+        "line": 4,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\20_soilsip.py",
+    "numeric_literals": 5,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\19_read_soil01.py",
+    "numeric_literals": 7,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\18_list_soil_products.py",
+    "numeric_literals": 4,
+    "functions": [
+      {
+        "name": "ls",
+        "line": 3,
+        "defaults": [
+          "0"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\services\\jobs.py",
+    "numeric_literals": 5,
+    "functions": [
+      {
+        "name": "_job_path",
+        "line": 30,
+        "defaults": []
+      },
+      {
+        "name": "_write",
+        "line": 34,
+        "defaults": []
+      },
+      {
+        "name": "_run",
+        "line": 38,
+        "defaults": []
+      },
+      {
+        "name": "submit",
+        "line": 61,
+        "defaults": []
+      },
+      {
+        "name": "status",
+        "line": 79,
+        "defaults": []
+      },
+      {
+        "name": "latest_completed",
+        "line": 87,
+        "defaults": []
+      },
+      {
+        "name": "all_jobs",
+        "line": 102,
+        "defaults": [
+          "None"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\darmstadt\\mf_iii_sensitivity.py",
+    "numeric_literals": 3,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\darmstadt\\mf_iii_coupled.py",
+    "numeric_literals": 88,
+    "functions": [
+      {
+        "name": "trefoil_positions",
+        "line": 57,
+        "defaults": []
+      },
+      {
+        "name": "build",
+        "line": 62,
+        "defaults": []
+      },
+      {
+        "name": "sheath_mean",
+        "line": 94,
+        "defaults": []
+      },
+      {
+        "name": "run_one",
+        "line": 103,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\darmstadt\\hypothesis_tests.py",
+    "numeric_literals": 33,
+    "functions": [
+      {
+        "name": "work",
+        "line": 25,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\darmstadt\\consolidate_darmstadt.py",
+    "numeric_literals": 5,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\evaluate_mf_iii_coupled.py",
+    "numeric_literals": 58,
+    "functions": [
+      {
+        "name": "build_moisture_params",
+        "line": 75,
+        "defaults": []
+      },
+      {
+        "name": "find_nearest_active_cell",
+        "line": 82,
+        "defaults": []
+      },
+      {
+        "name": "score_series",
+        "line": 90,
+        "defaults": []
+      },
+      {
+        "name": "run_coupled",
+        "line": 100,
+        "defaults": [
+          "False"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\cross_section_thermal_solver.py",
+    "numeric_literals": 172,
+    "functions": [
+      {
+        "name": "graded_edges",
+        "line": 47,
+        "defaults": [
+          "0.25"
+        ]
+      },
+      {
+        "name": "_series_at",
+        "line": 293,
+        "defaults": []
+      },
+      {
+        "name": "build_model",
+        "line": 305,
+        "defaults": [
+          "1.0"
+        ]
+      },
+      {
+        "name": "_assemble",
+        "line": 450,
+        "defaults": []
+      },
+      {
+        "name": "background_T",
+        "line": 504,
+        "defaults": []
+      },
+      {
+        "name": "_bnd_rhs",
+        "line": 515,
+        "defaults": []
+      },
+      {
+        "name": "_fixed_values",
+        "line": 522,
+        "defaults": []
+      },
+      {
+        "name": "_sources",
+        "line": 530,
+        "defaults": []
+      },
+      {
+        "name": "_chain_source",
+        "line": 543,
+        "defaults": []
+      },
+      {
+        "name": "_lu",
+        "line": 557,
+        "defaults": []
+      },
+      {
+        "name": "initial_state",
+        "line": 565,
+        "defaults": []
+      },
+      {
+        "name": "region_masks",
+        "line": 584,
+        "defaults": []
+      },
+      {
+        "name": "probe_value",
+        "line": 592,
+        "defaults": []
+      },
+      {
+        "name": "simulate",
+        "line": 610,
+        "defaults": [
+          "600.0",
+          "1.0",
+          "None",
+          "False",
+          "4",
+          "None"
+        ]
+      },
+      {
+        "name": "steady_state",
+        "line": 687,
+        "defaults": [
+          "1.0",
+          "60",
+          "None",
+          "0.0"
+        ]
+      },
+      {
+        "name": "__init__",
+        "line": 65,
+        "defaults": []
+      },
+      {
+        "name": "idx",
+        "line": 74,
+        "defaults": []
+      },
+      {
+        "name": "grid",
+        "line": 99,
+        "defaults": []
+      },
+      {
+        "name": "region_array",
+        "line": 104,
+        "defaults": []
+      },
+      {
+        "name": "cable_footprint_mask",
+        "line": 109,
+        "defaults": []
+      },
+      {
+        "name": "initialise",
+        "line": 119,
+        "defaults": []
+      },
+      {
+        "name": "update_properties",
+        "line": 130,
+        "defaults": [
+          "'error'"
+        ]
+      },
+      {
+        "name": "update_k_from_theta",
+        "line": 171,
+        "defaults": []
+      },
+      {
+        "name": "thermal_step",
+        "line": 176,
+        "defaults": [
+          "None",
+          "4",
+          "None",
+          "None"
+        ]
+      },
+      {
+        "name": "conductor_temperatures",
+        "line": 269,
+        "defaults": []
+      },
+      {
+        "name": "T_field",
+        "line": 285,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\check_enum.py",
+    "numeric_literals": 8,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\surface.py",
+    "numeric_literals": 18,
+    "functions": [
+      {
+        "name": "__init__",
+        "line": 21,
+        "defaults": [
+          "0.0"
+        ]
+      },
+      {
+        "name": "flux",
+        "line": 33,
+        "defaults": []
+      },
+      {
+        "name": "account",
+        "line": 40,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\installation.py",
+    "numeric_literals": 66,
+    "functions": [
+      {
+        "name": "catalogue",
+        "line": 40,
+        "defaults": []
+      },
+      {
+        "name": "supported_cables",
+        "line": 44,
+        "defaults": []
+      },
+      {
+        "name": "_area_m2",
+        "line": 50,
+        "defaults": []
+      },
+      {
+        "name": "cable_type_from_catalogue",
+        "line": 58,
+        "defaults": []
+      },
+      {
+        "name": "build_cfg2d",
+        "line": 78,
+        "defaults": []
+      },
+      {
+        "name": "cab",
+        "line": 101,
+        "defaults": [
+          "None"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\hydro.py",
+    "numeric_literals": 232,
+    "functions": [
+      {
+        "name": "rho_vs",
+        "line": 66,
+        "defaults": []
+      },
+      {
+        "name": "drho_vs_dT",
+        "line": 71,
+        "defaults": []
+      },
+      {
+        "name": "surface_tension_ratio",
+        "line": 75,
+        "defaults": [
+          "20.0"
+        ]
+      },
+      {
+        "name": "__init__",
+        "line": 90,
+        "defaults": [
+          "0.001",
+          "None",
+          "0.66",
+          "4.0",
+          "600",
+          "-0.01",
+          "0.0001",
+          "20.0",
+          "1.0"
+        ]
+      },
+      {
+        "name": "_smooth",
+        "line": 177,
+        "defaults": []
+      },
+      {
+        "name": "psi_of",
+        "line": 187,
+        "defaults": []
+      },
+      {
+        "name": "theta_of",
+        "line": 198,
+        "defaults": []
+      },
+      {
+        "name": "C_of",
+        "line": 201,
+        "defaults": []
+      },
+      {
+        "name": "dK_of",
+        "line": 205,
+        "defaults": []
+      },
+      {
+        "name": "K_of",
+        "line": 210,
+        "defaults": []
+      },
+      {
+        "name": "D_air",
+        "line": 214,
+        "defaults": []
+      },
+      {
+        "name": "K_vapour_iso",
+        "line": 218,
+        "defaults": []
+      },
+      {
+        "name": "D_vT",
+        "line": 225,
+        "defaults": []
+      },
+      {
+        "name": "rho_v",
+        "line": 233,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 259,
+        "defaults": [
+          "None",
+          "True",
+          "True",
+          "False",
+          "True",
+          "0.01"
+        ]
+      },
+      {
+        "name": "_validate_theta",
+        "line": 293,
+        "defaults": []
+      },
+      {
+        "name": "_by_mat",
+        "line": 300,
+        "defaults": []
+      },
+      {
+        "name": "psi_of_theta",
+        "line": 308,
+        "defaults": []
+      },
+      {
+        "name": "theta_of_psi",
+        "line": 311,
+        "defaults": []
+      },
+      {
+        "name": "_faces",
+        "line": 314,
+        "defaults": []
+      },
+      {
+        "name": "_fields",
+        "line": 327,
+        "defaults": []
+      },
+      {
+        "name": "_face_G",
+        "line": 341,
+        "defaults": []
+      },
+      {
+        "name": "_bc_terms",
+        "line": 350,
+        "defaults": []
+      },
+      {
+        "name": "step",
+        "line": 386,
+        "defaults": [
+          "7",
+          "1e-08",
+          "30"
+        ]
+      },
+      {
+        "name": "_vapour_rhs",
+        "line": 409,
+        "defaults": []
+      },
+      {
+        "name": "_newton_system",
+        "line": 425,
+        "defaults": [
+          "True"
+        ]
+      },
+      {
+        "name": "_substep",
+        "line": 477,
+        "defaults": []
+      },
+      {
+        "name": "set_balance",
+        "line": 577,
+        "defaults": []
+      },
+      {
+        "name": "balance_total_m3_per_s",
+        "line": 592,
+        "defaults": []
+      },
+      {
+        "name": "total_water_m3_per_m",
+        "line": 596,
+        "defaults": []
+      },
+      {
+        "name": "mean_theta_mask",
+        "line": 600,
+        "defaults": []
+      },
+      {
+        "name": "mean_theta",
+        "line": 604,
+        "defaults": [
+          "None"
+        ]
+      },
+      {
+        "name": "vg_log_suction",
+        "line": 136,
+        "defaults": []
+      },
+      {
+        "name": "K_vg",
+        "line": 147,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\environment.py",
+    "numeric_literals": 41,
+    "functions": [
+      {
+        "name": "_require",
+        "line": 48,
+        "defaults": []
+      },
+      {
+        "name": "fixed_reference_theta",
+        "line": 54,
+        "defaults": [
+          "{}"
+        ]
+      },
+      {
+        "name": "fixed_reference_climatology",
+        "line": 67,
+        "defaults": [
+          "{}"
+        ]
+      },
+      {
+        "name": "build_environment",
+        "line": 82,
+        "defaults": [
+          "25.0",
+          "72",
+          "PRE_H",
+          "'climatology'"
+        ]
+      },
+      {
+        "name": "far_head_function",
+        "line": 139,
+        "defaults": []
+      },
+      {
+        "name": "apply_scenario",
+        "line": 151,
+        "defaults": [
+          "0.0",
+          "1.0"
+        ]
+      },
+      {
+        "name": "with_residual",
+        "line": 162,
+        "defaults": []
+      },
+      {
+        "name": "T_profile",
+        "line": 38,
+        "defaults": []
+      },
+      {
+        "name": "theta_at",
+        "line": 41,
+        "defaults": []
+      },
+      {
+        "name": "f",
+        "line": 143,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\coupled.py",
+    "numeric_literals": 82,
+    "functions": [
+      {
+        "name": "warm_up",
+        "line": 292,
+        "defaults": [
+          "-96.0",
+          "0.0",
+          "1.0"
+        ]
+      },
+      {
+        "name": "peak_for",
+        "line": 298,
+        "defaults": [
+          "72.0",
+          "1.0",
+          "False",
+          "None"
+        ]
+      },
+      {
+        "name": "find_current_limit",
+        "line": 305,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 49,
+        "defaults": [
+          "0.6",
+          "1500"
+        ]
+      },
+      {
+        "name": "evaluate",
+        "line": 68,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 84,
+        "defaults": []
+      },
+      {
+        "name": "_apply_props",
+        "line": 149,
+        "defaults": []
+      },
+      {
+        "name": "_set_boundaries",
+        "line": 173,
+        "defaults": []
+      },
+      {
+        "name": "initialise",
+        "line": 184,
+        "defaults": []
+      },
+      {
+        "name": "snapshot",
+        "line": 194,
+        "defaults": []
+      },
+      {
+        "name": "restore",
+        "line": 197,
+        "defaults": []
+      },
+      {
+        "name": "step",
+        "line": 205,
+        "defaults": [
+          "1.0",
+          "64"
+        ]
+      },
+      {
+        "name": "_check_physical",
+        "line": 226,
+        "defaults": []
+      },
+      {
+        "name": "_step_once",
+        "line": 231,
+        "defaults": [
+          "1.0"
+        ]
+      },
+      {
+        "name": "record",
+        "line": 251,
+        "defaults": []
+      },
+      {
+        "name": "near_cable_mask",
+        "line": 264,
+        "defaults": [
+          "0.12"
+        ]
+      },
+      {
+        "name": "run",
+        "line": 273,
+        "defaults": [
+          "1.0",
+          "True",
+          "None",
+          "None"
+        ]
+      },
+      {
+        "name": "peak",
+        "line": 338,
+        "defaults": [
+          "dt_h"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\adapter.py",
+    "numeric_literals": 17,
+    "functions": [
+      {
+        "name": "interp_depth",
+        "line": 32,
+        "defaults": []
+      },
+      {
+        "name": "background_series",
+        "line": 46,
+        "defaults": [
+          "25.0",
+          "72"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\17_multistation_pilot.py",
+    "numeric_literals": 152,
+    "functions": [
+      {
+        "name": "sim",
+        "line": 50,
+        "defaults": []
+      },
+      {
+        "name": "build",
+        "line": 70,
+        "defaults": [
+          "(2019, 2020, 2021)"
+        ]
+      },
+      {
+        "name": "means",
+        "line": 97,
+        "defaults": []
+      },
+      {
+        "name": "seg_pred",
+        "line": 100,
+        "defaults": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      {
+        "name": "fit_shared",
+        "line": 104,
+        "defaults": [
+          "None",
+          "0.0",
+          "0.0"
+        ]
+      },
+      {
+        "name": "fit_intercept",
+        "line": 123,
+        "defaults": []
+      },
+      {
+        "name": "seg_errors",
+        "line": 127,
+        "defaults": []
+      },
+      {
+        "name": "unpack",
+        "line": 108,
+        "defaults": []
+      },
+      {
+        "name": "res",
+        "line": 110,
+        "defaults": []
+      },
+      {
+        "name": "res",
+        "line": 124,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\16_reconcile_qc_select.py",
+    "numeric_literals": 101,
+    "functions": [
+      {
+        "name": "load",
+        "line": 27,
+        "defaults": [
+          "(2019, 2020, 2021)"
+        ]
+      },
+      {
+        "name": "q",
+        "line": 59,
+        "defaults": []
+      },
+      {
+        "name": "twostate",
+        "line": 68,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\15_coverage.py",
+    "numeric_literals": 23,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\14_contrast_audit.py",
+    "numeric_literals": 76,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\13_multistation_download.py",
+    "numeric_literals": 40,
+    "functions": [
+      {
+        "name": "listing",
+        "line": 18,
+        "defaults": []
+      },
+      {
+        "name": "parse",
+        "line": 22,
+        "defaults": []
+      },
+      {
+        "name": "job",
+        "line": 40,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\03_phase3_events_and_pilotA\\archive_pre_diag\\heatsolver.py",
+    "numeric_literals": 57,
+    "functions": [
+      {
+        "name": "_cn",
+        "line": 7,
+        "defaults": []
+      },
+      {
+        "name": "make_grid",
+        "line": 33,
+        "defaults": [
+          "0.05",
+          "1.0",
+          "38"
+        ]
+      },
+      {
+        "name": "init_profile",
+        "line": 36,
+        "defaults": []
+      },
+      {
+        "name": "simulate",
+        "line": 39,
+        "defaults": [
+          "3600.0"
+        ]
+      },
+      {
+        "name": "sample",
+        "line": 43,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\03_phase3_events_and_pilotA\\archive_pre_diag\\40_pilotA_run.py",
+    "numeric_literals": 220,
+    "functions": [
+      {
+        "name": "load_hourly",
+        "line": 29,
+        "defaults": []
+      },
+      {
+        "name": "daily_from_hourly",
+        "line": 36,
+        "defaults": []
+      },
+      {
+        "name": "clim_median",
+        "line": 38,
+        "defaults": [
+          "7"
+        ]
+      },
+      {
+        "name": "pre_theta",
+        "line": 72,
+        "defaults": []
+      },
+      {
+        "name": "clay_of",
+        "line": 79,
+        "defaults": []
+      },
+      {
+        "name": "cboot",
+        "line": 84,
+        "defaults": [
+          "2000"
+        ]
+      },
+      {
+        "name": "getwin",
+        "line": 122,
+        "defaults": []
+      },
+      {
+        "name": "fit_window",
+        "line": 130,
+        "defaults": []
+      },
+      {
+        "name": "contrast",
+        "line": 175,
+        "defaults": [
+          "'base'"
+        ]
+      },
+      {
+        "name": "props",
+        "line": 190,
+        "defaults": []
+      },
+      {
+        "name": "kJ",
+        "line": 196,
+        "defaults": []
+      },
+      {
+        "name": "alphaJ",
+        "line": 207,
+        "defaults": [
+          "2000000.0"
+        ]
+      },
+      {
+        "name": "pred_J",
+        "line": 211,
+        "defaults": [
+          "2000000.0"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\03_phase3_events_and_pilotA\\archive_pre_diag\\39_pilotA_solver_check.py",
+    "numeric_literals": 52,
+    "functions": [
+      {
+        "name": "exact",
+        "line": 10,
+        "defaults": []
+      },
+      {
+        "name": "run",
+        "line": 12,
+        "defaults": [
+          "12"
+        ]
+      },
+      {
+        "name": "fit_amp_phase",
+        "line": 16,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\03_phase3_events_and_pilotA\\archive_pre_diag\\32_event_inventory.py",
+    "numeric_literals": 333,
+    "functions": [
+      {
+        "name": "load",
+        "line": 21,
+        "defaults": []
+      },
+      {
+        "name": "doy_clim",
+        "line": 41,
+        "defaults": [
+          "7"
+        ]
+      },
+      {
+        "name": "runs",
+        "line": 55,
+        "defaults": []
+      },
+      {
+        "name": "consec",
+        "line": 66,
+        "defaults": [
+          "2"
+        ]
+      },
+      {
+        "name": "validfrac",
+        "line": 72,
+        "defaults": []
+      },
+      {
+        "name": "clusters",
+        "line": 261,
+        "defaults": []
+      },
+      {
+        "name": "agg",
+        "line": 32,
+        "defaults": [
+          "MINH"
+        ]
+      },
+      {
+        "name": "epis",
+        "line": 240,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\04_shallow_pilot.py",
+    "numeric_literals": 225,
+    "functions": [
+      {
+        "name": "load_station",
+        "line": 54,
+        "defaults": []
+      },
+      {
+        "name": "run_crank_nicolson",
+        "line": 146,
+        "defaults": []
+      },
+      {
+        "name": "cost_function",
+        "line": 213,
+        "defaults": []
+      },
+      {
+        "name": "fit_model",
+        "line": 243,
+        "defaults": []
+      },
+      {
+        "name": "predict",
+        "line": 279,
+        "defaults": []
+      },
+      {
+        "name": "acf1",
+        "line": 304,
+        "defaults": []
+      },
+      {
+        "name": "cost",
+        "line": 244,
+        "defaults": []
+      },
+      {
+        "name": "cost_p",
+        "line": 354,
+        "defaults": []
+      },
+      {
+        "name": "cost_ep",
+        "line": 391,
+        "defaults": []
+      },
+      {
+        "name": "cost_ep1",
+        "line": 408,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\04b_shallow_pilot.py",
+    "numeric_literals": 161,
+    "functions": [
+      {
+        "name": "load_station",
+        "line": 34,
+        "defaults": []
+      },
+      {
+        "name": "crank_nicolson",
+        "line": 58,
+        "defaults": []
+      },
+      {
+        "name": "run_and_cost",
+        "line": 96,
+        "defaults": []
+      },
+      {
+        "name": "predict_val",
+        "line": 108,
+        "defaults": []
+      },
+      {
+        "name": "acf1",
+        "line": 119,
+        "defaults": []
+      },
+      {
+        "name": "cost_p",
+        "line": 212,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\03_episode4_audit.py",
+    "numeric_literals": 127,
+    "functions": [
+      {
+        "name": "parse_utc",
+        "line": 91,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\02_episode_audit.py",
+    "numeric_literals": 96,
+    "functions": [
+      {
+        "name": "load_station",
+        "line": 43,
+        "defaults": []
+      },
+      {
+        "name": "find_episodes",
+        "line": 75,
+        "defaults": [
+          "96"
+        ]
+      },
+      {
+        "name": "episode_stats",
+        "line": 103,
+        "defaults": [
+          "DEPTHS"
+        ]
+      },
+      {
+        "name": "split_wet_dry",
+        "line": 152,
+        "defaults": [
+          "40"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\01_inventory.py",
+    "numeric_literals": 63,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\forecasting\\train.py",
+    "numeric_literals": 78,
+    "functions": [
+      {
+        "name": "_assemble",
+        "line": 40,
+        "defaults": [
+          "None",
+          "None"
+        ]
+      },
+      {
+        "name": "build_all",
+        "line": 59,
+        "defaults": [
+          "False",
+          "None"
+        ]
+      },
+      {
+        "name": "_persist_sm",
+        "line": 86,
+        "defaults": []
+      },
+      {
+        "name": "load_sets",
+        "line": 95,
+        "defaults": [
+          "None"
+        ]
+      },
+      {
+        "name": "make_model",
+        "line": 102,
+        "defaults": [
+          "64",
+          "0.1"
+        ]
+      },
+      {
+        "name": "_norm_targets",
+        "line": 121,
+        "defaults": []
+      },
+      {
+        "name": "_loss",
+        "line": 127,
+        "defaults": []
+      },
+      {
+        "name": "train_gru",
+        "line": 134,
+        "defaults": [
+          "64",
+          "0.002",
+          "0.1",
+          "18",
+          "4",
+          "256",
+          "SEED"
+        ]
+      },
+      {
+        "name": "predict",
+        "line": 175,
+        "defaults": []
+      },
+      {
+        "name": "run_variant",
+        "line": 187,
+        "defaults": []
+      },
+      {
+        "name": "prep",
+        "line": 139,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 107,
+        "defaults": []
+      },
+      {
+        "name": "forward",
+        "line": 114,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\forecasting\\inference.py",
+    "numeric_literals": 36,
+    "functions": [
+      {
+        "name": "_scaler",
+        "line": 23,
+        "defaults": []
+      },
+      {
+        "name": "_gru",
+        "line": 29,
+        "defaults": []
+      },
+      {
+        "name": "_gru_seed",
+        "line": 42,
+        "defaults": []
+      },
+      {
+        "name": "_lgbm",
+        "line": 53,
+        "defaults": []
+      },
+      {
+        "name": "available_models",
+        "line": 60,
+        "defaults": []
+      },
+      {
+        "name": "_gru_purged",
+        "line": 75,
+        "defaults": []
+      },
+      {
+        "name": "checkpoint_family",
+        "line": 86,
+        "defaults": []
+      },
+      {
+        "name": "forecast_issue",
+        "line": 96,
+        "defaults": [
+          "'GRU_V3'"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\forecasting\\data.py",
+    "numeric_literals": 49,
+    "functions": [
+      {
+        "name": "load_arrays",
+        "line": 48,
+        "defaults": []
+      },
+      {
+        "name": "_ffill",
+        "line": 54,
+        "defaults": []
+      },
+      {
+        "name": "_age",
+        "line": 59,
+        "defaults": [
+          "24"
+        ]
+      },
+      {
+        "name": "issue_indices",
+        "line": 70,
+        "defaults": [
+          "1",
+          "None"
+        ]
+      },
+      {
+        "name": "feature_names",
+        "line": 113,
+        "defaults": []
+      },
+      {
+        "name": "build",
+        "line": 125,
+        "defaults": []
+      },
+      {
+        "name": "fit",
+        "line": 93,
+        "defaults": [
+          "None"
+        ]
+      },
+      {
+        "name": "pool",
+        "line": 94,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\forecasting\\baselines.py",
+    "numeric_literals": 39,
+    "functions": [
+      {
+        "name": "summarize",
+        "line": 20,
+        "defaults": []
+      },
+      {
+        "name": "persistence",
+        "line": 28,
+        "defaults": []
+      },
+      {
+        "name": "fit_lgbm",
+        "line": 35,
+        "defaults": [
+          "400",
+          "20260001"
+        ]
+      },
+      {
+        "name": "predict_lgbm",
+        "line": 55,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\summarize_sens.py",
+    "numeric_literals": 10,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\summarize_phase45.py",
+    "numeric_literals": 16,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\summarize_matched.py",
+    "numeric_literals": 7,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\summarize_expanded.py",
+    "numeric_literals": 30,
+    "functions": [
+      {
+        "name": "parse_envname",
+        "line": 17,
+        "defaults": []
+      },
+      {
+        "name": "family",
+        "line": 26,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\run_matched.py",
+    "numeric_literals": 17,
+    "functions": [
+      {
+        "name": "residual_pool",
+        "line": 28,
+        "defaults": [
+          "'V3'",
+          "20260001"
+        ]
+      },
+      {
+        "name": "work",
+        "line": 44,
+        "defaults": []
+      },
+      {
+        "name": "main",
+        "line": 78,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\mesh_footprint_summary.py",
+    "numeric_literals": 13,
+    "functions": [
+      {
+        "name": "load",
+        "line": 9,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_sens_specs.py",
+    "numeric_literals": 16,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_pilot_specs.py",
+    "numeric_literals": 7,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_phase45_specs.py",
+    "numeric_literals": 94,
+    "functions": [
+      {
+        "name": "add",
+        "line": 50,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_mesh_specs.py",
+    "numeric_literals": 10,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_meshfp_specs.py",
+    "numeric_literals": 11,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_expanded_specs.py",
+    "numeric_literals": 22,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_expanded2_specs.py",
+    "numeric_literals": 2,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\iec_steady_reference.py",
+    "numeric_literals": 60,
+    "functions": [
+      {
+        "name": "steady_rating_kennelly",
+        "line": 33,
+        "defaults": [
+          "90.0"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\02_amplitude_alpha_rerun\\12_four_model_rerun.py",
+    "numeric_literals": 206,
+    "functions": [
+      {
+        "name": "sim",
+        "line": 48,
+        "defaults": []
+      },
+      {
+        "name": "alpha_series",
+        "line": 71,
+        "defaults": []
+      },
+      {
+        "name": "predict",
+        "line": 75,
+        "defaults": []
+      },
+      {
+        "name": "ep_mse",
+        "line": 82,
+        "defaults": []
+      },
+      {
+        "name": "fit",
+        "line": 84,
+        "defaults": []
+      },
+      {
+        "name": "centers",
+        "line": 106,
+        "defaults": []
+      },
+      {
+        "name": "amp_phase",
+        "line": 110,
+        "defaults": []
+      },
+      {
+        "name": "paired",
+        "line": 154,
+        "defaults": [
+          "5000"
+        ]
+      },
+      {
+        "name": "resid",
+        "line": 85,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\02_amplitude_alpha_rerun\\11_episode_table.py",
+    "numeric_literals": 57,
+    "functions": [
+      {
+        "name": "amp",
+        "line": 39,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\02_amplitude_alpha_rerun\\10_windowed_alpha.py",
+    "numeric_literals": 117,
+    "functions": [
+      {
+        "name": "load",
+        "line": 20,
+        "defaults": []
+      },
+      {
+        "name": "cn",
+        "line": 40,
+        "defaults": []
+      },
+      {
+        "name": "amp",
+        "line": 50,
+        "defaults": []
+      },
+      {
+        "name": "episodes",
+        "line": 58,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\02_amplitude_alpha_rerun\\09_amplitude_check.py",
+    "numeric_literals": 200,
+    "functions": [
+      {
+        "name": "load_station",
+        "line": 26,
+        "defaults": []
+      },
+      {
+        "name": "cn",
+        "line": 43,
+        "defaults": [
+          "1"
+        ]
+      },
+      {
+        "name": "harm_amp",
+        "line": 90,
+        "defaults": [
+          "24"
+        ]
+      },
+      {
+        "name": "metrics",
+        "line": 96,
+        "defaults": []
+      },
+      {
+        "name": "scan",
+        "line": 105,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\evaluation\\forecast_eval.py",
+    "numeric_literals": 26,
+    "functions": [
+      {
+        "name": "errors",
+        "line": 16,
+        "defaults": []
+      },
+      {
+        "name": "score_table",
+        "line": 21,
+        "defaults": []
+      },
+      {
+        "name": "by_lead",
+        "line": 34,
+        "defaults": []
+      },
+      {
+        "name": "paired_diff",
+        "line": 45,
+        "defaults": [
+          "(0, 72)",
+          "500",
+          "0"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\data\\loader.py",
+    "numeric_literals": 27,
+    "functions": [
+      {
+        "name": "available_stations",
+        "line": 35,
+        "defaults": [
+          "PHASE3_DIR"
+        ]
+      },
+      {
+        "name": "station_years",
+        "line": 40,
+        "defaults": [
+          "PHASE3_DIR"
+        ]
+      },
+      {
+        "name": "load_station_all_years",
+        "line": 45,
+        "defaults": [
+          "PHASE3_DIR"
+        ]
+      },
+      {
+        "name": "load_event_inventory",
+        "line": 68,
+        "defaults": [
+          "RESULTS_DIR"
+        ]
+      },
+      {
+        "name": "load_issue_inventory",
+        "line": 79,
+        "defaults": [
+          "RESULTS_DIR"
+        ]
+      },
+      {
+        "name": "load_forecast_scores",
+        "line": 89,
+        "defaults": [
+          "RESULTS_DIR"
+        ]
+      },
+      {
+        "name": "load_station_metadata",
+        "line": 96,
+        "defaults": []
+      },
+      {
+        "name": "slice_window",
+        "line": 102,
+        "defaults": [
+          "168",
+          "72"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\cable\\c02_materials.py",
+    "numeric_literals": 22,
+    "functions": [
+      {
+        "name": "conductivity_curve",
+        "line": 34,
+        "defaults": [
+          "50"
+        ]
+      },
+      {
+        "name": "all_conductivity_curves",
+        "line": 52,
+        "defaults": []
+      },
+      {
+        "name": "wilson_table",
+        "line": 60,
+        "defaults": []
+      },
+      {
+        "name": "johansen_available",
+        "line": 66,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\cable\\c01_darmstadt_audit.py",
+    "numeric_literals": 1,
+    "functions": [
+      {
+        "name": "reconstruction_summary",
+        "line": 10,
+        "defaults": []
+      },
+      {
+        "name": "validation_summary",
+        "line": 16,
+        "defaults": []
+      },
+      {
+        "name": "scenario_timeseries",
+        "line": 22,
+        "defaults": []
+      },
+      {
+        "name": "available_scenarios",
+        "line": 34,
+        "defaults": []
+      },
+      {
+        "name": "timeseries_pngs",
+        "line": 38,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\assessment\\service.py",
+    "numeric_literals": 19,
+    "functions": [
+      {
+        "name": "build_cfg",
+        "line": 41,
+        "defaults": [
+          "250.0",
+          "250.0"
+        ]
+      },
+      {
+        "name": "_traj",
+        "line": 56,
+        "defaults": []
+      },
+      {
+        "name": "assess",
+        "line": 61,
+        "defaults": [
+          "'GRU_V3'",
+          "'PGE_ref_30in'",
+          "90.0",
+          "250.0",
+          "250.0",
+          "25.0",
+          "True"
+        ]
+      },
+      {
+        "name": "_finish",
+        "line": 102,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\assessment\\coupled_service.py",
+    "numeric_literals": 41,
+    "functions": [
+      {
+        "name": "hyd",
+        "line": 38,
+        "defaults": []
+      },
+      {
+        "name": "add_bedding",
+        "line": 46,
+        "defaults": []
+      },
+      {
+        "name": "build_case",
+        "line": 58,
+        "defaults": []
+      },
+      {
+        "name": "make_model",
+        "line": 81,
+        "defaults": []
+      },
+      {
+        "name": "assess_coupled",
+        "line": 105,
+        "defaults": [
+          "'GRU_V3'"
+        ]
+      },
+      {
+        "name": "_save",
+        "line": 158,
+        "defaults": []
+      },
+      {
+        "name": "_clip_init",
+        "line": 88,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\app\\main.py",
+    "numeric_literals": 246,
+    "functions": [
+      {
+        "name": "_station_df",
+        "line": 129,
+        "defaults": []
+      },
+      {
+        "name": "_events",
+        "line": 132,
+        "defaults": []
+      },
+      {
+        "name": "_issues",
+        "line": 135,
+        "defaults": []
+      },
+      {
+        "name": "styled_fig",
+        "line": 140,
+        "defaults": [
+          "420"
+        ]
+      },
+      {
+        "name": "ts_fig",
+        "line": 145,
+        "defaults": [
+          "None"
+        ]
+      },
+      {
+        "name": "section",
+        "line": 166,
+        "defaults": []
+      },
+      {
+        "name": "_build_2d_cfg",
+        "line": 175,
+        "defaults": []
+      },
+      {
+        "name": "_run_2d_snapshots",
+        "line": 253,
+        "defaults": [
+          "2"
+        ]
+      },
+      {
+        "name": "circ",
+        "line": 681,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation\\validate_mf_iv.py",
+    "numeric_literals": 30,
+    "functions": [
+      {
+        "name": "compute_model_conductor_temp",
+        "line": 57,
+        "defaults": [
+          "CENTROID_DEPTH_M",
+          "1.0"
+        ]
+      },
+      {
+        "name": "run_validation",
+        "line": 86,
+        "defaults": [
+          "'sand'"
+        ]
+      },
+      {
+        "name": "print_summary",
+        "line": 142,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation\\load_darmstadt.py",
+    "numeric_literals": 11,
+    "functions": [
+      {
+        "name": "_load_sheet",
+        "line": 43,
+        "defaults": [
+          "4"
+        ]
+      },
+      {
+        "name": "load_mf_iv_cl",
+        "line": 74,
+        "defaults": []
+      },
+      {
+        "name": "load_mf_iv_evu",
+        "line": 84,
+        "defaults": []
+      },
+      {
+        "name": "load_mf_iv_pv",
+        "line": 89,
+        "defaults": []
+      },
+      {
+        "name": "load_sf_v_vi",
+        "line": 94,
+        "defaults": []
+      },
+      {
+        "name": "load_mf_iii_cl",
+        "line": 103,
+        "defaults": []
+      },
+      {
+        "name": "load_weather",
+        "line": 112,
+        "defaults": []
+      },
+      {
+        "name": "load_bedding_properties",
+        "line": 130,
+        "defaults": []
+      },
+      {
+        "name": "load_th_curves",
+        "line": 136,
+        "defaults": []
+      },
+      {
+        "name": "load_load_profiles",
+        "line": 147,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\02_soil_thermal_properties\\wilson_lookup.py",
+    "numeric_literals": 72,
+    "functions": [
+      {
+        "name": "texture_to_class",
+        "line": 46,
+        "defaults": []
+      },
+      {
+        "name": "johansen_params_from_texture",
+        "line": 71,
+        "defaults": [
+          "None",
+          "None"
+        ]
+      },
+      {
+        "name": "load_wilson_table",
+        "line": 107,
+        "defaults": []
+      },
+      {
+        "name": "get_station_soil_params",
+        "line": 130,
+        "defaults": [
+          "50.0"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\02_soil_thermal_properties\\johansen.py",
+    "numeric_literals": 71,
+    "functions": [
+      {
+        "name": "lambda_solid",
+        "line": 41,
+        "defaults": []
+      },
+      {
+        "name": "lambda_dry",
+        "line": 50,
+        "defaults": []
+      },
+      {
+        "name": "lambda_saturated",
+        "line": 61,
+        "defaults": []
+      },
+      {
+        "name": "kersten_number",
+        "line": 71,
+        "defaults": []
+      },
+      {
+        "name": "johansen_lambda",
+        "line": 85,
+        "defaults": [
+          "True"
+        ]
+      },
+      {
+        "name": "lambda_to_rho_Ccm_per_W",
+        "line": 119,
+        "defaults": []
+      },
+      {
+        "name": "rho_Ccm_per_W_to_lambda",
+        "line": 130,
+        "defaults": []
+      },
+      {
+        "name": "volumetric_heat_capacity",
+        "line": 135,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\01_cable_thermal_model\\neher_mcgrath.py",
+    "numeric_literals": 104,
+    "functions": [
+      {
+        "name": "inches_to_m",
+        "line": 25,
+        "defaults": []
+      },
+      {
+        "name": "m_to_inches",
+        "line": 26,
+        "defaults": []
+      },
+      {
+        "name": "ft_to_m",
+        "line": 27,
+        "defaults": []
+      },
+      {
+        "name": "Ccm_W_to_Km_W",
+        "line": 28,
+        "defaults": []
+      },
+      {
+        "name": "dc_resistance_at_temp",
+        "line": 38,
+        "defaults": [
+          "234.5"
+        ]
+      },
+      {
+        "name": "ys_factor",
+        "line": 53,
+        "defaults": [
+          "60.0"
+        ]
+      },
+      {
+        "name": "yp_factor",
+        "line": 70,
+        "defaults": [
+          "60.0"
+        ]
+      },
+      {
+        "name": "T_insulation",
+        "line": 96,
+        "defaults": []
+      },
+      {
+        "name": "T_jacket",
+        "line": 110,
+        "defaults": []
+      },
+      {
+        "name": "T_duct",
+        "line": 122,
+        "defaults": []
+      },
+      {
+        "name": "T_soil",
+        "line": 134,
+        "defaults": [
+          "3",
+          "inches_to_m(7.5)",
+          "1.0",
+          "0.00716",
+          "60.0"
+        ]
+      },
+      {
+        "name": "dielectric_temp_rise",
+        "line": 174,
+        "defaults": [
+          "60.0"
+        ]
+      },
+      {
+        "name": "ampacity",
+        "line": 197,
+        "defaults": []
+      },
+      {
+        "name": "conductor_temperature",
+        "line": 216,
+        "defaults": []
+      },
+      {
+        "name": "load_factor_correction",
+        "line": 238,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\01_cable_thermal_model\\cable_params.py",
+    "numeric_literals": 65,
+    "functions": [
+      {
+        "name": "ohm_per_km_to_ohm_per_m",
+        "line": 26,
+        "defaults": []
+      },
+      {
+        "name": "ft_per_kft_to_m",
+        "line": 27,
+        "defaults": []
+      },
+      {
+        "name": "inches_to_m",
+        "line": 28,
+        "defaults": []
+      },
+      {
+        "name": "cm_per_W_to_Km_per_W",
+        "line": 29,
+        "defaults": []
+      },
+      {
+        "name": "cable_centre_depth_m",
+        "line": 44,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_smoke_coupled.py",
+    "numeric_literals": 21,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_patch_solver_props.py",
+    "numeric_literals": 1,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_patch_newton.py",
+    "numeric_literals": 1,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_steps2.py",
+    "numeric_literals": 17,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_steps.py",
+    "numeric_literals": 15,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_hydro_real2.py",
+    "numeric_literals": 20,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_hydro_real.py",
+    "numeric_literals": 12,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_energy.py",
+    "numeric_literals": 10,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_check_jacobian.py",
+    "numeric_literals": 30,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\unresolved_probe.py",
+    "numeric_literals": 9,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_substep.py",
+    "numeric_literals": 2,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_scales.py",
+    "numeric_literals": 2,
+    "functions": [
+      {
+        "name": "patch",
+        "line": 4,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_runner.py",
+    "numeric_literals": 3,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_purge.py",
+    "numeric_literals": 2,
+    "functions": [
+      {
+        "name": "patch",
+        "line": 3,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_prescribe.py",
+    "numeric_literals": 7,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_mfiii.py",
+    "numeric_literals": 2,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_inference2.py",
+    "numeric_literals": 2,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_hyp2.py",
+    "numeric_literals": 5,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_hyp.py",
+    "numeric_literals": 2,
+    "functions": [
+      {
+        "name": "patch",
+        "line": 3,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_footprint.py",
+    "numeric_literals": 2,
+    "functions": [
+      {
+        "name": "patch",
+        "line": 3,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_kscale10b.py",
+    "numeric_literals": 20,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_kscale10.py",
+    "numeric_literals": 9,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_jac.py",
+    "numeric_literals": 48,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_fail_case2.py",
+    "numeric_literals": 24,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_fail_case.py",
+    "numeric_literals": 20,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\check_lgbm_units.py",
+    "numeric_literals": 20,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\check_inference.py",
+    "numeric_literals": 13,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\check_bed_curves.py",
+    "numeric_literals": 18,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\train_purged.py",
+    "numeric_literals": 18,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\train_multiseed.py",
+    "numeric_literals": 16,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\test_app_pages.py",
+    "numeric_literals": 9,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\smoke_assess.py",
+    "numeric_literals": 3,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\scan_admissible_cases.py",
+    "numeric_literals": 5,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\save_lgbm.py",
+    "numeric_literals": 7,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\run_geographic_transfer.py",
+    "numeric_literals": 33,
+    "functions": [
+      {
+        "name": "_persist_sm0",
+        "line": 53,
+        "defaults": []
+      },
+      {
+        "name": "build_split",
+        "line": 58,
+        "defaults": [
+          "None"
+        ]
+      },
+      {
+        "name": "main",
+        "line": 75,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\matched_comparison.py",
+    "numeric_literals": 10,
+    "functions": [
+      {
+        "name": "main",
+        "line": 43,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\generate_figures_and_tables.py",
+    "numeric_literals": 216,
+    "functions": [
+      {
+        "name": "fig01_benchmark",
+        "line": 52,
+        "defaults": []
+      },
+      {
+        "name": "fig02_multidepth",
+        "line": 115,
+        "defaults": []
+      },
+      {
+        "name": "fig03_coverage_and_geotransfer",
+        "line": 177,
+        "defaults": []
+      },
+      {
+        "name": "fig04_numerics",
+        "line": 238,
+        "defaults": []
+      },
+      {
+        "name": "fig05_darmstadt",
+        "line": 295,
+        "defaults": []
+      },
+      {
+        "name": "fig06_matched_ampacity",
+        "line": 373,
+        "defaults": []
+      },
+      {
+        "name": "fig07_engineering",
+        "line": 434,
+        "defaults": []
+      },
+      {
+        "name": "fig08_climate_and_uncertainty",
+        "line": 506,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\evaluate_vs_baselines.py",
+    "numeric_literals": 54,
+    "functions": [
+      {
+        "name": "per_event_stats",
+        "line": 41,
+        "defaults": [
+          "72"
+        ]
+      },
+      {
+        "name": "boot",
+        "line": 53,
+        "defaults": [
+          "2000",
+          "42"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\evaluate_interval_coverage.py",
+    "numeric_literals": 32,
+    "functions": [
+      {
+        "name": "load_split",
+        "line": 35,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\evaluate_forecasts.py",
+    "numeric_literals": 2,
+    "functions": [
+      {
+        "name": "err",
+        "line": 45,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\evaluate_common_mask.py",
+    "numeric_literals": 46,
+    "functions": [
+      {
+        "name": "issue_mae",
+        "line": 100,
+        "defaults": []
+      },
+      {
+        "name": "paired",
+        "line": 109,
+        "defaults": [
+          "2000",
+          "42"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\build_population_attrition.py",
+    "numeric_literals": 25,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\audit_forecast_protocol.py",
+    "numeric_literals": 31,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\00_data_audit\\inspect_workbook.py",
+    "numeric_literals": 6,
+    "functions": [
+      {
+        "name": "inspect",
+        "line": 18,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\00_data_audit\\audit_workbook.py",
+    "numeric_literals": 23,
+    "functions": [
+      {
+        "name": "audit",
+        "line": 22,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation_v2\\validate_v2_rev0_first_run.py",
+    "numeric_literals": 184,
+    "functions": [
+      {
+        "name": "trefoil_G",
+        "line": 65,
+        "defaults": [
+          "TREFOIL",
+          "D_CABLE"
+        ]
+      },
+      {
+        "name": "q_prime",
+        "line": 88,
+        "defaults": []
+      },
+      {
+        "name": "load_tables",
+        "line": 94,
+        "defaults": []
+      },
+      {
+        "name": "series",
+        "line": 103,
+        "defaults": []
+      },
+      {
+        "name": "weather",
+        "line": 109,
+        "defaults": []
+      },
+      {
+        "name": "log_sensor",
+        "line": 118,
+        "defaults": []
+      },
+      {
+        "name": "lambda_curve",
+        "line": 124,
+        "defaults": []
+      },
+      {
+        "name": "lam_at",
+        "line": 136,
+        "defaults": []
+      },
+      {
+        "name": "align",
+        "line": 145,
+        "defaults": []
+      },
+      {
+        "name": "quasi_steady",
+        "line": 151,
+        "defaults": [
+          "24.0",
+          "0.03",
+          "0.5"
+        ]
+      },
+      {
+        "name": "cond_from_sheath",
+        "line": 165,
+        "defaults": [
+          "30"
+        ]
+      },
+      {
+        "name": "sheath_model",
+        "line": 173,
+        "defaults": [
+          "60"
+        ]
+      },
+      {
+        "name": "conductor_model",
+        "line": 183,
+        "defaults": [
+          "40"
+        ]
+      },
+      {
+        "name": "rho_eff_from_sheath",
+        "line": 191,
+        "defaults": []
+      },
+      {
+        "name": "rho_eff_from_conductor",
+        "line": 197,
+        "defaults": []
+      },
+      {
+        "name": "stats",
+        "line": 202,
+        "defaults": []
+      },
+      {
+        "name": "run_tests",
+        "line": 210,
+        "defaults": []
+      },
+      {
+        "name": "run_mf_iii",
+        "line": 247,
+        "defaults": []
+      },
+      {
+        "name": "run_mf_iv",
+        "line": 278,
+        "defaults": []
+      },
+      {
+        "name": "run_sf",
+        "line": 316,
+        "defaults": []
+      },
+      {
+        "name": "main",
+        "line": 378,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation_v2\\validate_v2.py",
+    "numeric_literals": 222,
+    "functions": [
+      {
+        "name": "trefoil_G",
+        "line": 60,
+        "defaults": [
+          "TREFOIL",
+          "D_CABLE"
+        ]
+      },
+      {
+        "name": "q_prime",
+        "line": 78,
+        "defaults": []
+      },
+      {
+        "name": "load_tables",
+        "line": 83,
+        "defaults": []
+      },
+      {
+        "name": "series",
+        "line": 92,
+        "defaults": []
+      },
+      {
+        "name": "weather",
+        "line": 98,
+        "defaults": []
+      },
+      {
+        "name": "log_sensor",
+        "line": 107,
+        "defaults": []
+      },
+      {
+        "name": "lambda_curve",
+        "line": 112,
+        "defaults": []
+      },
+      {
+        "name": "lam_at",
+        "line": 128,
+        "defaults": []
+      },
+      {
+        "name": "in_curve_gap",
+        "line": 137,
+        "defaults": []
+      },
+      {
+        "name": "align",
+        "line": 146,
+        "defaults": []
+      },
+      {
+        "name": "quasi_steady",
+        "line": 151,
+        "defaults": [
+          "None",
+          "24.0",
+          "0.03",
+          "0.5",
+          "1.0",
+          "1.0",
+          "23.5"
+        ]
+      },
+      {
+        "name": "cond_from_sheath",
+        "line": 171,
+        "defaults": [
+          "30"
+        ]
+      },
+      {
+        "name": "sheath_model",
+        "line": 178,
+        "defaults": [
+          "60"
+        ]
+      },
+      {
+        "name": "conductor_model",
+        "line": 185,
+        "defaults": [
+          "40"
+        ]
+      },
+      {
+        "name": "rho_eff_from_sheath",
+        "line": 192,
+        "defaults": []
+      },
+      {
+        "name": "rho_eff_from_conductor",
+        "line": 199,
+        "defaults": []
+      },
+      {
+        "name": "stats",
+        "line": 203,
+        "defaults": []
+      },
+      {
+        "name": "run_tests",
+        "line": 210,
+        "defaults": []
+      },
+      {
+        "name": "subsets",
+        "line": 248,
+        "defaults": [
+          "None"
+        ]
+      },
+      {
+        "name": "run_mf_iii",
+        "line": 255,
+        "defaults": []
+      },
+      {
+        "name": "mf_iv_scenarios",
+        "line": 289,
+        "defaults": []
+      },
+      {
+        "name": "run_mf_iv",
+        "line": 304,
+        "defaults": []
+      },
+      {
+        "name": "run_sf",
+        "line": 335,
+        "defaults": []
+      },
+      {
+        "name": "main",
+        "line": 399,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\05_dynamic_ampacity\\run_corrected_depth.py",
+    "numeric_literals": 13,
+    "functions": []
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\05_dynamic_ampacity\\run_all_stations.py",
+    "numeric_literals": 18,
+    "functions": [
+      {
+        "name": "station_stats",
+        "line": 143,
+        "defaults": []
+      },
+      {
+        "name": "_theta_to_rho",
+        "line": 175,
+        "defaults": []
+      },
+      {
+        "name": "main",
+        "line": 187,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\05_dynamic_ampacity\\dynamic_ampacity_pipeline.py",
+    "numeric_literals": 89,
+    "functions": [
+      {
+        "name": "compute_dynamic_ampacity_series",
+        "line": 99,
+        "defaults": [
+          "0.66",
+          "None"
+        ]
+      },
+      {
+        "name": "load_uscrn_station",
+        "line": 143,
+        "defaults": []
+      },
+      {
+        "name": "load_npz_station",
+        "line": 160,
+        "defaults": []
+      },
+      {
+        "name": "run_station",
+        "line": 215,
+        "defaults": [
+          "None",
+          "0.66",
+          "None"
+        ]
+      },
+      {
+        "name": "print_summary",
+        "line": 318,
+        "defaults": []
+      },
+      {
+        "name": "plot_series",
+        "line": 335,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\06_sensitivity\\sensitivity_analysis.py",
+    "numeric_literals": 71,
+    "functions": [
+      {
+        "name": "ampacity_for_rho_and_Ta",
+        "line": 52,
+        "defaults": [
+          "None",
+          "105.0"
+        ]
+      },
+      {
+        "name": "rho_sensitivity",
+        "line": 64,
+        "defaults": []
+      },
+      {
+        "name": "Ta_sensitivity",
+        "line": 108,
+        "defaults": []
+      },
+      {
+        "name": "depth_reference_sensitivity",
+        "line": 144,
+        "defaults": []
+      },
+      {
+        "name": "load_factor_sensitivity",
+        "line": 171,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api\\soilsens_api.py",
+    "numeric_literals": 88,
+    "functions": [
+      {
+        "name": "_r",
+        "line": 44,
+        "defaults": [
+          "2"
+        ]
+      },
+      {
+        "name": "_clean",
+        "line": 49,
+        "defaults": []
+      },
+      {
+        "name": "git_commit",
+        "line": 61,
+        "defaults": []
+      },
+      {
+        "name": "forecast",
+        "line": 67,
+        "defaults": [
+          "'GRUr_V4'"
+        ]
+      },
+      {
+        "name": "stations",
+        "line": 91,
+        "defaults": []
+      },
+      {
+        "name": "results",
+        "line": 108,
+        "defaults": []
+      },
+      {
+        "name": "_run_assess",
+        "line": 135,
+        "defaults": []
+      },
+      {
+        "name": "make_handler",
+        "line": 229,
+        "defaults": []
+      },
+      {
+        "name": "table",
+        "line": 123,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 160,
+        "defaults": []
+      },
+      {
+        "name": "key",
+        "line": 166,
+        "defaults": []
+      },
+      {
+        "name": "seed",
+        "line": 169,
+        "defaults": []
+      },
+      {
+        "name": "submit",
+        "line": 189,
+        "defaults": []
+      },
+      {
+        "name": "_done",
+        "line": 208,
+        "defaults": []
+      },
+      {
+        "name": "view",
+        "line": 220,
+        "defaults": []
+      },
+      {
+        "name": "log_message",
+        "line": 237,
+        "defaults": []
+      },
+      {
+        "name": "_send",
+        "line": 239,
+        "defaults": [
+          "'application/json'"
+        ]
+      },
+      {
+        "name": "do_OPTIONS",
+        "line": 249,
+        "defaults": []
+      },
+      {
+        "name": "do_GET",
+        "line": 251,
+        "defaults": []
+      },
+      {
+        "name": "do_POST",
+        "line": 270,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api\\nptorch_shim.py",
+    "numeric_literals": 4,
+    "functions": [
+      {
+        "name": "install",
+        "line": 8,
+        "defaults": []
+      },
+      {
+        "name": "replicated_forecast",
+        "line": 16,
+        "defaults": []
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api\\npgru.py",
+    "numeric_literals": 18,
+    "functions": [
+      {
+        "name": "load_pt",
+        "line": 14,
+        "defaults": []
+      },
+      {
+        "name": "sig",
+        "line": 33,
+        "defaults": []
+      },
+      {
+        "name": "gru_forward",
+        "line": 35,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 5,
+        "defaults": []
+      },
+      {
+        "name": "__new__",
+        "line": 6,
+        "defaults": []
+      },
+      {
+        "name": "__setstate__",
+        "line": 7,
+        "defaults": []
+      },
+      {
+        "name": "__call__",
+        "line": 8,
+        "defaults": []
+      },
+      {
+        "name": "__init__",
+        "line": 11,
+        "defaults": []
+      },
+      {
+        "name": "rebuild",
+        "line": 16,
+        "defaults": []
+      },
+      {
+        "name": "find_class",
+        "line": 21,
+        "defaults": []
+      },
+      {
+        "name": "persistent_load",
+        "line": 28,
+        "defaults": []
+      }
+    ]
+  }
+]

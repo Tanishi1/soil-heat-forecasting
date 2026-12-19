@@ -1,0 +1,57 @@
+{
+  "commit": "9eef56c615db7a83834db368c9407d9e84ae9590",
+  "counts": {
+    "historical_or_evidence": {
+      "files": 3862,
+      "lines": 500332,
+      "numeric_literals": 203806
+    },
+    "other": {
+      "files": 6,
+      "lines": 1371,
+      "numeric_literals": 268
+    },
+    "runner_or_research": {
+      "files": 215,
+      "lines": 22671,
+      "numeric_literals": 9988
+    },
+    "scientific_library": {
+      "files": 40,
+      "lines": 4369,
+      "numeric_literals": 1476
+    },
+    "test": {
+      "files": 36,
+      "lines": 3126,
+      "numeric_literals": 2719
+    }
+  },
+  "parse_errors": [
+    {
+      "path": "research/20261217_electrical_corrections_checkpoint/work/implementation/coupled_methods.py",
+      "error": "unexpected indent (<unknown>, line 1)"
+    },
+    {
+      "path": "research/20261217_electrical_corrections_checkpoint/work/implementation/hydro_methods.py",
+      "error": "unexpected indent (<unknown>, line 1)"
+    },
+    {
+      "path": "research/20261217_physics_checkpoint/work/implementation/coupled_methods.py",
+      "error": "unexpected indent (<unknown>, line 1)"
+    },
+    {
+      "path": "research/20261217_physics_checkpoint/work/implementation/hydro_methods.py",
+      "error": "unexpected indent (<unknown>, line 1)"
+    },
+    {
+      "path": "research/20261217_resume_engineering_checkpoint/work/implementation/coupled_methods.py",
+      "error": "unexpected indent (<unknown>, line 1)"
+    },
+    {
+      "path": "research/20261217_resume_engineering_checkpoint/work/implementation/hydro_methods.py",
+      "error": "unexpected indent (<unknown>, line 1)"
+    }
+  ],
+  "method": "Every tracked Python source parsed, numeric literals with statement/function context. Inventory is not evidence that each choice is justified; historical snapshots are distinguished from executable libraries/runners."
+}

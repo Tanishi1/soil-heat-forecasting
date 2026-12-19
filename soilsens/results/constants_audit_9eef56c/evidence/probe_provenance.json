@@ -1,0 +1,5 @@
+{
+  "source_commit": "9eef56c615db7a83834db368c9407d9e84ae9590",
+  "probe_sha256": "95a8bb6e6634b48501ba7668bbb58b3c2f77941aa95d1cef85c6fb458876b4da",
+  "scope": "Read-only data and constitutive diagnostics; no production parameter modifications, optimization, retraining, or experimental full-run claims."
+}

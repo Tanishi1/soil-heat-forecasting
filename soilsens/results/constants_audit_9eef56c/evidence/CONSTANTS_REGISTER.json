@@ -1,0 +1,862 @@
+[
+  {
+    "id": "C001",
+    "category": "material assignment",
+    "path": "soilsens/src/assessment/coupled_service.py",
+    "line": 37,
+    "values": "phi sand .391; silt .356; loam .364; FBF .404",
+    "judgment": "Measured Darmstadt porosities verified against paper Table2; not arbitrary universal bounds.",
+    "result_impact": "Pierre clay proxy mismatch reproduced;377/845 observed values exceed sand phi; historical clipping changes387.",
+    "next_action": "Retain measured values; require characterized site/installation mapping, not larger phi to force pass."
+  },
+  {
+    "id": "C002",
+    "category": "material assignment",
+    "path": "soilsens/src/assessment/coupled_service.py",
+    "line": 70,
+    "values": "default native_proxy=sand",
+    "judgment": "Unsupported as a characterization of every USCRN station; acceptable only as declared hypothetical installation.",
+    "result_impact": "Actual coverage and moisture/head/conductivity depend on proxy even when theta<phi.",
+    "next_action": "Separate specified sand scenarios from real station-soil predictions."
+  },
+  {
+    "id": "C003",
+    "category": "clipping",
+    "path": "soilsens/src/physics/environment.py",
+    "line": 164,
+    "values": "theta_r+.0003; phi-.0003",
+    "judgment": "Legacy numerical margin is heuristic; strict policy is current default.",
+    "result_impact": "Pierre maximum legacy removal .1303 m3/m3; no correct clay counterfactual rating available.",
+    "next_action": "Keep legacy only as named diagnostic; never clip observations for predictive evidence."
+  },
+  {
+    "id": "C004",
+    "category": "material assignment",
+    "path": "proposal/code/07_local_ground_model/make_examples.py",
+    "line": 91,
+    "values": "native phi .40; rho1550; quartz .5",
+    "judgment": "Inherited representative assumptions, not Wilson station measurements.",
+    "result_impact": "Affects native resistance and capacity; inconsistent characterization with hydraulic .391 proxy is exposed, not resolved by tests.",
+    "next_action": "Obtain/reconcile native density, mineral and hydraulic data; do not fit descriptors solely to error."
+  },
+  {
+    "id": "C005",
+    "category": "conductivity convention",
+    "path": "soilsens/src/assessment/physics_profiles.py",
+    "line": 9,
+    "values": "conductive_reference;20C",
+    "judgment": "Physically motivated apparent/conductive decomposition; exact experimental reference T not established.",
+    "result_impact": "New full72h750A screening peaks87.639/89.472/92.489C for10/20/30C;90C classification changes.",
+    "next_action": "Highest-priority measurement-convention reconciliation and robust physical-parameter propagation."
+  },
+  {
+    "id": "C006",
+    "category": "hydraulic descriptor",
+    "path": "soilsens/src/assessment/physics_profiles.py",
+    "line": 8,
+    "values": "clay mass fraction .01",
+    "judgment": "Explicit sand descriptor scenario; not measured at Darmstadt from available table.",
+    "result_impact": "New full72h clay .001 versus .01 changes peak +.46056C; dry-state applicability much stronger than wet enhancement limit.",
+    "next_action": "Measure/bound clay physically; retain as assumption rather than calibrated truth."
+  },
+  {
+    "id": "C007",
+    "category": "literature coefficients",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 296,
+    "values": "Cass:9.5,3,8.5,2.6,power4",
+    "judgment": "Published empirical enhancement formula; justified as a closure, not fundamental constants.",
+    "result_impact": "Drives vapour and reference conductivity subtraction; effect interacts with clay and Tref.",
+    "next_action": "Retain scoped model; do not describe whole transport package as exact HYDRUS/Saito."
+  },
+  {
+    "id": "C008",
+    "category": "literature coefficients",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 439,
+    "values": "thermal-liquid gain7; gamma75.6,.1425,2.38e-4;25C",
+    "judgment": "Gain7 for sand and surface-tension expression corroborated in HYDRUS manual; material applicability conditional.",
+    "result_impact": "Historical controlled electrical tests show substantial drying/temperature effects; not all other changes isolated.",
+    "next_action": "Keep sand scope; gain1 for other materials is a nominal alternative, not a measured correction."
+  },
+  {
+    "id": "C009",
+    "category": "constitutive extrapolation",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 179,
+    "values": "dry endpoint -1e5m;theta1e-8;80nodes",
+    "judgment": "Oven-dry suction scale is literature supported (pF7 in cm); this splice and K continuation are not measured/full PDI.",
+    "result_impact": "Enables severe drying; Kelvin RH at -1e5m20C about .00071; end-point changes dry humidity strongly.",
+    "next_action": "Keep labelled unmeasured tail; obtain dry-range data and independently assess closure."
+  },
+  {
+    "id": "C010",
+    "category": "constitutive extrapolation",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 93,
+    "values": "theta_r=.001",
+    "judgment": "Unmeasured residual parameter affects K-continuation fit and original dry limit.",
+    "result_impact": "Current sand extension removes hard residual floor, but other materials retain original support.",
+    "next_action": "Sensitivity and material-specific retention evidence; no arbitrary zeroing."
+  },
+  {
+    "id": "C011",
+    "category": "constitutive extrapolation",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 94,
+    "values": "air-entry -.01m;wet gap .0002",
+    "judgment": "Assumed interpolation to saturation, not measured near-saturated retention.",
+    "result_impact": "Can affect rainfall/rewetting, especially pressure/capacity; not an explanation proven for Pierre.",
+    "next_action": "Bound from wet-range measurements; keep separate from porosity correction."
+  },
+  {
+    "id": "C012",
+    "category": "constitutive extrapolation",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 94,
+    "values": "Ss1e-4/m;maxpositivehead20m;60nodes",
+    "judgment": "Numerical/physical regularization with unmeasured compressibility.",
+    "result_impact": "Controls pressurized storage; cannot infer physical infeasibility when lookup head cap reached.",
+    "next_action": "Check head-cap exposure and wet-front/storage sensitivity."
+  },
+  {
+    "id": "C013",
+    "category": "constitutive approximation",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 125,
+    "values": "min log-suction slope .05 per theta",
+    "judgment": "Numerical monotonicity regularization, not a soil law.",
+    "result_impact": "Fresh probe max smoothing suction ratio1.0001124; tiny on these materials, unlike other assumptions.",
+    "next_action": "Retain quantified regularization; no claim all table-resolution errors are equally tiny."
+  },
+  {
+    "id": "C014",
+    "category": "constitutive approximation",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 93,
+    "values": "600nodes;VG bounds alpha1e-4..50;n1.05..8",
+    "judgment": "Resolution and optimizer domain are implementation choices, not measurements. Fits not at bounds in tested four materials.",
+    "result_impact": "300/600/1200 probes change K up to .10344 log10 units (silt coarse); end-to-end effects not established.",
+    "next_action": "Converge constitutive tables as well as spatial mesh."
+  },
+  {
+    "id": "C015",
+    "category": "constitutive extrapolation",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 90,
+    "values": "VG continuation outside measured K",
+    "judgment": "Fitted to measured WRC but used to extrapolate K; scientific assumption with variable fit quality.",
+    "result_impact": "RMS log10 suction FBF .582,sand .310,silt .081,loam .316; no dry-K identification.",
+    "next_action": "Retain fit quality and K exposure; fit film model only with suitable evidence."
+  },
+  {
+    "id": "C016",
+    "category": "constitutive extrapolation",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 168,
+    "values": "fallback Ks1e-6 m/s",
+    "judgment": "Arbitrary generic fallback if measured K absent.",
+    "result_impact": "Fresh probe all four active Darmstadt materials have measured K; fallback inactive for these results.",
+    "next_action": "Refuse or require explicit Ks for future unsupported materials."
+  },
+  {
+    "id": "C017",
+    "category": "numerical floor",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 170,
+    "values": "K floor1e-22m/s;division floors1e-30",
+    "judgment": "Numerical protections, not measured conductivities.",
+    "result_impact": "Direct floor transport under extreme1e5m/1mm over840h only3.024e-5mm; does not bound indirect Jacobian/conditioning effects.",
+    "next_action": "Retain guarded floors and test when active; do not mistake extended endpoint K for film physics."
+  },
+  {
+    "id": "C018",
+    "category": "vapour closure",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 93,
+    "values": "constant tortuosity .66;legacy beta4",
+    "judgment": "Literature-inspired but unmeasured choices; constant tortuosity differs from full Saito Millington-Quirk law.",
+    "result_impact": "Beta4 still applies outside sand Cass profile; may materially affect cohesive-soil transport.",
+    "next_action": "Document hybrid closure accurately; physically compare tortuosity laws before adoption."
+  },
+  {
+    "id": "C019",
+    "category": "vapour closure",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 42,
+    "values": "D0=2.17e-5m2/s;T exponent1.75",
+    "judgment": "Empirical air diffusivity correlation; exact provenance weaker than code implies.",
+    "result_impact": "Different from Saito/HYDRUS2.12e-5*(T/273.15)^2; no isolated full-run effect demonstrated.",
+    "next_action": "Cite chosen correlation and validity interval; test alternatives without error fitting."
+  },
+  {
+    "id": "C020",
+    "category": "fluid properties",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 41,
+    "values": "rho1000;cw4182;Lv20=2.45e6;cv1850;Rv461.5;g9.81",
+    "judgment": "Standard engineering approximations, not all exact constants. Enthalpy reference is consistent.",
+    "result_impact": "Temperature/pressure dependence neglected; no evidence these explain tens-of-degrees underprediction.",
+    "next_action": "Retain source and approximation ranges; separate enthalpy reference from conductivity reference."
+  },
+  {
+    "id": "C021",
+    "category": "vapour closure",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 64,
+    "values": "611.2;17.67;243.5;273.15;derivative step .1C",
+    "judgment": "Empirical saturation-pressure formula plus numerical derivative;273.15 is exact conversion.",
+    "result_impact": "Requires high-temperature accuracy audit; derivative step sensitivity inexpensive but not established by conservation.",
+    "next_action": "Compare to reference saturation data and analytic derivative."
+  },
+  {
+    "id": "C022",
+    "category": "optional physics",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 94,
+    "values": "mu coefficients2.414e-5,247.8,133.15;101325Pa;Stefan False",
+    "judgment": "Known viscosity correlation/standard pressure scenario; omitted by recommended profile.",
+    "result_impact": "Optional formulations exist and were tested; disabled does not mean viscosity or stagnant-air effects nonexistent.",
+    "next_action": "Choose from measurement convention/model scope, not least MAE."
+  },
+  {
+    "id": "C023",
+    "category": "boundary forcing",
+    "path": "soilsens/src/physics/coupled.py",
+    "line": 95,
+    "values": "balanced maintained source defaultTrue",
+    "judgment": "Diagnostic steady-background support, not water conservation in an unforced physical soil.",
+    "result_impact": "Source can replenish/remove water; final named profiles explicitly disable it.",
+    "next_action": "Keep diagnostic only and audit source-budget provenance of historical results."
+  },
+  {
+    "id": "C024",
+    "category": "boundary forcing",
+    "path": "soilsens/src/physics/surface.py",
+    "line": 38,
+    "values": "wilting head-153m;field capacity-3.4m",
+    "judgment": "Conventional agronomic approximations; bare-soil evaporation stress law is heuristic.",
+    "result_impact": "Affects rain/evaporation and rewetting; pointwise correction fixes averaging, not stress-law identification.",
+    "next_action": "Bound surface stress with soil/atmospheric evidence."
+  },
+  {
+    "id": "C025",
+    "category": "boundary forcing",
+    "path": "soilsens/src/physics/surface.py",
+    "line": 37,
+    "values": "infiltration cap = wet-end Ktable",
+    "judgment": "Simple no-ponding capacity approximation; no surface pressure or infiltration-capacity dynamics.",
+    "result_impact": "Controls accepted rain/runoff; cannot claim wetting-front realism from mass conservation alone.",
+    "next_action": "Retain simplified scenario scope and surface mesh convergence checks."
+  },
+  {
+    "id": "C026",
+    "category": "boundary forcing",
+    "path": "soilsens/src/physics/surface.py",
+    "line": 124,
+    "values": "Hargreaves .0023,17.8,.408;Ra25MJ/m2/day",
+    "judgment": "FAO56 reference-grass demand;Ra25 is a calendar-unknown scenario, not measured evaporation.",
+    "result_impact": "Final840h weather hindcast depends on demand scenario; paper gives bare surface.",
+    "next_action": "Use actual dates/radiation/meteorological demand where available; keep8/25/42 scenarios separate."
+  },
+  {
+    "id": "C027",
+    "category": "boundary forcing",
+    "path": "soilsens/src/physics/environment.py",
+    "line": 132,
+    "values": "future rain0;potential evaporation0 unless provided",
+    "judgment": "Unavailable input/scenario assumption, not dry-weather prediction.",
+    "result_impact": "Different rainfall availability makes observed-future a broader retrospective forcing reference for surface cases.",
+    "next_action": "Compare matched weather availability; add real weather forecast input before operational wet-weather claims."
+  },
+  {
+    "id": "C028",
+    "category": "boundary forcing",
+    "path": "soilsens/src/physics/environment.py",
+    "line": 43,
+    "values": "linear five-depth profile;hold below1m/above5cm",
+    "judgment": "Explicit extrapolation assumption; not measured surface/deep temperatures.",
+    "result_impact": "Installation to1.5m allowed while deepest observation1m; thermal boundaries may dominate long horizons.",
+    "next_action": "Sensitivity of surface/deep/domain boundaries, especially drought/rain and deep burial."
+  },
+  {
+    "id": "C029",
+    "category": "heat capacity",
+    "path": "proposal/code/07_local_ground_model/cross_section_thermal_solver.py",
+    "line": 43,
+    "values": "fixed porous capacity reference30C",
+    "judgment": "Computational simplification despite available20/70C heat capacities.",
+    "result_impact": "New full72h sand-capacity70 versus30C peak89.031 versus89.472C; not a variable-Cp implementation.",
+    "next_action": "Evaluate temperature-dependent enthalpy consistently before changing production."
+  },
+  {
+    "id": "C030",
+    "category": "electrical source",
+    "path": "proposal/code/07_local_ground_model/make_examples.py",
+    "line": 58,
+    "values": "Cu alpha .00393/K with catalogue R25C",
+    "judgment": "Confirmed standard coefficient is referred to20C; code applies it as coefficient at25C.",
+    "result_impact": "At90C resistance/heating +.39366% versus reference-consistent conversion; fixed-T rating about-.19625% analytically. Full72h diagnostic conversion lowers peak89.472019\u219289.007601C; no current search rerun.",
+    "next_action": "Correct alpha reference semantics with regression and targeted matched reruns after audit."
+  },
+  {
+    "id": "C031",
+    "category": "electrical source",
+    "path": "proposal/code/07_local_ground_model/radial_thermal_solver.py",
+    "line": 288,
+    "values": "I squared;R(T);skin/proximityY;screen lambda;dielectric0",
+    "judgment": "Physical I2R law; loss factors and omitted losses must match actual installation.",
+    "result_impact": "Darmstadt low voltage/open screens support omissions; field energized installations may not share them.",
+    "next_action": "Retain no artificial global loss scaling; use actual bonding/voltage and cable loss data."
+  },
+  {
+    "id": "C032",
+    "category": "electrical source",
+    "path": "proposal/code/07_local_ground_model/make_examples.py",
+    "line": 64,
+    "values": "referenceY=.0074;DarmstadtY=.0034",
+    "judgment": "Derived approximate loss factors; dimensions/resistance sourced, coefficients not universally transferable to other cable sizes/layouts.",
+    "result_impact": "Source says copied assumptions for non-reference sizes; may exceed small forecast-rating benefit.",
+    "next_action": "Recalculate frequency/geometry/bonding loss factors for broader engineering claims."
+  },
+  {
+    "id": "C033",
+    "category": "thermal materials",
+    "path": "proposal/code/07_local_ground_model/make_examples.py",
+    "line": 73,
+    "values": "EPR1/3.5;PVC1/5;duct1/4.8;typical polymerCv",
+    "judgment": "Literature-derived representative values, not measured for every cable product.",
+    "result_impact": "Directly controls layer resistance and thermal inertia; transfer error unquantified independently.",
+    "next_action": "Use manufacturer/lab ranges and distinguish cable-layer uncertainty from soil fitting."
+  },
+  {
+    "id": "C034",
+    "category": "thermal materials",
+    "path": "proposal/code/07_local_ground_model/make_examples.py",
+    "line": 56,
+    "values": "nominal177.3mm2 versus OD-derived192.27mm2",
+    "judgment": "Stranded circular envelope and nominal copper area differ; homogeneous copper capacity/conductivity is an approximation.",
+    "result_impact": "Copper heat inventory can be8.45% above nominal-solid-volume model; total transient effect not established.",
+    "next_action": "Reconcile strand fill/area and capacity before broad cable-size transfer."
+  },
+  {
+    "id": "C035",
+    "category": "duct model",
+    "path": "soilsens/src/physics/installation.py",
+    "line": 96,
+    "values": "eps .9;mean333K;kair .026;sigma5.67e-8",
+    "judgment": "Linearized concentric conduction+radiation; unknown emissivity and temperature; convection omitted.",
+    "result_impact": "Analytic annulus resistance2.974/2.209/1.665Km/W at293/333/373K. Not total cable resistance.",
+    "next_action": "Use nonlinear radiation/convection or physically bounded uncertainty; do not fit emissivity to one case."
+  },
+  {
+    "id": "C036",
+    "category": "geometry",
+    "path": "soilsens/src/physics/installation.py",
+    "line": 105,
+    "values": "cover.762m+duct radius;30in;trench .60m;spacing.30m",
+    "judgment": "Sourced minimum-cover convention plus declared hypothetical geometry; not measured USCRN cable installation.",
+    "result_impact": "Depth correction already changed older results; engineering design conclusions conditional on geometry.",
+    "next_action": "Keep cover/axis distinctions and matched geometry across modes."
+  },
+  {
+    "id": "C037",
+    "category": "geometry",
+    "path": "soilsens/src/physics/installation.py",
+    "line": 107,
+    "values": "burial support .15..1.5m;cover .05m",
+    "judgment": "Implementation support envelope, not universal installation standard.",
+    "result_impact": "Can refuse admissible real designs; values outside sensors rely on extrapolation.",
+    "next_action": "Document supported engineering scenarios; avoid implying all bounds are regulatory."
+  },
+  {
+    "id": "C038",
+    "category": "domain discretization",
+    "path": "soilsens/src/physics/installation.py",
+    "line": 146,
+    "values": "H=max(2,2.5L);X=max(1.8,3L)",
+    "judgment": "Domain heuristic, requires convergence at actual time/material/load.",
+    "result_impact": "Can alter resistance and prehistory; old domain tests do not prove every final scenario converged.",
+    "next_action": "Targeted domain sensitivity of high-load and long-history reference cases."
+  },
+  {
+    "id": "C039",
+    "category": "spatial discretization",
+    "path": "soilsens/src/assessment/physics_profiles.py",
+    "line": 7,
+    "values": "screen4mm8sectors;reference2mm32;surface20/10mm",
+    "judgment": "Evidence-informed discretization, not physical constants.",
+    "result_impact": "Full840h closed1mm64 versus2mm32 differences small; weather-front convergence still incomplete.",
+    "next_action": "Keep convergence limited to tested physics/forcing; do not claim all surface meshes converged."
+  },
+  {
+    "id": "C040",
+    "category": "spatial discretization",
+    "path": "proposal/code/07_local_ground_model/cross_section_thermal_solver.py",
+    "line": 47,
+    "values": "mesh growth .25;pad .01m;end merge .3",
+    "judgment": "Numerical grid-generation heuristics.",
+    "result_impact": "Near-cable fine grid can coexist with coarse surface; cap correction previously needed.",
+    "next_action": "Retain explicit vertical cap and inspect actual cell widths, not nominal labels."
+  },
+  {
+    "id": "C041",
+    "category": "cable discretization",
+    "path": "proposal/code/07_local_ground_model/cross_section_thermal_solver.py",
+    "line": 475,
+    "values": "3conductor nodes;3layer nodes;angular sector counts",
+    "judgment": "Finite-volume resolution choices, tested for radial/angular equivalence and geometry support.",
+    "result_impact": "May affect early transients/hotspots; numerical equivalence does not identify sensor angular location.",
+    "next_action": "Additional radial refinement if early-time comparisons or different cable sizes dominate."
+  },
+  {
+    "id": "C042",
+    "category": "diagnostic constants",
+    "path": "soilsens/src/physics/coupled.py",
+    "line": 196,
+    "values": "ghostk1000;Cv1",
+    "judgment": "Legacy high-conductivity placeholder; final angular Cartesian cable cells are fixed nonphysical ghosts.",
+    "result_impact": "With angular coupling fixed ghosts are excluded from physical storage/links; do not infer physical copper from1000.",
+    "next_action": "Retain tested ghost invariance; keep diagnostic lumped heat bodies separate."
+  },
+  {
+    "id": "C043",
+    "category": "time discretization",
+    "path": "soilsens/src/assessment/final_design.py",
+    "line": 20,
+    "values": "search1h;constant verification .25h;waveform .125h",
+    "judgment": "Evidence-informed numerical increments, not guarantee of continuous-time maximum.",
+    "result_impact": "Full-horizon acceptance checks discrete accepted steps; transient timing may remain unresolved.",
+    "next_action": "Converge maxT/current and waveform transient separately; align load events."
+  },
+  {
+    "id": "C044",
+    "category": "history assumptions",
+    "path": "soilsens/src/assessment/final_design.py",
+    "line": 27,
+    "values": "96h prior250A;72h assessment",
+    "judgment": "Declared engineering scenario; no measured utility prehistory in USCRN archive.",
+    "result_impact": "Historical physically different48/96/144h cases852.66/841.42/832A; much larger than forecast gains.",
+    "next_action": "Treat load/prehistory uncertainty explicitly; retain corrected start-time initialization."
+  },
+  {
+    "id": "C045",
+    "category": "search controls",
+    "path": "soilsens/src/physics/coupled.py",
+    "line": 470,
+    "values": "tolA .5;multiplier .001;expand1.6;8expansions;24bisects",
+    "judgment": "Search tolerance and work budgets; valid if resolved thermal brackets, not physical current uncertainty.",
+    "result_impact": "Subampere forecast benefits may be comparable to resolution; multiplier tolerance scales with peak amps.",
+    "next_action": "Expose achieved current bracket; tighten when studying small forecast benefits."
+  },
+  {
+    "id": "C046",
+    "category": "search controls",
+    "path": "soilsens/src/physics/coupled.py",
+    "line": 520,
+    "values": "stop early at limit+.5C;plus1A;acceptance1e-6C",
+    "judgment": "Computational rejection/probe choices;1e-6 is floating-point slack, not safety margin.",
+    "result_impact": "Stopping only invalidates overlimit candidate; plus1 does not certify actual installed safety.",
+    "next_action": "Keep feasible full-horizon replay and both timestep brackets; report margins honestly."
+  },
+  {
+    "id": "C047",
+    "category": "search controls",
+    "path": "soilsens/src/physics/coupled.py",
+    "line": 560,
+    "values": "nonmonotonicity tolerance .05C",
+    "judgment": "Heuristic monotonicity noise tolerance.",
+    "result_impact": "Could hide smaller nonmonotonicity; no fresh evidence of an accepted unsafe numerical bound from this check.",
+    "next_action": "Relate tolerance to independently measured numerical error/current resolution."
+  },
+  {
+    "id": "C048",
+    "category": "temperature limit",
+    "path": "soilsens/src/assessment/final_design.py",
+    "line": 27,
+    "values": "90C engineering;catalogue105C;Darmstadt90C",
+    "judgment": "Material/design limit choice;90C conservative for reference105-rated cable, not interchangeable comparator limit.",
+    "result_impact": "Historical90/105 mismatch inflated old headroom; final matched modes use identical90.",
+    "next_action": "Require explicit limit/cable rating compatibility; never compare mismatched limits as forecast benefit."
+  },
+  {
+    "id": "C049",
+    "category": "physical guards",
+    "path": "soilsens/src/physics/coupled.py",
+    "line": 292,
+    "values": "active ground0..95C;global-60..500C",
+    "judgment": "Unfrozen/sub-boiling model envelope plus broad finite-state sanity guard;95 is conservative margin.",
+    "result_impact": "Rejects out-of-scope cases; not evidence of physical thermal runaway.",
+    "next_action": "Keep phase-scope refusal distinct from material/model infeasibility."
+  },
+  {
+    "id": "C050",
+    "category": "conservation guards",
+    "path": "soilsens/src/physics/coupled.py",
+    "line": 373,
+    "values": "local/global energy1e-5J/m or1e-9relative",
+    "judgment": "Numerical acceptance criteria, with independent equation accounting.",
+    "result_impact": "Fresh accepted sensitivity cases conserve; conservation does not validate uncertain closure parameters.",
+    "next_action": "Never relax to rescue a run; convergence sensitivity where error competes with signal."
+  },
+  {
+    "id": "C051",
+    "category": "conservation guards",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 722,
+    "values": "waterrelative1e-8;local1e-12m3/m or1e-9total",
+    "judgment": "Numerical water-budget guards.",
+    "result_impact": "Existing and fresh runs far below limits; thresholds classify failures and can impose resolution-dependent bounds.",
+    "next_action": "Retain independent local/global budgets and report cell/global scales."
+  },
+  {
+    "id": "C052",
+    "category": "nonlinear solve",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 658,
+    "values": "Newton1e-10scaled;physical1e-16local/1e-15global;theta1e-8;30iter",
+    "judgment": "Solver convergence controls with physical-volume alternate criteria.",
+    "result_impact": "Affect cost/refusals; final accepted mass guard remains independent.",
+    "next_action": "Verify tightening on difficult dry/wet fronts, do not equate convergence with physical calibration."
+  },
+  {
+    "id": "C053",
+    "category": "work limits",
+    "path": "soilsens/src/physics/coupled.py",
+    "line": 243,
+    "values": "hydro7halvings;coupling64splits;4096systems",
+    "judgment": "Arbitrary finite computational budgets, scientifically acceptable as work limits.",
+    "result_impact": "Can censor stiff scenarios; rollback/refusal prevents failed candidates becoming ampacity.",
+    "next_action": "Report budget exclusions; resolution/reformulation, not safeguard weakening, for stiff cases."
+  },
+  {
+    "id": "C054",
+    "category": "inactive parameter",
+    "path": "soilsens/src/physics/hydro.py",
+    "line": 331,
+    "values": "max_dtheta_iter .01",
+    "judgment": "Stored parameter has no active read in solver update (verified text search); misleading configurable control.",
+    "result_impact": "Changing this value alone cannot change current results.",
+    "next_action": "Remove/deprecate or wire explicitly only in a later version; avoid reporting it as enforced increment cap."
+  },
+  {
+    "id": "C055",
+    "category": "curve processing",
+    "path": "proposal/code/07_local_ground_model/radial_thermal_solver.py",
+    "line": 117,
+    "values": "theta bins .005;median duplicates",
+    "judgment": "Denoising/digitization choice, not raw measured resolution.",
+    "result_impact": "Changes curves relative to raw workbook samples; error propagation not fully quantified.",
+    "next_action": "Retain raw points and test binning/interpolant sensitivity within measurement error."
+  },
+  {
+    "id": "C056",
+    "category": "curve support",
+    "path": "proposal/code/07_local_ground_model/radial_thermal_solver.py",
+    "line": 57,
+    "values": "gap .02m3/m3",
+    "judgment": "Heuristic definition of insufficiently sampled interval.",
+    "result_impact": "Large dry gaps all four materials; final explicitly interpolates gaps, old strict mode refuses.",
+    "next_action": "Treat gap fill as model assumption; no universal scientific significance at exactly.02."
+  },
+  {
+    "id": "C057",
+    "category": "confirmed numerical defect",
+    "path": "soilsens/src/physics/coupled.py",
+    "line": 70,
+    "values": "1500uniform theta nodes;neighbor erosion",
+    "judgment": "Lookup support is more restrictive than underlying valid curve, including exact endpoints.",
+    "result_impact": "Sand rawmax .35 versus table accepted about .349231; affects first-refusal point; recorded failed cases also exceed true rawmax.",
+    "next_action": "Fix support masking independently; do not extrapolate wet thermal conductivity or claim it rescues wet cohort."
+  },
+  {
+    "id": "C058",
+    "category": "data decoding",
+    "path": "scripts/06_phase3_events_and_pilotA/31_phase3_download.py",
+    "line": 44,
+    "values": "sentinels<-90/<=-9000;NOAAflags",
+    "judgment": "Missing-code decoding, not universal physical QC.",
+    "result_impact": "Fresh390files:685zeroSM,no negativeSM/no>1;maxSM.733 can be plausible in porous materials.",
+    "next_action": "Reconcile zero/sensor flags; do not use sand phi as observation QC."
+  },
+  {
+    "id": "C059",
+    "category": "zero convention",
+    "path": "soilsens/src/physics/environment.py",
+    "line": 97,
+    "values": "historical SM<=0 ->missing",
+    "judgment": "Different from forecasting targets/masks, which retain zero as finite.",
+    "result_impact": "685zeros archive;116zero selected-eval masked targets; current case fill can hide/drop zero observations.",
+    "next_action": "Unify sensor-specific validity convention only after source evidence; retrain only if data protocol changes."
+  },
+  {
+    "id": "C060",
+    "category": "causal filling",
+    "path": "soilsens/src/forecasting/data.py",
+    "line": 31,
+    "values": "forecast fill6h;agecap24h;context24h/min12",
+    "judgment": "Causal preprocessing hyperparameters; masks after fill mean availability, not original observation.",
+    "result_impact": "Can alter feature meaning; original-mask/age alternative tested and not promoted.",
+    "next_action": "Development-only ablation plus missingness-stratified evaluation, not retrospective best-score tuning."
+  },
+  {
+    "id": "C061",
+    "category": "causal filling",
+    "path": "soilsens/src/physics/environment.py",
+    "line": 99,
+    "values": "engineering/persistence fill24h",
+    "judgment": "Operational missing-data tolerance, not measurement.",
+    "result_impact": "20case cohort complete histories18/19/20 for0/6/12h;24/48h add no further cases over12h here.",
+    "next_action": "Report filled values/staleness and population sensitivity; future targets never filled."
+  },
+  {
+    "id": "C062",
+    "category": "forecast protocol",
+    "path": "soilsens/src/forecasting/data.py",
+    "line": 28,
+    "values": "168h input;72h output;08LST;5depths",
+    "judgment": "Declared task and sensor configuration; choices need task relevance, not physical proof.",
+    "result_impact": "Controls horizon and peak timing being evaluated; matches ampacity72h horizon.",
+    "next_action": "Freeze protocol before new independent evaluation; evaluate other issue hours if claiming continuous operation."
+  },
+  {
+    "id": "C063",
+    "category": "forecast protocol",
+    "path": "soilsens/src/forecasting/train.py",
+    "line": 35,
+    "values": "train2012-15;val2016-17;eval2018-21;strides4/3days",
+    "judgment": "Chronological scientific design; purge72h target crossing is enforced in verified driver.",
+    "result_impact": "Sample count/case weighting depend on strides; evaluation years now familiar, not untouched.",
+    "next_action": "Keep split provenance; new external/time holdout for journal confirmation."
+  },
+  {
+    "id": "C064",
+    "category": "forecast normalization",
+    "path": "soilsens/src/forecasting/data.py",
+    "line": 107,
+    "values": "temperature scale24h-change SD;epsilon1e-6",
+    "judgment": "Train-only scaling protects chronology;24h scale for72h outputs is a choice (comment says72h).",
+    "result_impact": "DimensionalT weighting per C varies .685 to3.637 by depth; deepest errors weighted5.31x shallow perC.",
+    "next_action": "Document objective and evaluate depth/engineering risk; epsilon not demonstrated consequential on these scales."
+  },
+  {
+    "id": "C065",
+    "category": "architecture",
+    "path": "soilsens/src/forecasting/train.py",
+    "line": 102,
+    "values": "GRU64;dropout .1;linear two heads",
+    "judgment": "Reasonable compact baseline hyperparameters, not demonstrated optimum.",
+    "result_impact": "Affects learned performance;3seeds assess stochastic variation, not architecture optimality.",
+    "next_action": "Development-only modest sensitivity; no claim numbers are physically calibrated."
+  },
+  {
+    "id": "C066",
+    "category": "training",
+    "path": "soilsens/scripts/verified_training.py",
+    "line": 69,
+    "values": "Adam .002;batch256;gradientclip1;cap60;patience8",
+    "judgment": "Training controls with exact valid-count validation; not theoretical guarantees.",
+    "result_impact": "5/12runs reached60cap;selected seed stopped normally at36 after8unimproved epochs.",
+    "next_action": "Convergence evidence for capped V1/V2 before strong architecture ranking; retain all old models."
+  },
+  {
+    "id": "C067",
+    "category": "confirmed metadata defect",
+    "path": "soilsens/scripts/verified_training.py",
+    "line": 144,
+    "values": "min_delta1e-4 versus rawargmin best_epoch",
+    "judgment": "Trainer updates state only on thresholded improvements but metadata uses unthresholded minimum.",
+    "result_impact": "SelectedV4seed3 actualstate28/val.785510001;reported36/.785419872; savedpredictions match actual state;selectedvariant unchanged.",
+    "next_action": "Record best_state_epoch/best explicitly; correct metadata and registry without fabricating new weights."
+  },
+  {
+    "id": "C068",
+    "category": "model objective",
+    "path": "soilsens/src/forecasting/train.py",
+    "line": 131,
+    "values": "equal standardized T+M head weight1",
+    "judgment": "Modeling objective, not physically mandated/equal dimensional importance.",
+    "result_impact": "Validation-only selection of existing saved models changes V4 toV3 if moisture weight0 or.25; not retraining experiment.",
+    "next_action": "Choose objective on intended use/development evidence; do not select from evalampacity."
+  },
+  {
+    "id": "C069",
+    "category": "prediction treatment",
+    "path": "soilsens/src/forecasting/registered_models.py",
+    "line": 41,
+    "values": "learned moisture clip at0",
+    "judgment": "Physical nonnegativity treatment, not data repair; no site saturation upper clamp.",
+    "result_impact": "93negative outputs75on targetmask;MAE improvement2.794e-8m3/m3 on selected-eval ownmask, negligible.",
+    "next_action": "Keep raw/delivered distinction; exact0 may be incompatible with finite dry endpoint, requiring explicit refusal."
+  },
+  {
+    "id": "C070",
+    "category": "moisture blending",
+    "path": "soilsens/src/forecasting/registered_models.py",
+    "line": 46,
+    "values": "15weights;24hblocks;grid .025",
+    "judgment": "Development-fitted convex calibration; grid resolution and block boundaries are heuristic.",
+    "result_impact": "Most weights near persistence; gains do not prove learned moisture independently superior.",
+    "next_action": "Report calibration reserve and evaluate independent coverage/rewetting, no physical interpretation of learned weights."
+  },
+  {
+    "id": "C071",
+    "category": "tree baseline",
+    "path": "soilsens/src/forecasting/baselines.py",
+    "line": 17,
+    "values": "anchor1,6,12,24,36,48,60,72;400trees;31leaves;lr.05;stop30",
+    "judgment": "Declared computational comparator design, not all720direct models.",
+    "result_impact": "Linear lead interpolation constrains transient peaks; could affect GRU advantage.",
+    "next_action": "Fair compute-budget/lead representation sensitivity before superiority claims."
+  },
+  {
+    "id": "C072",
+    "category": "statistical baseline",
+    "path": "src/forecastlib.py",
+    "line": 84,
+    "values": "168hfit;24hlevel/period;min48finite",
+    "judgment": "Past-only harmonic rule; reasonable baseline but not an optimal weather predictor.",
+    "result_impact": "Defines COND_GLOBAL boundary skill; numerical heat law is separate from boundary forecast error.",
+    "next_action": "Keep reduced environmental baseline terminology; no claim of outperforming physical laws."
+  },
+  {
+    "id": "C073",
+    "category": "original inverse fit",
+    "path": "src/pilotA_estimator.py",
+    "line": 6,
+    "values": "alpha5e-8..5e-6;80gridpoints;burnin6h",
+    "judgment": "Plausible bounded search and initial-transient allowance, not measured diffusivities.",
+    "result_impact": "Bounds/grid/burnin affect identifiability classification and fittedalpha.",
+    "next_action": "Preserve inverse diagnostics; sensitivity to domain and boundary errors before causal moisture claims."
+  },
+  {
+    "id": "C074",
+    "category": "original inverse gate",
+    "path": "src/pilotA_estimator.py",
+    "line": 36,
+    "values": "log-width .6;profile<=1;rho capped.99;neff>=3",
+    "judgment": "Heuristic practical-identifiability and effective-sample approximations, not a formal calibrated confidence interval.",
+    "result_impact": "Savedw1 width-only gate passes50/59/77 of85 for.3/.6/1.2; full classification needs interior checks.",
+    "next_action": "Report continuous profiles and sensitivity; distinguish practical nonidentification from physical impossibility."
+  },
+  {
+    "id": "C075",
+    "category": "original numerics",
+    "path": "src/heatsolver.py",
+    "line": 33,
+    "values": "38depthintervals;hourlydt3600s",
+    "judgment": "2.5cm grid aligns available5/10/20/50/100cm nodes;CN numerical choice.",
+    "result_impact": "Does not by itself establish no time/space error for every inverse window.",
+    "next_action": "Retain manufactured checks and inversion discretization sensitivity where estimates near threshold."
+  },
+  {
+    "id": "C076",
+    "category": "event definition",
+    "path": "scripts/06_phase3_events_and_pilotA/32_event_inventory.py",
+    "line": 22,
+    "values": "hotP90/3days;strictP95/4;relaxedP85/3;20hday",
+    "judgment": "Operational research event definitions; not universal heat/dry physics.",
+    "result_impact": "Changes event population and descriptive warming/lag statistics; strict/relaxed evidence exists.",
+    "next_action": "Show variant-stratified results; keep retrospective climate baselines out of predictive features."
+  },
+  {
+    "id": "C077",
+    "category": "station selection",
+    "path": "scripts/03_multistation_audit/16_reconcile_qc_select.py",
+    "line": 109,
+    "values": "complete.6;stuck7d;jump.05/6h/20yr;ordering.9",
+    "judgment": "Heuristic quality/representativeness rules; some selection uses2019-21 data.",
+    "result_impact": "Conditions39station forecast population; can preferentially exclude complex/poor-conduction sites.",
+    "next_action": "Report selection flow/sensitivity; no inference to all USCRN or untouched future cohort."
+  },
+  {
+    "id": "C078",
+    "category": "engineering strata",
+    "path": "soilsens/experiments/coupled/make_expanded_specs.py",
+    "line": 30,
+    "values": "rain10mm;hotQ75;dryQ25;moistQ75;4/stratum;seed42",
+    "judgment": "Declared retrospective stratified sample, not prevalence weighting or power-based sample size.",
+    "result_impact": "20case cohort\u219214preflight\u219212fixedgroups;5ratinggroups\u21924complete. First-admissible subset affects scope.",
+    "next_action": "Expand predeclared admissible cohort with failure accounting before population-level safety/benefit claims."
+  },
+  {
+    "id": "C079",
+    "category": "forecast uncertainty",
+    "path": "soilsens/experiments/coupled/uncertainty_latest.py",
+    "line": 27,
+    "values": "12paired residual draws at750A",
+    "judgment": "Sensitivity sample count/seed; not calibrated95% safety/ampacity interval.",
+    "result_impact": "Uncertainty excludes unmeasured physical parameter/initialization/model discrepancy.",
+    "next_action": "Separate empirical scenarios and calibrated horizon-max uncertainty; do not combine arbitrary ranges into CI."
+  },
+  {
+    "id": "C080",
+    "category": "statistical reporting",
+    "path": "soilsens/src/evaluation/forecast_eval.py",
+    "line": 45,
+    "values": "station bootstrap500;95%percentiles;seed0",
+    "judgment": "Conventional interval level;500 is MonteCarlo resolution choice, whole stations preserve withinstation dependence.",
+    "result_impact": "Fine CI endpoints vary with seed/count; fewer stations limit geographic uncertainty interpretation.",
+    "next_action": "Report resampling unit/count and check interval stability before fine significance claims."
+  },
+  {
+    "id": "C081",
+    "category": "Darmstadt assumptions",
+    "path": "soilsens/experiments/darmstadt/electrical_correction_screen.py",
+    "line": 50,
+    "values": "probe radius .03m at(0,.723);warm96h;score24..648/840",
+    "judgment": "Geometry/observable/prehistory conventions, not all published coordinates.",
+    "result_impact": "Moisture/drying recovery and early thermal error depend on spatial averaging/initial state; full840 run separate from primary648.",
+    "next_action": "Sensor support/azimuth and genuine prehistory reconstruction; no future temperature as predictive input."
+  },
+  {
+    "id": "C082",
+    "category": "Darmstadt transfer",
+    "path": "soilsens/experiments/darmstadt/correction_transfer.py",
+    "line": 38,
+    "values": "MFIVwarm720h;CL/EVU/PV;.01sandclay;othergain1/beta4",
+    "judgment": "Cross-run moisture and assumed thermal prehistory; material-specific nominal closures.",
+    "result_impact": "Large loam errors persist; not evidence of a universal verified soil model.",
+    "next_action": "Investigate independently and preserve conductor/sheath/pipe distinctions, no sand fitting transfer."
+  },
+  {
+    "id": "C083",
+    "category": "historical unmatched results",
+    "path": "proposal/code/05_dynamic_ampacity/dynamic_ampacity_pipeline.py",
+    "line": 103,
+    "values": "LF.66;105vs90C;1vs3cables;defaultsoil .40/1550/.50",
+    "judgment": "Historical pipeline contains incompatible reference assumptions and fixed loss-temperature approximation.",
+    "result_impact": "Earlier audit decomposed about109% apparent headroom from assumption changes at fixed soil; not final hybrid benefit.",
+    "next_action": "Keep historical/invalidate attribution; use matched corrected assessments only for final system claims."
+  },
+  {
+    "id": "C084",
+    "category": "historical model mismatch",
+    "path": "proposal/code/02_soil_thermal_properties/johansen.py",
+    "line": 33,
+    "values": "historicalquartz7.7/water.594/fineKeSr vsactive8.8/.57/log",
+    "judgment": "Different empirical closures across historical paths; labels do not establish equivalence.",
+    "result_impact": "Do not combine old conductivity/ampacity tables with final coupled solver as one physical system.",
+    "next_action": "Source-match tables; resolve fine-soil formula provenance before reuse."
+  },
+  {
+    "id": "C085",
+    "category": "presentation constants",
+    "path": "soilsens/src/soil_analysis/analysis.py",
+    "line": 32,
+    "values": "30day anomaly;min25%;static narrative numbers",
+    "judgment": "Display/exploratory settings, not actual archived event algorithm; docstrings also mention contradictory32C/7day/2C.",
+    "result_impact": "Can misdescribe story/plots; no evidence these wrapper choices fed frozen forecasts or physics.",
+    "next_action": "Keep demo untouched in audit; later bind paper figures to actual event source and version."
+  },
+  {
+    "id": "C086",
+    "category": "service path",
+    "path": "soilsens/app/main.py",
+    "line": 25,
+    "values": "legacy radial service versus assess_final",
+    "judgment": "Old application still imports historical assessment path; final recommended API is separate.",
+    "result_impact": "UI availability does not prove final physics executed. Third UI branch also has surrogate multipliers; separate scope.",
+    "next_action": "API/UI handover must select explicit final path; no demo edits during this audit."
+  }
+]

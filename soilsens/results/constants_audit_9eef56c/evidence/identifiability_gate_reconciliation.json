@@ -1,0 +1,18 @@
+[
+  {
+    "window": "w1",
+    "candidate_interval_columns": [
+      "w1_lo",
+      "w1_hi"
+    ],
+    "n_stored_identified": 55
+  },
+  {
+    "window": "w2",
+    "candidate_interval_columns": [
+      "w2_lo",
+      "w2_hi"
+    ],
+    "n_stored_identified": 64
+  }
+]

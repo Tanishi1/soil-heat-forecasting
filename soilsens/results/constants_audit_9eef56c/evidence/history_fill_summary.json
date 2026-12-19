@@ -1,0 +1,27 @@
+{
+  "0": {
+    "n_cases": 20,
+    "n_complete": 18,
+    "n_filled_values": 0
+  },
+  "6": {
+    "n_cases": 20,
+    "n_complete": 19,
+    "n_filled_values": 17
+  },
+  "12": {
+    "n_cases": 20,
+    "n_complete": 20,
+    "n_filled_values": 29
+  },
+  "24": {
+    "n_cases": 20,
+    "n_complete": 20,
+    "n_filled_values": 29
+  },
+  "48": {
+    "n_cases": 20,
+    "n_complete": 20,
+    "n_filled_values": 29
+  }
+}

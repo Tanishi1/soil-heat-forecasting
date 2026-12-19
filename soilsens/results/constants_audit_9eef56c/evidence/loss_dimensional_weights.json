@@ -1,0 +1,31 @@
+{
+  "temperature_scale": [
+    1.460879248731937,
+    1.1547681209868839,
+    0.7974050750840347,
+    0.4034633998550883,
+    0.27498603173054537
+  ],
+  "moisture_scale": [
+    0.1173182252463739,
+    0.11473758816179755,
+    0.1167653614777712,
+    0.1282891319287977,
+    0.14374218512669631
+  ],
+  "coefficient_per_C": [
+    0.684519272121918,
+    0.8659747197951598,
+    1.254067764610872,
+    2.4785395660651486,
+    3.6365483501354166
+  ],
+  "coefficient_per_m3m3": [
+    8.523824818351557,
+    8.715539658981214,
+    8.564183652960914,
+    7.794892559994983,
+    6.956899946376816
+  ],
+  "note": "Equal normalized head weights are a modeling objective choice, not an ampacity-risk objective. Temperature scale is the training24h difference SD although all72h leads are scored."
+}

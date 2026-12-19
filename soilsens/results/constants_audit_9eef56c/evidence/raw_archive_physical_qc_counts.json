@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "station_year_files": 390,
+    "hour_rows": 3419208,
+    "finite_SM": 14333484,
+    "zero_SM": 685,
+    "negative_SM": 0,
+    "SM_above_one": 0,
+    "finite_ST": 16196062,
+    "ST_below_zero": 934525,
+    "ST_above_70": 0,
+    "negative_precipitation": 0,
+    "RH_outside_0_100": 0
+  },
+  "extrema": {
+    "SM_min": 0.0,
+    "SM_max": 0.733,
+    "ST_min": -20.5,
+    "ST_max": 52.9
+  },
+  "note": "Below-freezing temperatures are valid environmental observations, but outside the unfrozen local hydrothermal model. Zero moisture requires sensor/protocol reconciliation; not automatically invalid."
+}

@@ -1,0 +1,11 @@
+{
+  "selected": "GRUr_V4",
+  "n_masked_targets": 5638498,
+  "n_negative_predictions": 93,
+  "n_negative_predictions_on_mask": 75,
+  "raw_MAE": 0.012633525766432285,
+  "delivered_nonnegative_MAE": 0.012633497826755047,
+  "n_zero_targets": 116,
+  "n_negative_targets": 0,
+  "scope": "Exact stored evaluation predictions; identical valid-target mask. Clipping is delivered prediction treatment, not alteration of experimental observations."
+}

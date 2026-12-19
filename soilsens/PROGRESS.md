@@ -1,3 +1,13 @@
+# Post-freeze constants audit: corrections and uncertainty remain open
+
+The fresh audit of checkpoint `9eef56c` is recorded in [the constants audit](results/constants_audit_9eef56c/FRESH_CONSTANTS_AUDIT.md), [86-group source register](results/constants_audit_9eef56c/evidence/CONSTANTS_REGISTER.csv), and [six complete controlled electrical sensitivities](results/constants_audit_9eef56c/evidence/FULL_WINDOW_SENSITIVITY.csv). This is a new audit checkpoint; the historical final-design freeze below remains preserved.
+
+Confirmed: Pierre uses an incompatible sand proxy (historical clipping would alter387/845values in the reproduced window); a Cu coefficient reference-temperature inconsistency changes a full72h screening peak by0.4644C; selected V4 weights are epoch28 while metadata reports36; thermal-table validity erodes real measured support. The assumed10/20/30Cconductivity reference produces87.639/89.472/92.489Cpeaks in the same750Acase. These are controlled sensitivities, not calibration or independent validation. Existing loam/silt and native-material limitations remain unresolved.
+
+No production physics, model weights, registry, observation or frozen result was modified; no UI change or merge. The233-test result remains the existing source-bound verification, not a newly rerun test claim. Next implementation work must repair the confirmed defects and target affected evidence, while reconciling physical parameter/measurement assumptions. Metadata-only repair need not retrain; a Cu source-law correction requires affected matched engineering revalidation. Conservation guards remain mandatory.
+
+---
+
 # Final design consolidation status
 
 The consolidated production solver/API passes 233 tests. The final adoption stage status is **complete**. See [final design and results](results/final_design_20261218/FINAL_DESIGN_RESULTS.md), [exact recommended settings](results/final_design_20261218/RECOMMENDED_CONFIGURATIONS.json), [adoption register](results/final_design_20261218/DESIGN_ADOPTION_REGISTER.csv), [current V4 traceability](results/final_design_20261218/FINAL_V4_TRACEABILITY.csv), [reproducibility](results/final_design_20261218/REPRODUCE_FINAL.md) and [API/UI handover](results/final_design_20261218/API_UI_HANDOVER.md).

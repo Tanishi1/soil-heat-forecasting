@@ -1,0 +1,162 @@
+[
+  {
+    "n_tab": 750,
+    "material": "backfill_FBF",
+    "raw_min": 0.0008,
+    "raw_max": 0.405,
+    "first_table_accepted": 0.0021069133333333333,
+    "last_table_accepted": 0.4038951866666667,
+    "extra_rejected_fraction": 0.005966467784407186,
+    "max_k_interpolation_error_on_accepted": 0.0009236451946532664
+  },
+  {
+    "n_tab": 750,
+    "material": "sand_bed",
+    "raw_min": 0.0005,
+    "raw_max": 0.35,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.3486719,
+    "extra_rejected_fraction": 0.0037998733375554147,
+    "max_k_interpolation_error_on_accepted": 0.002255118547462076
+  },
+  {
+    "n_tab": 750,
+    "material": "silt_bed",
+    "raw_min": 0.0004,
+    "raw_max": 0.385,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.38388495,
+    "extra_rejected_fraction": 0.002899903336555448,
+    "max_k_interpolation_error_on_accepted": 0.001684442053216495
+  },
+  {
+    "n_tab": 750,
+    "material": "loam_bed",
+    "raw_min": 0.0004,
+    "raw_max": 0.37,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.36868211666666667,
+    "extra_rejected_fraction": 0.0035665477817406087,
+    "max_k_interpolation_error_on_accepted": 0.0004898673319757574
+  },
+  {
+    "n_tab": 1500,
+    "material": "backfill_FBF",
+    "raw_min": 0.0008,
+    "raw_max": 0.405,
+    "first_table_accepted": 0.0013119866666666668,
+    "last_table_accepted": 0.4044206466666667,
+    "extra_rejected_fraction": 0.0026999100029999,
+    "max_k_interpolation_error_on_accepted": 0.0004787042310538947
+  },
+  {
+    "n_tab": 1500,
+    "material": "sand_bed",
+    "raw_min": 0.0005,
+    "raw_max": 0.35,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.34923109999999996,
+    "extra_rejected_fraction": 0.0021999266691110297,
+    "max_k_interpolation_error_on_accepted": 0.0014029091267963034
+  },
+  {
+    "n_tab": 1500,
+    "material": "silt_bed",
+    "raw_min": 0.0004,
+    "raw_max": 0.385,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.38442325,
+    "extra_rejected_fraction": 0.0014999500016666112,
+    "max_k_interpolation_error_on_accepted": 0.0006305842580069942
+  },
+  {
+    "n_tab": 1500,
+    "material": "loam_bed",
+    "raw_min": 0.0004,
+    "raw_max": 0.37,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.36923636666666665,
+    "extra_rejected_fraction": 0.0020665977800739975,
+    "max_k_interpolation_error_on_accepted": 0.0001783990067742991
+  },
+  {
+    "n_tab": 3000,
+    "material": "backfill_FBF",
+    "raw_min": 0.0008,
+    "raw_max": 0.405,
+    "first_table_accepted": 0.0011098866666666668,
+    "last_table_accepted": 0.4046901133333334,
+    "extra_rejected_fraction": 0.0015332822239258691,
+    "max_k_interpolation_error_on_accepted": 0.00017580207192335884
+  },
+  {
+    "n_tab": 3000,
+    "material": "sand_bed",
+    "raw_min": 0.0005,
+    "raw_max": 0.35,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.34972039999999993,
+    "extra_rejected_fraction": 0.0007999733342221926,
+    "max_k_interpolation_error_on_accepted": 0.0009349917367228455
+  },
+  {
+    "n_tab": 3000,
+    "material": "silt_bed",
+    "raw_min": 0.0004,
+    "raw_max": 0.385,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.3847052166666667,
+    "extra_rejected_fraction": 0.0007666411119629346,
+    "max_k_interpolation_error_on_accepted": 0.00019697588023959156
+  },
+  {
+    "n_tab": 3000,
+    "material": "loam_bed",
+    "raw_min": 0.0004,
+    "raw_max": 0.37,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.3697044,
+    "extra_rejected_fraction": 0.0007999733342221926,
+    "max_k_interpolation_error_on_accepted": 6.341360689310349e-05
+  },
+  {
+    "n_tab": 6000,
+    "material": "backfill_FBF",
+    "raw_min": 0.0008,
+    "raw_max": 0.405,
+    "first_table_accepted": 0.0010021000000000001,
+    "last_table_accepted": 0.4048248466666667,
+    "extra_rejected_fraction": 0.0009333022232592247,
+    "max_k_interpolation_error_on_accepted": 9.587517984188665e-05
+  },
+  {
+    "n_tab": 6000,
+    "material": "sand_bed",
+    "raw_min": 0.0005,
+    "raw_max": 0.35,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.34986019999999995,
+    "extra_rejected_fraction": 0.0003999866671110963,
+    "max_k_interpolation_error_on_accepted": 0.00027361081068411064
+  },
+  {
+    "n_tab": 6000,
+    "material": "silt_bed",
+    "raw_min": 0.0004,
+    "raw_max": 0.385,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.38483338333333333,
+    "extra_rejected_fraction": 0.0004333188893703543,
+    "max_k_interpolation_error_on_accepted": 0.00015208593680005045
+  },
+  {
+    "n_tab": 6000,
+    "material": "loam_bed",
+    "raw_min": 0.0004,
+    "raw_max": 0.37,
+    "first_table_accepted": 0.0005,
+    "last_table_accepted": 0.3698522,
+    "extra_rejected_fraction": 0.0003999866671110963,
+    "max_k_interpolation_error_on_accepted": 4.839551648272433e-05
+  }
+]

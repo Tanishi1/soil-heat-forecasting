@@ -1,0 +1,106 @@
+{
+  "duct": [
+    {
+      "linearization_K": 293.0,
+      "k_air_effective": 0.09960306872978278,
+      "air_resistance_K_m_W": 2.973535369926116
+    },
+    {
+      "linearization_K": 313.0,
+      "k_air_effective": 0.11572760449428972,
+      "air_resistance_K_m_W": 2.559227326232307
+    },
+    {
+      "linearization_K": 333.0,
+      "k_air_effective": 0.13405024630036386,
+      "air_resistance_K_m_W": 2.2094196467014404
+    },
+    {
+      "linearization_K": 353.0,
+      "k_air_effective": 0.1547114482081692,
+      "air_resistance_K_m_W": 1.9143589647139774
+    },
+    {
+      "linearization_K": 373.0,
+      "k_air_effective": 0.17785166427786983,
+      "air_resistance_K_m_W": 1.6652824083695905
+    }
+  ],
+  "capacities": [
+    {
+      "material": "sand_bed",
+      "theta": 0.05,
+      "Cv_fixed30": 1446780.0,
+      "Cv20": 1407900.0,
+      "Cv70": 1602300.0
+    },
+    {
+      "material": "sand_bed",
+      "theta": 0.15,
+      "Cv_fixed30": 1864980.0,
+      "Cv20": 1826100.0,
+      "Cv70": 2020500.0
+    },
+    {
+      "material": "sand_bed",
+      "theta": 0.3,
+      "Cv_fixed30": 2492280.0,
+      "Cv20": 2453400.0,
+      "Cv70": 2647800.0
+    },
+    {
+      "material": "silt_bed",
+      "theta": 0.05,
+      "Cv_fixed30": 1567900.0,
+      "Cv20": 1533500.0,
+      "Cv70": 1705500.0
+    },
+    {
+      "material": "silt_bed",
+      "theta": 0.15,
+      "Cv_fixed30": 1986100.0,
+      "Cv20": 1951700.0,
+      "Cv70": 2123700.0
+    },
+    {
+      "material": "silt_bed",
+      "theta": 0.3,
+      "Cv_fixed30": 2613400.0,
+      "Cv20": 2579000.0,
+      "Cv70": 2751000.0
+    },
+    {
+      "material": "loam_bed",
+      "theta": 0.05,
+      "Cv_fixed30": 1640600.0,
+      "Cv20": 1609100.0,
+      "Cv70": 1766600.0
+    },
+    {
+      "material": "loam_bed",
+      "theta": 0.15,
+      "Cv_fixed30": 2058800.0,
+      "Cv20": 2027300.0,
+      "Cv70": 2184800.0
+    },
+    {
+      "material": "loam_bed",
+      "theta": 0.3,
+      "Cv_fixed30": 2686100.0,
+      "Cv20": 2654600.0,
+      "Cv70": 2812100.0
+    }
+  ],
+  "copper_alpha_reference": {
+    "assumed_alpha20": 0.00393,
+    "converted_alpha25": 0.0038542637179424318,
+    "R90_over_R25_code": 1.25545,
+    "R90_over_R25_reference_converted": 1.250527141666258,
+    "relative_heating_difference": 0.0039366265390949895,
+    "relative_fixed_temperature_rating_difference": -0.001962520882799801,
+    "interpretation": "Conditional reference-temperature consistency diagnostic: catalogue R is at25C; standard alpha=.00393 usually refers to20C. Verify manufacturer alpha before correction."
+  },
+  "stranded_conductor_nominal_area_m2": 0.0001773,
+  "geometric_conductor_area_m2": 0.00019227319318842003,
+  "raw_Kfloor_extreme_840h_water_mm": 3.024e-05
+}

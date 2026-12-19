@@ -1,0 +1,22 @@
+[
+  {
+    "moisture_head_weight": 0.0,
+    "selected_saved_checkpoint": "V3_s20260002",
+    "validation_objective": 0.6831080154694289
+  },
+  {
+    "moisture_head_weight": 0.25,
+    "selected_saved_checkpoint": "V3_s20260002",
+    "validation_objective": 0.7090390072067202
+  },
+  {
+    "moisture_head_weight": 1.0,
+    "selected_saved_checkpoint": "V4_s20260003",
+    "validation_objective": 0.785510001491303
+  },
+  {
+    "moisture_head_weight": 4.0,
+    "selected_saved_checkpoint": "V4_s20260003",
+    "validation_objective": 1.0771034170519085
+  }
+]

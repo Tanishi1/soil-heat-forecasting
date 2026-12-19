@@ -1,0 +1,1799 @@
+{
+  "summary": [
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "exists": true,
+      "python_files": 19,
+      "unique_source_hashes": 19,
+      "identical_files_to_correction_branch": 0,
+      "unmatched_files": 19,
+      "parse_issues": []
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "exists": true,
+      "python_files": 28,
+      "unique_source_hashes": 27,
+      "identical_files_to_correction_branch": 1,
+      "unmatched_files": 27,
+      "parse_issues": []
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "exists": true,
+      "python_files": 201,
+      "unique_source_hashes": 189,
+      "identical_files_to_correction_branch": 21,
+      "unmatched_files": 180,
+      "parse_issues": []
+    },
+    {
+      "root": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api",
+      "exists": true,
+      "python_files": 3,
+      "unique_source_hashes": 3,
+      "identical_files_to_correction_branch": 0,
+      "unmatched_files": 3,
+      "parse_issues": []
+    }
+  ],
+  "files": [
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\fetch_pge.py",
+      "sha256": "9961984beb7ca5cc555596622496d3de48dedb321f98d7c114da970038f268d7",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\inspect_workbook.py",
+      "sha256": "1efa30bd15305a320c660e81bceee5c484829be767e3bea602edfa109abf0051",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\pge_links.py",
+      "sha256": "e68c2ce4b61d7304eb94759434fedf4abdcde551c4da52b0d2e1ac97aaf40827",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\fetch_oa_pdfs.py",
+      "sha256": "8ddca9aa45231f9eeb5f561db430d71a055f67de6d3cce747851bd553bcd0841",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\fetch_alt_copies.py",
+      "sha256": "01c89d1ed1007ac1339cb87aeb4236a819589bab3b61cbb2c2071e06c63954d9",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\extract_papers.py",
+      "sha256": "7895178a9a34c62da181aa66650cddaaa8dacd7ff5d7de49bdd17474f76a7c24",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\render_figs.py",
+      "sha256": "f653776483455431940ea2ce75d483e813bf9e9bc242605bb0b4b402a8612cce",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\read_greenbook_pages.py",
+      "sha256": "ea41665218bd05632b70788171fb9666e4c70fb904db9d3e8a92ac68367635d2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\locate_oa.py",
+      "sha256": "a12a8b8835612490a146cd4ef3c70bf16a1bf40357fabd944c9d9158ab81ac71",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\open_user_zip.py",
+      "sha256": "cb7d612441df4a14cf801bd1ddfdd0fc7c5dd5a832b6407827d32d50cdb4f491",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\audit_workbook.py",
+      "sha256": "7d2344ff3e1490229eeffae0d39477d0ca3a587ad94d4eafbd20d943698b69ae",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\grep_greenbook.py",
+      "sha256": "914b1c97e13aa092301890f496b39be848ed44deae68c396871f8ab730e6bcfb",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\fetch_sources.py",
+      "sha256": "71935608d6007a69334198386aa8e2b6c2578f8f6fd9d47b29fa31ca61682614",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\bates_page_index.py",
+      "sha256": "cb6ae57f0fab90fb51374eb388a15d0b96c741ee9cf088a77fbcd236b18689f6",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\extract_bates.py",
+      "sha256": "48db4c294db3cd8e4ba4491420a16803c2e2b5882cd5d58af97319af0990bbe8",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\extract_pge_eds.py",
+      "sha256": "b01242bf8e4e8a0e0b4d1236adfac6880fc3eba06f10a45488fb8b1867f78547",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\render_darmstadt_fig11.py",
+      "sha256": "0e0c0d5e2581cd7cc50677f8e2b46cdb7649f3cd5d274d0e310812352b3b8fe3",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\render_bracale_tables.py",
+      "sha256": "458f039681857fb395aa4b1e139cde7bffd3c64909819a5b5b63ce16f532395d",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\ampacity\\scripts\\fetch_bates.py",
+      "sha256": "b4eff4c5ad86db5a9118029801132569d5a3caa4badac63c60d4797406a028e4",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\56b_forecast_tail.py",
+      "sha256": "6c0e90f18b11bee3902581383fd916cad3ac9132a7dd0beb83331fabcd01925e",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\pilotA_estimator.py",
+      "sha256": "d54307746dccb3e23970f91999111e66fb91cbbabc18ec72e4f30322ca39ef07",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\55_forecast_verification.py",
+      "sha256": "0b476d7724caf9630464896383df3f88305b9295a6aa4365eeb02ec18fac1f90",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\heatsolver.py",
+      "sha256": "669ea6c713c8958f08845f1932d72f2f7bbd792d6d7944e8742b9182f0eaaad2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\forecastlib.py",
+      "sha256": "ebd148182ef40db25b603782132c86599a20aaad4e1f1ca09812c02fe721b141",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\54_forecast_inventory.py",
+      "sha256": "ec1d9d475441584e7785075008e18fd8bde5f5e650f6ce03122124d10a2b5c94",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\57_forecast_figure.py",
+      "sha256": "f88eb9f5e5896374fe0c6b4c99f246d101a6752698db908cfe4a1bb763bd05ce",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier1_forecast_core\\56_forecast_scores.py",
+      "sha256": "809ba86c4aa5952b409ab1ed5a4f9ed7fa32fdbc3aca12888bde4fd9e884dc28",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\supporting_physics\\layeredsolver.py",
+      "sha256": "e0748a51084d312e23ed205181cabe91f6a406eb1298e57f6b49da1ae25ca588",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\supporting_physics\\pilotA_estimator.py",
+      "sha256": "d54307746dccb3e23970f91999111e66fb91cbbabc18ec72e4f30322ca39ef07",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\53_ident_diag_extra.py",
+      "sha256": "7a3f4428fb06d59c188a9ad81e7e2fd5e9b956660df243d6f29030c70bd9d503",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\52_ident_diagnostic.py",
+      "sha256": "7f9cca6e569b7caf55ec54c658fd665228e4b3be18da06ebf997f9e1ffd026e0",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\51_layered_extra_stats.py",
+      "sha256": "e6e71754b5c6d290f3e56f584fa3d1ed6c7a4e188d3337eec3e4bee7989a177b",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\50_observed_selection_checks.py",
+      "sha256": "fb861fed7fe68e39dcb5146d800316231ae3a59aafcdea8b9bf540073fb4f0a7",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\49_layered_analysis.py",
+      "sha256": "b2d8a497c210b2699f355428281f6ad99c716557de72922504c29e57c67b4947",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\48_layered_verification.py",
+      "sha256": "0dd4f37744ff8df857aa7168552f4ce9ee7e33e7084e81cd0f5952098236a893",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\46_layered_diagnostic.py",
+      "sha256": "d7ee84d2c6093ccea821f26aaad143ded513db7d605f4e311ad55f7d470d1a59",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\45_frozen_columns.py",
+      "sha256": "b732db5082fb7d2d7f5a94de6295f6e1ec5780e88e2bce37482b6a6437439ae3",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\17_multistation_pilot.py",
+      "sha256": "9eef4820ad526fb08693c6cd4031342e2548cd65458847e33f7a8a752dc36be4",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\14_contrast_audit.py",
+      "sha256": "b683afd793ee8d6e309e7a8a848f4ca9d4633f10f116a92ba52f38f1e0d0aa30",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\12_four_model_rerun.py",
+      "sha256": "cff47e9a991683848252833a483000981e1dc23fb8e51b519e25924b9e427a9a",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\10_windowed_alpha.py",
+      "sha256": "7e07c03b54beef588562d5879b231ac15ea346c43ae9744f36b38ae8aae56e58",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier3_pilots_layered_ident\\09_amplitude_check.py",
+      "sha256": "48307962766dcc097f575490a0ebcdd4172ef60407521cdb6385d276d48559b2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier2_pilotA_soil\\32_event_inventory.py",
+      "sha256": "5a86204405760faad5a3c7069230527a7749cba7947e9375fdfe85bab9a1b1af",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier2_pilotA_soil\\26_wilson_table.py",
+      "sha256": "9b7a0be768be0a12a741c4ada4029c99234bcb2b3481f1f2171b913292fccf17",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier2_pilotA_soil\\39_pilotA_solver_check.py",
+      "sha256": "8b482a87a24c3ad738384286172e8175526352a15575f292eb6e94662d43ecb3",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\tier2_pilotA_soil\\40_pilotA_run.py",
+      "sha256": "c99b14dbacec7677a91761ad0946802ad950d539df90e74050511aa55b8d0a73",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil_review_package\\supporting_physics\\repro\\repro_40_pilotA.py",
+      "sha256": "737bf98e68bd9f693268fafdfce0bb95346da0bc72755f36c018676ce5ae0c27",
+      "identical_to_correction_branch": true,
+      "example_match": "results/03_phase3_events_and_pilotA/repro/repro_40_pilotA.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\reproduce_check.py",
+      "sha256": "55d8b8b41176a1991deef59ea1bab99b3d9b174fa356ba29cda23a33d39e3686",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\pilotA_estimator.py",
+      "sha256": "d54307746dccb3e23970f91999111e66fb91cbbabc18ec72e4f30322ca39ef07",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\layeredsolver.py",
+      "sha256": "e0748a51084d312e23ed205181cabe91f6a406eb1298e57f6b49da1ae25ca588",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\heatsolver.py",
+      "sha256": "669ea6c713c8958f08845f1932d72f2f7bbd792d6d7944e8742b9182f0eaaad2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\forecastlib.py",
+      "sha256": "26fb4a9a0cb0f2e6dac3f361d662f4c046dd8b204c0e4fb44b354f1788a15d51",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\src\\config.py",
+      "sha256": "6d139e893d02bba7dc529ae9cfec55918f987c432bb31bbc63716dd289d4c7a6",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\run_earlier_stages.py",
+      "sha256": "540e03f4b05b1823dc2255646381541ebe717033c045c90484d56dc52afe7b81",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\setup_workspace.py",
+      "sha256": "d5842c956bb8375a5f85667db5589edf441f4f375efc35681b9660a84394a1f8",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\compare_outputs.py",
+      "sha256": "27811941922bb8ba8fb69b26cb8d7abf5e0abcb006daf9f5fa10042473b3bc51",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\57_forecast_figure.py",
+      "sha256": "20f8644a1f6bcf5bb4e1ed7121e10ada361d64036398df1af5bcedac96475b76",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\56_forecast_scores.py",
+      "sha256": "2b97f9bd22e8580df5cadd9a0dbb41becda527bf7e2b99b187fd1f1fa9ea96e0",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\56b_forecast_tail.py",
+      "sha256": "892e76561c149f50eedc89c2ba21280d37116547bd8607452f17e8428893c5f0",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\55_forecast_verification.py",
+      "sha256": "f063cc3f1e400f17a8b82ab27f41099ba092fd41ae1b64f4dd422737db0c4051",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\08_forecast_benchmark\\54_forecast_inventory.py",
+      "sha256": "40f8a96a20c734583aafc5856f14edb07621ddf3ea767103ad61d42a877329ef",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\patch_v11_rerun_and_audit.py",
+      "sha256": "48e7ea969c1f04b50d945980766c9d97442927e6c0477e899eb76240a1d5cd34",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\patch_reference_installations.py",
+      "sha256": "8438a1ab2672ca6d1d1518380e08c977c2ae831c4a56caeb68e4033ecf920b15",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\patch_reference_cases.py",
+      "sha256": "967ec1a206008b7a6cd4f31ad7f0aebbaff5e82cf05d2ba82e6aa866f8c41914",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\patch_data_dictionary.py",
+      "sha256": "3822a61dea0d4f43d45cc492be9640d2453ebdbeb3f3b7c574907f835a3ff367",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part5_workbook.py",
+      "sha256": "2bcd104022670c74ea35fcc65fb6530df7d32482253876177decd559a44e54d7",
+      "identical_to_correction_branch": true,
+      "example_match": "SoilSens_Ampacity_Dataset/scripts/part5_workbook.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part4_documentation.py",
+      "sha256": "8a74036849b302de48fb2cbaedb35b6e39c9c497f0aaa924e3a25585da9f607b",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part3_sensors_cases.py",
+      "sha256": "83d7ce4a7fd682fa221fcbb622c033f7fbbf9a0ac74c9884872b783e1851f274",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part2b_catalogues.py",
+      "sha256": "4c386bfb9e63b2c0639ff230f7559cfcf903d07aee985044249455707675ae1c",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part2a_darmstadt.py",
+      "sha256": "1457ef89f9c82442e405244b8900f5414c55f2c0f84a113878a48b3b5d28dea9",
+      "identical_to_correction_branch": true,
+      "example_match": "SoilSens_Ampacity_Dataset/scripts/part2a_darmstadt.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\SoilSens_Ampacity_Dataset\\scripts\\part1_soil_climate.py",
+      "sha256": "f6b70d8834b7b1856fb9aa2b806e159106a08803635dae52b20a735b328e27ad",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\06_forecast_benchmark\\diag4.py",
+      "sha256": "e129196414b0f1500652772cfb2e8837f9d2a1b8ae2d55e756c2e77c816a8cd6",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_numerics_fixes.py",
+      "sha256": "61bd672c1087e1476d654f770a7c6e4db20cf1312b7e8152f2b4c00789a1de0d",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_inference_matches_stored.py",
+      "sha256": "7c71d0093f63a4320a200c1447917e1920834c99c864e82e64a488ae5895ea07",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_hydro_tables.py",
+      "sha256": "f65b169430664181189876499dd3fc99fd9d8349f21be5e0dfd994853e9cbe9d",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_hydro.py",
+      "sha256": "96f2b424bc0ba5236dce542399f0bffdd277f67eee3b9379b2ac6ba9410f1717",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_forecast_data.py",
+      "sha256": "5c94126cfebcecfa4cd45a37be09ab6e3dcf2f8c3085b26130a57ee1bb8a3a18",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\tests\\test_coupled.py",
+      "sha256": "00e6f37f63ecc3db08ea0ac1a1873f6cba0223b06c223e220f8c5ef62d8c6d68",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\53_ident_diag_extra.py",
+      "sha256": "c56dc894755cb321e91d2658b8370ed93c56815ebc9c4adada04bf563068feee",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\52_ident_diagnostic.py",
+      "sha256": "a3cec613c7646dfb13bc1fc8c7336fc5790087f265426022814894051d6a3c07",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\51_layered_extra_stats.py",
+      "sha256": "fab11e54586b5e18fc8c3fda56c1c059dd498a8ec153cb980ba349425722b77d",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\50_observed_selection_checks.py",
+      "sha256": "8489f14af99d29b90b053c5ba30522e58837240dce35e5419a3f00a0d36af7b4",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\49_layered_analysis.py",
+      "sha256": "33a83e4ffe994a222f6c065b0b237ccfdd5e4d93b2e918f1e610fae6249c21b9",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\48_layered_verification.py",
+      "sha256": "efa88fb9b9c65102ec8dc7e9d1d8abb9bf0637eab3bf03a6cca9003c4d7a70a2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\47_compare_repro.py",
+      "sha256": "6daf0a39741b4333c4feb1604b22f115ea72aec9389ef3412dd09917f02f32b9",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\46_layered_diagnostic.py",
+      "sha256": "aa3f186daa9ff803dfa0c5794b109e532f5a75f7e76ee9609feae2ca1cd42a9b",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\07_layered_and_identifiability\\45_frozen_columns.py",
+      "sha256": "d0a75bddcb464ebfd519e3982ff41102d2058752d2ec39ca720dcacff68abba7",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\44_archive_and_repro_setup.py",
+      "sha256": "23710988ca5af1801104027bdaf1dec4ca4a1e94652a2c8fa11b8f1be0c9c32a",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\40_pilotA_run.py",
+      "sha256": "c3a7ef17bb584aaf978029cd661eff1120f6c0b0976e03794ac5c2b31737fe6d",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\39_pilotA_solver_check.py",
+      "sha256": "249bc7d7b1a9969654fa7771a34de4a3ed2788fbcc44d507db84af28cd193c51",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\35_c_feasibility.py",
+      "sha256": "5744d35bff8bde9554fe4cb9edc269d47b685841f7fe22c9db176073ed04018b",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\33_thermal_check.py",
+      "sha256": "dd3dc019454669a9b96c92fbf7aea08fc461a0a78a25c9d46c38c6e9be29e483",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\32_event_inventory.py",
+      "sha256": "e6599ab8fd5a484a80017f41ab200f0e343530257980ea26d27537e802eddfb9",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\06_phase3_events_and_pilotA\\31_phase3_download.py",
+      "sha256": "09540b13702cd3781b73826c622b05b81c302c4c7a6ae756f71bb166872e2164",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\soil\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\soil\\s01_coverage.py",
+      "sha256": "47450f15b6325df87d196c7404d3a283b4164d145e7ab5dd391db1a8d023b355",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\registry.py",
+      "sha256": "cdf8f5ccbb0e1c1d26cbc87aa16065d07a1470ecdf51b6080c577f589f01adf1",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\test_radial_thermal_solver.py",
+      "sha256": "307f15cfb76f09b6b59b3a8dd623c72b47bdcab8c2c6d3768dee685a045b9961",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\test_model_step_interface.py",
+      "sha256": "0cdc12882e56f236c54234c1426659dcea3d17c6563c0bd8563436f11083dc6b",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\test_local_moisture_transport.py",
+      "sha256": "b4d6265ecb52de8f0ea48184815caca8aa5dfbf19c67a7abd94d817d9005cf50",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\test_cross_section_solver.py",
+      "sha256": "2af5a3ea6d44f817b6e8e14881f29b07ec55410dd506fa190f9e4b37ee2e2c44",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\reconstruct_darmstadt.py",
+      "sha256": "9eed71550f53df11f67895ee5ed97f1c65246ae57b1d2d68383ce42293e6f44d",
+      "identical_to_correction_branch": true,
+      "example_match": "proposal/code/07_local_ground_model/reconstruct_darmstadt.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\radial_thermal_solver.py",
+      "sha256": "162cf2854bb94bc3c0b92c12a4f12976b4fc3da8cc083e46f3c3c869a04a3172",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\patch_radial_solver.py",
+      "sha256": "15dd66adb15308b37c9ac2b88590a7eec0babb3e317fefcdecaf5f61943f1980",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\patch2_radial_solver.py",
+      "sha256": "8bf903cb802fd93bba01741d3ce6248697b243a89a1c0cb8e5e531b3f5ff93a9",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\make_examples.py",
+      "sha256": "cb3f64e740ac9f5026fadce56ff80193e9d94844ba8cfe8db5c1bdb3e954c9c6",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\local_moisture_transport.py",
+      "sha256": "f5b9e6038f1e7b08bfa1910e75e75ccd87f6b419ba600276a3d427804f228e63",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\fix_gap_policy.py",
+      "sha256": "7708a2939fcbe573488e44940141f815ff18e14f15b74411e100ca3073f50451",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\soil_analysis\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\soil_analysis\\analysis.py",
+      "sha256": "d5e28569523b9faacacb7e7fe2fd65a88e35d283131724d1d7bcb970eebde071",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_resume_engineering_checkpoint/installed_source/soilsens/src/soil_analysis/analysis.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\03_phase3_events_and_pilotA\\repro\\repro_40_pilotA.py",
+      "sha256": "737bf98e68bd9f693268fafdfce0bb95346da0bc72755f36c018676ce5ae0c27",
+      "identical_to_correction_branch": true,
+      "example_match": "results/03_phase3_events_and_pilotA/repro/repro_40_pilotA.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\26_wilson_table.py",
+      "sha256": "9b7a0be768be0a12a741c4ada4029c99234bcb2b3481f1f2171b913292fccf17",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\25_bell_text.py",
+      "sha256": "e941b6847c6e558b925a93b3c8bd69ab335f6cffc6596583a48e10cca52a22f7",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\24_soil_lab_audit.py",
+      "sha256": "865201776160c361237541c1a60e7fc2c1c62bfed4825598758076a426be800a",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\23_sda_projects.py",
+      "sha256": "08eaf726554707263469ec6c04e36cb8da86ad4c335403883fd940a4f3f79454",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\22_sda_probe2.py",
+      "sha256": "81f72d3568f42e1347f1aa032f97ac974c3db171a0c65f0176317ee509c85d4d",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\21_sda_probe.py",
+      "sha256": "a15966742efa99145ff59e8d8f4f3aff381f7d389210a4144f39d96c5e982c6e",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\20_soilsip.py",
+      "sha256": "47d8c298f77e79fcff0933a9e3c8e145d9f1cdf3faf103f3a2dafca6d399ead4",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\19_read_soil01.py",
+      "sha256": "06fdecf46acab52ead963427b0ff367bb6247de5635b8e58d98d7642ceafe08e",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\04_soil_properties_wilson\\18_list_soil_products.py",
+      "sha256": "162670f7960bfec230d610770bcca2b77ce5768b450d03a73e3f8c7e7684011f",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\services\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\services\\jobs.py",
+      "sha256": "41ca16be712d1e15d411bfbb9ad854e53070a2c87bae092617f5205ef0dc6bb2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\darmstadt\\mf_iii_sensitivity.py",
+      "sha256": "b7ed190077851912bf0a09fdb77adc8b193823dedcb5775bd2015d95ab79d85f",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\darmstadt\\mf_iii_coupled.py",
+      "sha256": "3329dae14c5453075150628d7e6a9c503eac24c7acefe9403da8f96306d1ba68",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\darmstadt\\hypothesis_tests.py",
+      "sha256": "a88dd32feb63aea525618e7d68d33fc9d6e83ec49a1f83173c5a4d18270400b7",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\darmstadt\\consolidate_darmstadt.py",
+      "sha256": "de02d0718be018d707226076fc04f23eb7866f74679d07bf505a95575055e387",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\evaluate_mf_iii_coupled.py",
+      "sha256": "48e97ac0521361ada9721aff1cbf91acf39c00b442807240a0e0cc3194553247",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\cross_section_thermal_solver.py",
+      "sha256": "b50f5a5a957bdd76f790acb24aea99b2ced20c1a9277e08dfda5ae775aadf082",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\07_local_ground_model\\check_enum.py",
+      "sha256": "a46127b6ebb630c450054bc4b2dcc88b8652ccb8cde317d31655dbf2bb2a8913",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\surface.py",
+      "sha256": "64aa0677e0df3f3cdf8022e19079d7b802175fa05fe38712e02ba9ed784ef24c",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\installation.py",
+      "sha256": "a68abd22f4d375d30afcb23c66b0e0663239ecaa0bff2d6452da0486dfd1ad16",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\hydro.py",
+      "sha256": "0ceb2654729ed46644331ff7d6d36ee5833ff40be67ed6a762c0c591aa682903",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\environment.py",
+      "sha256": "0b1330d0d7d76bda15f81f681ffd1d1a02d887c6d01a3a044f06140bfb111d9c",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\coupled.py",
+      "sha256": "fb6e4cb8953f94a1f22867fe9fc9626c0fe1ca6a71fe299732aff7203296d9b1",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\physics\\adapter.py",
+      "sha256": "c914609be0466ce28c6267e7ccc30f52089428db6df7be80a7a97a0a912c6032",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\17_multistation_pilot.py",
+      "sha256": "c21dff2b553e6c850f13eda968e5bc807f9e8cb852df5bf16e10df39771a043c",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\16_reconcile_qc_select.py",
+      "sha256": "dcf4fb1dcb5e4d58f3005a31616ad14c268d24909442712100effc0dd6e2cdd3",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\15_coverage.py",
+      "sha256": "26312e351c802c072c94d0c6b8ea5a4189b03a182c83a58da8e1daa2dfd38f47",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\14_contrast_audit.py",
+      "sha256": "b1c95de6e38a3e01b17c3e72d13e689cc49eed83f6fb786cbd382c5c0740d27c",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\03_multistation_audit\\13_multistation_download.py",
+      "sha256": "671c6940674cef71bc6bd9841fdbc50ef6641d3092b122eebefd1b37fc746bc3",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\03_phase3_events_and_pilotA\\archive_pre_diag\\heatsolver.py",
+      "sha256": "669ea6c713c8958f08845f1932d72f2f7bbd792d6d7944e8742b9182f0eaaad2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\03_phase3_events_and_pilotA\\archive_pre_diag\\40_pilotA_run.py",
+      "sha256": "c99b14dbacec7677a91761ad0946802ad950d539df90e74050511aa55b8d0a73",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\03_phase3_events_and_pilotA\\archive_pre_diag\\39_pilotA_solver_check.py",
+      "sha256": "8b482a87a24c3ad738384286172e8175526352a15575f292eb6e94662d43ecb3",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\results\\03_phase3_events_and_pilotA\\archive_pre_diag\\32_event_inventory.py",
+      "sha256": "5a86204405760faad5a3c7069230527a7749cba7947e9375fdfe85bab9a1b1af",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\04_shallow_pilot.py",
+      "sha256": "a6c66efd7a758ddfe9ea3ad540ed5556b48aefd6105337205aad915fb8f0c212",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\04b_shallow_pilot.py",
+      "sha256": "8102411569575b073fec062e940d060deb64193ecdc7fee10f5241ec3efba59c",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\03_episode4_audit.py",
+      "sha256": "bed9d02f8078e5f25a0aae8754c30dda3cc1aed9c54ca939b56ab557f0d2490e",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\02_episode_audit.py",
+      "sha256": "80c5ea3cdc72ea6343082aa1fc0675afcba512a1e30628ead0de19e562ae4445",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\01_data_audit_and_pilots\\01_inventory.py",
+      "sha256": "0d6d0d55c784bc44d786f21bbe3d2d56236a9c88cd40ef4e18d053d5dd2bdf3b",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\forecasting\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\forecasting\\train.py",
+      "sha256": "6d6e95478d650034e3a9a42cd7db0a17e32aedfc759fcd5b76b66b222e46a149",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\forecasting\\inference.py",
+      "sha256": "4945ac7d6892b0b5bf792d9cbd53e611fd4cc7d512035967a063ed8eaa79e0c5",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\forecasting\\data.py",
+      "sha256": "5404d7a858df2d170159fabb9dbca778a20ff68aeffb64d502a3622bd76540a1",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\forecasting\\baselines.py",
+      "sha256": "a85681c58e0bb9b744d77b19308b134da612f76c66f185ccc966ad264f95aafd",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\summarize_sens.py",
+      "sha256": "41b1f57c0b1f495e8c8cb6c5b3ed2760bad48e732c99878352920203d2358acd",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\summarize_phase45.py",
+      "sha256": "117a6673b6a688d894045dc1181abb587c6efae85d3362e839b4f37d530ec9c6",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\summarize_matched.py",
+      "sha256": "f69a4bd0f04d4d32eabe96ae498310c2b010127fa23dd2002942c14fc0e3bd50",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\summarize_expanded.py",
+      "sha256": "01c58a57d776513d96b343fedc48b1e88c1c698c96c50ac00f9a04e11616deea",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\run_matched.py",
+      "sha256": "20101666217990a48c88617a60aa248712c7dc6082407769859a975650674073",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\mesh_footprint_summary.py",
+      "sha256": "5c1a0903d5f0db6cd31afaa57b500a4a84a11b35be5630d861385056ea6ba343",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_sens_specs.py",
+      "sha256": "2ce93544bd0e82f26e96b6c93220cd2fafd77028afa54af5153ddcbd0fcd13cb",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_pilot_specs.py",
+      "sha256": "3d8cf47948a38520f2627ecd08ff2ed838481ab955739c92f718a24ed780de28",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_phase45_specs.py",
+      "sha256": "0d1023245366a3e7972cb1339e66e786fb569bf05a1c236e8a2da3e49f9641f1",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_mesh_specs.py",
+      "sha256": "0e8399da63fe10fe4f294d0d61a68794c071375cb1810108be8e6bfd1f017945",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_meshfp_specs.py",
+      "sha256": "f1841b50a6353672420a4723e2e7c5a6591cadf7e865c04d005935e2dbbefa77",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_expanded_specs.py",
+      "sha256": "9909e11ff6e74627ae1f4dc2313a339ff79e034cd8a38c896020659136b8924e",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\make_expanded2_specs.py",
+      "sha256": "b0b6f5ebddaa74b3a4657b9656fd38d310cdeddfdfd9941b74d98d7a261872b7",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\coupled\\iec_steady_reference.py",
+      "sha256": "d5661098a5cb7babfade6c9ccd906a9e0e9dc786677dfed416a6d5904a8d8f3a",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\02_amplitude_alpha_rerun\\12_four_model_rerun.py",
+      "sha256": "6bf4a1a87389453d589b4a64bfd6f2bdbc9ddb9422905bef67ba456c531257d9",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\02_amplitude_alpha_rerun\\11_episode_table.py",
+      "sha256": "86e571713d5e4aa2c9dcbb3d3c740a0ccd882fe9e4f55cba9011f1a7363d6190",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\02_amplitude_alpha_rerun\\10_windowed_alpha.py",
+      "sha256": "57e45419f00baf16dd667d340ebcd376dccbb724c31be6798da52125d0730b5e",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\scripts\\02_amplitude_alpha_rerun\\09_amplitude_check.py",
+      "sha256": "ca2374fa3beac3fa6bc10b73737c1e8445c66b0bee99be5c14de1d86c5df27f9",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\evaluation\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\evaluation\\forecast_eval.py",
+      "sha256": "9f8ba89c8b677aa652180121118c42507f9422c12180e842ee0749fb1693abfb",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\data\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\data\\loader.py",
+      "sha256": "b97ea2d4caeabddc15fa640d12f7a011ff529e4a09307e10f27c98cfa71cfecb",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\cable\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\cable\\c02_materials.py",
+      "sha256": "4b6ef14855b8a6223613743a023cd93f4ff0045fb5acf523a5842c9d6da72444",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\experiments\\cable\\c01_darmstadt_audit.py",
+      "sha256": "d7455f7e3c0c37f575abea20c8e92baf00a684b5b9bffdb86f4de409899948ed",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\assessment\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_to_correction_branch": true,
+      "example_match": "research/20261217_electrical_corrections_checkpoint/work/implementation/study_source/soilsens/src/assessment/__init__.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\assessment\\service.py",
+      "sha256": "948ac6e57c29a75f86aadd96eedced6ea3b4f79ce88f92a74823368b8fa79a82",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\src\\assessment\\coupled_service.py",
+      "sha256": "316340d2342e244545c7763eb93314d70c0e0a760b32f52f7ccbda06fd746c9f",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\app\\main.py",
+      "sha256": "d115160a35f3340dab65f8043552353292615f0ac05aa403775b48c357b683a1",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation\\validate_sf_v_vi.py",
+      "sha256": "d9a50e9b0b54043b1ee53f048f4f35bcee132bf878b66ce02aa33a346ea88e65",
+      "identical_to_correction_branch": true,
+      "example_match": "proposal/code/03_darmstadt_validation/validate_sf_v_vi.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation\\validate_mf_iv.py",
+      "sha256": "196ca3eebb2c373fe8d0b65c245f5d625c7bf9fa92cd899788fda010a0c07141",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation\\validate_mf_iii.py",
+      "sha256": "731232ebb50310d335a491782f493b6c3f9320b4e5a2e85d2f24bebfbfd2853f",
+      "identical_to_correction_branch": true,
+      "example_match": "proposal/code/03_darmstadt_validation/validate_mf_iii.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation\\load_darmstadt.py",
+      "sha256": "ef5c694c3a4e65ed346dbcdb18f6e74011819ff7ac037201c6bb62b800fe0043",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\02_soil_thermal_properties\\wilson_lookup.py",
+      "sha256": "641cdf4eb016a29c0e263cac6414e452888fe7c929940d9dbfa6d213cb6393fc",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\02_soil_thermal_properties\\johansen.py",
+      "sha256": "9b670f23edda62a1d33a1713d2528212fce3cf2ff771558a19ce2b4d60f6a0ea",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\01_cable_thermal_model\\neher_mcgrath.py",
+      "sha256": "05f7ffd4c98976fb307082bb553f3fd8a04b62a993edecca5b51e3ce6c948e1c",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\01_cable_thermal_model\\cable_params.py",
+      "sha256": "191544eaa2e449873a59ccf7cefbb453accb0648c52a39e1f71ce5a50e3ea98b",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_smoke_coupled.py",
+      "sha256": "e494c1693beb8a5a60af3925190a391ddfbf8b9fdb823216b503e027cc31bb2b",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_patch_solver_props.py",
+      "sha256": "05d9606049ac3aa627b5c2263295df29fc0b25e51612fc2be195d92a23653076",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_patch_newton.py",
+      "sha256": "865b0415997510a5c5e9b765252ee69e2696f3a4ea580961bd8f6ab9040ed3e1",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_steps2.py",
+      "sha256": "12433bfdb9d31f7e9908f783559268fe10e4ea4c432666304bd11d999f8724c9",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_steps.py",
+      "sha256": "9b40ed9e936fefbd4294942e1e1044b3e9368358aed1750332763078b0bb3edf",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_hydro_real2.py",
+      "sha256": "8256bdc9ff34cd393d92654e8e12f6ad0a23b974b2d60f869f54fade0d01de23",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_hydro_real.py",
+      "sha256": "e6a1dffaa7caa49d6da1e0974def45edcf5f7125dc683689f50e2b071968ce8f",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_debug_energy.py",
+      "sha256": "91b90b75b593b2cbb07f335c41a58882405456ffedf3ce35ef4e12963d19b5d6",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\_check_jacobian.py",
+      "sha256": "7ece6a20ca7bfc439d9554551813e4ade297be414b7e5cf36970db3f0dfe732c",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\unresolved_probe.py",
+      "sha256": "3e50e07c8482eaafba4533b827771f2f77bfa2f2497d2a433872d0165fbd7b4f",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_substep.py",
+      "sha256": "4eb9f64ac2dcd6e836433181a5180b90cc566c581911c57cb6fef62f3940e83d",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_scales.py",
+      "sha256": "0e2a8eed84a165af9833bcbaeb50584b039cf308ebeeedcf81c1d5ef59ddbea9",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_runner.py",
+      "sha256": "9d4b3a8f014e4c95fda10e98bb945ed5e63da097a7c73895759f4e43ee1244a4",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_purge.py",
+      "sha256": "3e8769a4a5117e2e0f66af654ad799d11cb83e34aa87358dca12eee0f49d4e1c",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_prescribe.py",
+      "sha256": "e42e09ef6c5822554f3adb9bfc332dbb75dcdfb9c76859dd641920ee3dbabecb",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_mfiii.py",
+      "sha256": "e67973bb56aa2fd2fc4aa24a3879ac53c51bbcc73c59e11d7152e3a1e5fcadf2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_inference2.py",
+      "sha256": "33e86ed6ee9a759c86103112f2b5f240c8c0dd514359affe8a4de29e5f913062",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_hyp2.py",
+      "sha256": "e9c80edc1031a4f4d485b966467bfe17aa56e5e71c3d55cad0cd2fefd5a89d20",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_hyp.py",
+      "sha256": "1f2156755f2869972b7f8b94c2ae9fe5b9655e4934db43bcda5c58c912f270bf",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\patch_footprint.py",
+      "sha256": "f0e754aaacf0cc821e2467d90ad261b38353477966be63dfb26a7013baaec1b7",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_kscale10b.py",
+      "sha256": "8357f557d09a9f9a6b0710f0809d1c63cc73222fab708c0a31181149d95701a2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_kscale10.py",
+      "sha256": "bedd3330e1877bacf4a894da97089ebbb174c406f970e707ecec101fa872133f",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_jac2.py",
+      "sha256": "1319f564e77d503c22433372b6ce8a000c452f2145dc3adb5b03d3660ad29ef0",
+      "identical_to_correction_branch": true,
+      "example_match": "soilsens/scripts/_scratch/debug_jac2.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_jac.py",
+      "sha256": "40556122be695080b7d769c430f53fa87d4993835631071878fe87676c9b3861",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_fail_case2.py",
+      "sha256": "5d2a288af437af896d02fa6ac5782873703c27e780e7a5e8f3d218866b3a9056",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\debug_fail_case.py",
+      "sha256": "b19b6c7e82931a8810ba4c2cfc6fb6a8abe680ef0c2848c435680f3fb4bae7f7",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\check_lgbm_units.py",
+      "sha256": "2e0dab5c5b79dcf881b5d31134f8fc20e1de5312b78f0f2e64030534876e2101",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\check_inference.py",
+      "sha256": "3e0b4dd232047d9f2a395073bb1ffdb057e29cf5fd83cc238d6ec920b500be17",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\_scratch\\check_bed_curves.py",
+      "sha256": "ebcef0b176c0cfe418912f441d78288fd765df1021aeb9f49f2bdc309e64c99b",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\train_purged.py",
+      "sha256": "d04b097ba93d42a3238a3806445b524ded822b5b2fe6bd06e953981f56f093bc",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\train_multiseed.py",
+      "sha256": "d2bdca428d877ecb33e26fb161098ce98af2cfc7cf41529f46a6e9b29103e667",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\test_app_pages.py",
+      "sha256": "81a9f7150e9d89276d9b0651dc6877f796dc226d68fba598810dee7cfd5b16ae",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\smoke_assess.py",
+      "sha256": "6d61ca2d1f6ca547afa4c527e9697213619d6daac84fa792296e89b2aa680fed",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\scan_admissible_cases.py",
+      "sha256": "92d5b14a56ee683e629fb287ddc1d457c0cd2201e6d0b2a87861cc081c0edf41",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\save_lgbm.py",
+      "sha256": "03425db777effe468db94fda5ead46531263cc1357d289dcca3d0ff065083373",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\run_geographic_transfer.py",
+      "sha256": "950318c4c4ad048a7cc1ca46e18c9ff03ff57db072c80f95a60ad0978161bafd",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\matched_comparison.py",
+      "sha256": "fb97233f21a8c950f397cc99ca2fc8518269dafadfc2154c33012890cba5af05",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\generate_figures_and_tables.py",
+      "sha256": "663b379f187271fc837a080cf4cad3de63ad94f9392a416bf4e2f2bfe2be4fd4",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\evaluate_vs_baselines.py",
+      "sha256": "a8f7b8b7bcbabbc5ac39db3d9692d1c28ec04c5c04dffe9993d913065c8d56bf",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\evaluate_interval_coverage.py",
+      "sha256": "18f1ef935c532d849a2f44448e6a81f8df1bddc48c1641afd3a53e2af52ee9da",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\evaluate_forecasts.py",
+      "sha256": "6a2d7a7de1c7dcb0a1cfffb336b9ef1176a8f3be70beaa88ee9f669921425c90",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\evaluate_common_mask.py",
+      "sha256": "b4c88d7dc545f9e754a6e073c8f1f309b1ffcd73aaa55c6e3de733a74082abc0",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\build_population_attrition.py",
+      "sha256": "20098d4f490a9354fa3687323a09171badfb8dcfcc52dbd62f782cb5c0c151bf",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\soilsens\\scripts\\audit_forecast_protocol.py",
+      "sha256": "e1894db482c5b26c2483be7ea2ace4d356f0bd7b1f4719b3cc9e8f6323f6e310",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\00_data_audit\\inspect_workbook.py",
+      "sha256": "7ae58b6ae2abf2e8f6956c85788553f4116767fe35733c304daa2cc67b76a762",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\00_data_audit\\audit_workbook.py",
+      "sha256": "7ab189fecf77bbcdc99a7d96889f40e6c5874c51bdef888434b1cc1b87701cbe",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\04_depth_interpolation\\depth_interp.py",
+      "sha256": "96a0ea8e0cb137b3bf70b5585541efc3ee8c7bd24e0c143ee29d10b5d91ae564",
+      "identical_to_correction_branch": true,
+      "example_match": "proposal/code/04_depth_interpolation/depth_interp.py"
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation_v2\\validate_v2_rev0_first_run.py",
+      "sha256": "359b1af46ea3e46d294820edbcbc20cee75728db47653cede4a96114e6e6d97d",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\03_darmstadt_validation_v2\\validate_v2.py",
+      "sha256": "821fdef4c3bc57531ef146e03b58ff7e1ec1f85241d4c74d51652dd70e973585",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\05_dynamic_ampacity\\run_corrected_depth.py",
+      "sha256": "eda34aff5fefda18a172244c97beac856aca51aaedc42d280bc10c357bb67d49",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\05_dynamic_ampacity\\run_all_stations.py",
+      "sha256": "6872fea41fc6471b3e06c58920ce047f87699ab079549140d4e714e8c3fa1d48",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\05_dynamic_ampacity\\dynamic_ampacity_pipeline.py",
+      "sha256": "9bb3e10cc930a229385c860e22994b34fe1b9bc57bface41b6afdaca74d215ba",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting",
+      "path": "C:\\Users\\jtani\\.gemini\\antigravity\\scratch\\soil-heat-forecasting\\proposal\\code\\06_sensitivity\\sensitivity_analysis.py",
+      "sha256": "fd6ad32e5ccf5a0b90ec51e4f694a0c34f9b25ea0a17c04febb41387054120f2",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api",
+      "path": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api\\soilsens_api.py",
+      "sha256": "a4614fea2da65483ab1af856107c11d69779b0bdcf0e449d061b6e276f8a2774",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api",
+      "path": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api\\nptorch_shim.py",
+      "sha256": "83d6765127f2152ae94ea0a1aef2e033d7a52e900a1416f7926575403d0e4850",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    },
+    {
+      "root": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api",
+      "path": "C:\\Users\\jtani\\Documents\\Codex\\2026-12-17\\c-users-jtani-gemini-antigravity-scratch\\work\\soilsens-ui\\soilsens_api\\npgru.py",
+      "sha256": "e61f26b767cd75eb9069d8bb493f1d540a85e06f3845a7be9027048cacbe404a",
+      "identical_to_correction_branch": false,
+      "example_match": null
+    }
+  ]
+}

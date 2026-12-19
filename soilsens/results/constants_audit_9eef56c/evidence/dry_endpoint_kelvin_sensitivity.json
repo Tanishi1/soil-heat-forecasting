@@ -1,0 +1,47 @@
+[
+  {
+    "dry_head_m": -10000.0,
+    "T_C": 20.0,
+    "relative_humidity": 0.48426845899377663
+  },
+  {
+    "dry_head_m": -10000.0,
+    "T_C": 60.0,
+    "relative_humidity": 0.5283194962906866
+  },
+  {
+    "dry_head_m": -10000.0,
+    "T_C": 90.0,
+    "relative_humidity": 0.5569141884352877
+  },
+  {
+    "dry_head_m": -100000.0,
+    "T_C": 20.0,
+    "relative_humidity": 0.0007093520665279953
+  },
+  {
+    "dry_head_m": -100000.0,
+    "T_C": 60.0,
+    "relative_humidity": 0.0016942066231281816
+  },
+  {
+    "dry_head_m": -100000.0,
+    "T_C": 90.0,
+    "relative_humidity": 0.002870006134284294
+  },
+  {
+    "dry_head_m": -1000000.0,
+    "T_C": 20.0,
+    "relative_humidity": 3.225658470814248e-32
+  },
+  {
+    "dry_head_m": -1000000.0,
+    "T_C": 60.0,
+    "relative_humidity": 1.9483355364830418e-28
+  },
+  {
+    "dry_head_m": -1000000.0,
+    "T_C": 90.0,
+    "relative_humidity": 3.7916500719438905e-26
+  }
+]

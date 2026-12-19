@@ -1,0 +1,98 @@
+[
+  {
+    "model": "V1_s20260001",
+    "epochs": 60,
+    "best_epoch": 54,
+    "best_val_loss": 1.1881836500104526,
+    "at_60_epoch_cap": true,
+    "last_val_loss": 1.2023257397399316
+  },
+  {
+    "model": "V1_s20260002",
+    "epochs": 60,
+    "best_epoch": 54,
+    "best_val_loss": 1.1768105669019866,
+    "at_60_epoch_cap": true,
+    "last_val_loss": 1.1960376122216845
+  },
+  {
+    "model": "V1_s20260003",
+    "epochs": 60,
+    "best_epoch": 59,
+    "best_val_loss": 1.1804101449540734,
+    "at_60_epoch_cap": true,
+    "last_val_loss": 1.1956074870871898
+  },
+  {
+    "model": "V2_s20260001",
+    "epochs": 60,
+    "best_epoch": 56,
+    "best_val_loss": 1.1626864106535526,
+    "at_60_epoch_cap": true,
+    "last_val_loss": 1.1776596353642497
+  },
+  {
+    "model": "V2_s20260002",
+    "epochs": 59,
+    "best_epoch": 51,
+    "best_val_loss": 1.1718283585735927,
+    "at_60_epoch_cap": false,
+    "last_val_loss": 1.1728270114587196
+  },
+  {
+    "model": "V2_s20260003",
+    "epochs": 60,
+    "best_epoch": 52,
+    "best_val_loss": 1.1671527167665374,
+    "at_60_epoch_cap": true,
+    "last_val_loss": 1.1782313979331918
+  },
+  {
+    "model": "V3_s20260001",
+    "epochs": 36,
+    "best_epoch": 28,
+    "best_val_loss": 0.7901643609980593,
+    "at_60_epoch_cap": false,
+    "last_val_loss": 0.792833751802945
+  },
+  {
+    "model": "V3_s20260002",
+    "epochs": 44,
+    "best_epoch": 36,
+    "best_val_loss": 0.786831982418594,
+    "at_60_epoch_cap": false,
+    "last_val_loss": 0.7915803971064597
+  },
+  {
+    "model": "V3_s20260003",
+    "epochs": 46,
+    "best_epoch": 38,
+    "best_val_loss": 0.7882401153474121,
+    "at_60_epoch_cap": false,
+    "last_val_loss": 0.7888577885565353
+  },
+  {
+    "model": "V4_s20260001",
+    "epochs": 37,
+    "best_epoch": 29,
+    "best_val_loss": 0.7882564930032675,
+    "at_60_epoch_cap": false,
+    "last_val_loss": 0.7925172102453696
+  },
+  {
+    "model": "V4_s20260002",
+    "epochs": 41,
+    "best_epoch": 33,
+    "best_val_loss": 0.7885130324910771,
+    "at_60_epoch_cap": false,
+    "last_val_loss": 0.7896594505419184
+  },
+  {
+    "model": "V4_s20260003",
+    "epochs": 36,
+    "best_epoch": 36,
+    "best_val_loss": 0.7854198723493178,
+    "at_60_epoch_cap": false,
+    "last_val_loss": 0.7854198723493178
+  }
+]

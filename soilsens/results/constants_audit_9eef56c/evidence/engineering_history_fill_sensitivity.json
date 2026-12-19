@@ -1,0 +1,542 @@
+[
+  {
+    "station": "ND_Northgate_5_ESE",
+    "issue": "2021-08-17 08:00:00",
+    "stratum": "dry",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "RI_Kingston_1_W",
+    "issue": "2018-08-30 08:00:00",
+    "stratum": "dry",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "CA_Yosemite_Village_12_W",
+    "issue": "2020-03-06 08:00:00",
+    "stratum": "dry",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "WY_Sundance_8_NNW",
+    "issue": "2020-10-08 08:00:00",
+    "stratum": "dry",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "CO_La_Junta_17_WSW",
+    "issue": "2020-08-12 08:00:00",
+    "stratum": "hot",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "TX_Muleshoe_19_S",
+    "issue": "2020-05-21 08:00:00",
+    "stratum": "hot",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "TX_Port_Aransas_32_NNE",
+    "issue": "2019-06-09 08:00:00",
+    "stratum": "hot",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "AZ_Elgin_5_S",
+    "issue": "2021-05-08 08:00:00",
+    "stratum": "hot",
+    "history_fill_caps": {
+      "0": {
+        "finite": false,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 2
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 2
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 2
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 2
+      }
+    }
+  },
+  {
+    "station": "NE_Lincoln_8_ENE",
+    "issue": "2019-12-24 08:00:00",
+    "stratum": "moist",
+    "history_fill_caps": {
+      "0": {
+        "finite": false,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": false,
+        "filled_values": 15
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 27
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 27
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 27
+      }
+    }
+  },
+  {
+    "station": "CO_Montrose_11_ENE",
+    "issue": "2020-05-01 08:00:00",
+    "stratum": "moist",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "MO_Chillicothe_22_ENE",
+    "issue": "2020-12-24 08:00:00",
+    "stratum": "moist",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "SD_Pierre_24_S",
+    "issue": "2020-08-23 08:00:00",
+    "stratum": "moist",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "MO_Chillicothe_22_ENE",
+    "issue": "2020-11-07 08:00:00",
+    "stratum": "ordinary",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "ND_Northgate_5_ESE",
+    "issue": "2020-05-22 08:00:00",
+    "stratum": "ordinary",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "CO_Dinosaur_2_E",
+    "issue": "2018-09-13 08:00:00",
+    "stratum": "ordinary",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "CO_Cortez_8_SE",
+    "issue": "2020-11-21 08:00:00",
+    "stratum": "ordinary",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "PA_Avondale_2_N",
+    "issue": "2021-06-08 08:00:00",
+    "stratum": "rain",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "NC_Asheville_8_SSW",
+    "issue": "2021-08-13 08:00:00",
+    "stratum": "rain",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "AL_Fairhope_3_NE",
+    "issue": "2020-11-26 08:00:00",
+    "stratum": "rain",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  },
+  {
+    "station": "RI_Kingston_1_W",
+    "issue": "2018-08-18 08:00:00",
+    "stratum": "rain",
+    "history_fill_caps": {
+      "0": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "6": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "12": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "24": {
+        "finite": true,
+        "filled_values": 0
+      },
+      "48": {
+        "finite": true,
+        "filled_values": 0
+      }
+    }
+  }
+]

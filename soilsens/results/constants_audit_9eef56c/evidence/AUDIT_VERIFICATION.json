@@ -1,0 +1,10 @@
+{
+  "n_full_window_sensitivities": 6,
+  "all_completed": true,
+  "n_configuration_json_files": 10,
+  "n_configuration_numbers": 1607,
+  "source_commit": "9eef56c615db7a83834db368c9407d9e84ae9590",
+  "tracked_code_diff": "",
+  "status": "",
+  "scope": "Audit artifacts only. No production solver, model weights, registry, original observations, or frozen research results were edited."
+}

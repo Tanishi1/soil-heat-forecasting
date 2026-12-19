@@ -1,0 +1,44 @@
+[
+  {
+    "window": "w1",
+    "width_threshold": 0.3,
+    "n_finite": 85,
+    "n_width_pass": 50,
+    "note": "Width criterion only; not full interior-grid or residual-identifiability criteria."
+  },
+  {
+    "window": "w1",
+    "width_threshold": 0.6,
+    "n_finite": 85,
+    "n_width_pass": 59,
+    "note": "Width criterion only; not full interior-grid or residual-identifiability criteria."
+  },
+  {
+    "window": "w1",
+    "width_threshold": 1.2,
+    "n_finite": 85,
+    "n_width_pass": 77,
+    "note": "Width criterion only; not full interior-grid or residual-identifiability criteria."
+  },
+  {
+    "window": "w2",
+    "width_threshold": 0.3,
+    "n_finite": 85,
+    "n_width_pass": 52,
+    "note": "Width criterion only; not full interior-grid or residual-identifiability criteria."
+  },
+  {
+    "window": "w2",
+    "width_threshold": 0.6,
+    "n_finite": 85,
+    "n_width_pass": 65,
+    "note": "Width criterion only; not full interior-grid or residual-identifiability criteria."
+  },
+  {
+    "window": "w2",
+    "width_threshold": 1.2,
+    "n_finite": 85,
+    "n_width_pass": 79,
+    "note": "Width criterion only; not full interior-grid or residual-identifiability criteria."
+  }
+]

@@ -1,0 +1,197 @@
+{
+  "counts": {
+    "ok": 144,
+    "dry_range_unsupported": 27
+  },
+  "refusals": [
+    {
+      "id": "06_TX_Port_Aransas_32_NNE_20190609__COND_GLOBAL__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3500, 0.3832] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "06_TX_Port_Aransas_32_NNE_20190609__fixed_reference__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3500, 0.3832] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "06_TX_Port_Aransas_32_NNE_20190609__GRUr_V4+PM__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3500, 0.3832] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "06_TX_Port_Aransas_32_NNE_20190609__GRUr_V4+VM__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3500, 0.3832] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "06_TX_Port_Aransas_32_NNE_20190609__GRUr_V4__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3500, 0.3832] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "06_TX_Port_Aransas_32_NNE_20190609__LGBMp_V3__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3500, 0.3832] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "06_TX_Port_Aransas_32_NNE_20190609__observed_future__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3500, 0.3832] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "06_TX_Port_Aransas_32_NNE_20190609__persistence__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3500, 0.3832] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "06_TX_Port_Aransas_32_NNE_20190609__STAT_DIURNAL__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3500, 0.3832] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__COND_GLOBAL__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__COND_GLOBAL__rating",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__fixed_reference__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__fixed_reference__rating",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__GRUr_V4+PM__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__GRUr_V4+PM__rating",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__GRUr_V4+VM__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__GRUr_V4+VM__rating",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__GRUr_V4__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__GRUr_V4__rating",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__LGBMp_V3__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__LGBMp_V3__rating",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__observed_future__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__observed_future__rating",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__persistence__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__persistence__rating",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__STAT_DIURNAL__fixed",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    },
+    {
+      "id": "09_CO_Montrose_11_ENE_20200501__STAT_DIURNAL__rating",
+      "status": "dry_range_unsupported",
+      "error": "material sand_bed: theta in [0.3495, 0.3680] is outside the measured conductivity curve or inside an unsampled gap (not interpolated)",
+      "search_status": null,
+      "unresolved": null
+    }
+  ]
+}

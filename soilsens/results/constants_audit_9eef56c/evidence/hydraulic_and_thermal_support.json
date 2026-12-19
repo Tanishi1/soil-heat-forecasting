@@ -1,0 +1,154 @@
+[
+  {
+    "name": "fbf",
+    "phi": 0.404,
+    "theta_r": 0.001,
+    "vg_alpha": 0.3436167704322366,
+    "vg_n": 1.339576718716669,
+    "fit_rms_log10_head": 0.5819950584824327,
+    "retention_smoothing_max_dlog10": 3.360601001678454e-05,
+    "smoothing_max_suction_ratio": 1.000077383691663,
+    "head_min_original_m": -19034.801155320176,
+    "theta_min_original": 0.0012000000000000001,
+    "K_min_original_m_s": 1e-22,
+    "measured_K_range": [
+      0.1766,
+      0.31420000000000003
+    ],
+    "thermal_theta_min": 0.0008,
+    "thermal_theta_max": 0.405,
+    "thermal_gap_intervals": [
+      [
+        0.0008,
+        0.12
+      ]
+    ],
+    "measured_range_endpoints": {
+      "first": {
+        "theta": 0.0008,
+        "raw_conductivity": 0.385,
+        "table_refuses": true
+      },
+      "last": {
+        "theta": 0.405,
+        "raw_conductivity": 2.193,
+        "table_refuses": true
+      }
+    },
+    "table_reject_fraction_inside_raw_minmax": 0.29757024297570245
+  },
+  {
+    "name": "sand",
+    "phi": 0.391,
+    "theta_r": 0.001,
+    "vg_alpha": 3.2050571081340387,
+    "vg_n": 1.648248212537804,
+    "fit_rms_log10_head": 0.309947192402682,
+    "retention_smoothing_max_dlog10": 4.8781302170286533e-05,
+    "smoothing_max_suction_ratio": 1.0001123294076697,
+    "head_min_original_m": -22663.091329196002,
+    "theta_min_original": 0.0012000000000000001,
+    "K_min_original_m_s": 1e-22,
+    "measured_K_range": [
+      0.0584,
+      0.1325
+    ],
+    "thermal_theta_min": 0.0005,
+    "thermal_theta_max": 0.35,
+    "thermal_gap_intervals": [
+      [
+        0.0005,
+        0.025
+      ]
+    ],
+    "measured_range_endpoints": {
+      "first": {
+        "theta": 0.0005,
+        "raw_conductivity": 0.495,
+        "table_refuses": true
+      },
+      "last": {
+        "theta": 0.35,
+        "raw_conductivity": 2.185,
+        "table_refuses": true
+      }
+    },
+    "table_reject_fraction_inside_raw_minmax": 0.07429257074292571
+  },
+  {
+    "name": "silt",
+    "phi": 0.356,
+    "theta_r": 0.001,
+    "vg_alpha": 0.11860960916156911,
+    "vg_n": 1.41936216698417,
+    "fit_rms_log10_head": 0.08087513190446413,
+    "retention_smoothing_max_dlog10": 2.220446049250313e-16,
+    "smoothing_max_suction_ratio": 1.0000000000000004,
+    "head_min_original_m": -45857.377447148174,
+    "theta_min_original": 0.0012000000000000001,
+    "K_min_original_m_s": 1e-22,
+    "measured_K_range": [
+      0.1568,
+      0.3591
+    ],
+    "thermal_theta_min": 0.0004,
+    "thermal_theta_max": 0.385,
+    "thermal_gap_intervals": [
+      [
+        0.0004,
+        0.115
+      ]
+    ],
+    "measured_range_endpoints": {
+      "first": {
+        "theta": 0.0004,
+        "raw_conductivity": 0.674,
+        "table_refuses": true
+      },
+      "last": {
+        "theta": 0.385,
+        "raw_conductivity": 1.985,
+        "table_refuses": true
+      }
+    },
+    "table_reject_fraction_inside_raw_minmax": 0.30126987301269875
+  },
+  {
+    "name": "loam",
+    "phi": 0.364,
+    "theta_r": 0.001,
+    "vg_alpha": 0.6867877051246455,
+    "vg_n": 1.2074764689580821,
+    "fit_rms_log10_head": 0.3162202332283269,
+    "retention_smoothing_max_dlog10": 1.5133555926527542e-05,
+    "smoothing_max_suction_ratio": 1.0000348469074198,
+    "head_min_original_m": -29852.20243077691,
+    "theta_min_original": 0.0012000000000000001,
+    "K_min_original_m_s": 1e-22,
+    "measured_K_range": [
+      0.2137,
+      0.3392
+    ],
+    "thermal_theta_min": 0.0004,
+    "thermal_theta_max": 0.37,
+    "thermal_gap_intervals": [
+      [
+        0.0004,
+        0.18
+      ]
+    ],
+    "measured_range_endpoints": {
+      "first": {
+        "theta": 0.0004,
+        "raw_conductivity": 0.428,
+        "table_refuses": true
+      },
+      "last": {
+        "theta": 0.37,
+        "raw_conductivity": 1.541,
+        "table_refuses": true
+      }
+    },
+    "table_reject_fraction_inside_raw_minmax": 0.48935106489351066
+  }
+]
