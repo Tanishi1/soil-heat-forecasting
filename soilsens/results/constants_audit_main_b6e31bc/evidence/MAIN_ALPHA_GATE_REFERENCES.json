@@ -1,0 +1,60 @@
+{
+  "0.3": {
+    "global_alpha": 4.449765176442617e-07,
+    "n": 42,
+    "station_alpha": {
+      "AR_Batesville_8_WNW": 1.1642831492490971e-06,
+      "CO_Cortez_8_SE": 4.197789309997558e-07,
+      "IN_Bedford_5_WNW": 5.784437641581403e-07,
+      "KS_Oakley_19_SSW": 3.846324787439573e-07,
+      "MO_Chillicothe_22_ENE": 3.5242870182259534e-07,
+      "MT_Wolf_Point_29_ENE": 4.58136950594337e-07,
+      "ND_Northgate_5_ESE": 3.2292122150984927e-07,
+      "PA_Avondale_2_N": 5.784437641581403e-07,
+      "SD_Pierre_24_S": 3.0463523306843415e-07,
+      "TX_Muleshoe_19_S": 4.58136950594337e-07,
+      "TX_Port_Aransas_32_NNE": 6.499711122066229e-07
+    }
+  },
+  "0.6": {
+    "global_alpha": 4.3219413102991367e-07,
+    "n": 48,
+    "station_alpha": {
+      "AR_Batesville_8_WNW": 1.1642831492490971e-06,
+      "CO_Cortez_8_SE": 4.197789309997558e-07,
+      "IN_Bedford_5_WNW": 5.784437641581403e-07,
+      "KS_Oakley_19_SSW": 3.846324787439573e-07,
+      "MO_Chillicothe_22_ENE": 3.5242870182259534e-07,
+      "MT_Wolf_Point_29_ENE": 4.58136950594337e-07,
+      "ND_Northgate_5_ESE": 4.077203697592584e-07,
+      "PA_Avondale_2_N": 5.784437641581403e-07,
+      "SD_Pierre_24_S": 3.0463523306843415e-07,
+      "TX_Muleshoe_19_S": 4.58136950594337e-07,
+      "TX_Port_Aransas_32_NNE": 6.499711122066229e-07
+    }
+  },
+  "1.2": {
+    "global_alpha": 4.077203697592584e-07,
+    "n": 62,
+    "station_alpha": {
+      "AR_Batesville_8_WNW": 1.1642831492490971e-06,
+      "AZ_Elgin_5_S": 1.7006524691396253e-07,
+      "CA_Merced_23_WSW": 9.494039122326316e-08,
+      "CA_Santa_Barbara_11_W": 1.513500826881731e-07,
+      "CO_Cortez_8_SE": 4.197789309997558e-07,
+      "CO_Dinosaur_2_E": 2.4127610213706374e-07,
+      "IN_Bedford_5_WNW": 5.784437641581403e-07,
+      "KS_Oakley_19_SSW": 3.846324787439573e-07,
+      "LA_Lafayette_13_SE": 5.000000000000002e-07,
+      "MO_Chillicothe_22_ENE": 3.5242870182259534e-07,
+      "MT_Wolf_Point_29_ENE": 4.58136950594337e-07,
+      "ND_Northgate_5_ESE": 4.077203697592584e-07,
+      "OK_Goodwell_2_E": 2.14724399439464e-07,
+      "OK_Goodwell_2_SE": 3.628519806162103e-07,
+      "PA_Avondale_2_N": 5.784437641581403e-07,
+      "SD_Pierre_24_S": 3.0463523306843415e-07,
+      "TX_Muleshoe_19_S": 4.58136950594337e-07,
+      "TX_Port_Aransas_32_NNE": 3.846324787439573e-07
+    }
+  }
+}

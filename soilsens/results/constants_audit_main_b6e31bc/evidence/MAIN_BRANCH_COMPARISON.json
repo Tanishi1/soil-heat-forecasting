@@ -1,0 +1,485 @@
+{
+  "main_commit": "b6e31bc7dfba6a46e7b47704497cd4ce39f650f2",
+  "correction_commit": "8ba0d66e4a4d2f43f1661c621125fe25e5c95061",
+  "comparison": [
+    {
+      "group": "original_forecast_and_inverse",
+      "path": "src/heatsolver.py",
+      "main_blob": "f428b2253f3fe4e0eac7e94ba0b58409e39b88be",
+      "correction_blob": "f428b2253f3fe4e0eac7e94ba0b58409e39b88be",
+      "identical": true
+    },
+    {
+      "group": "original_forecast_and_inverse",
+      "path": "src/layeredsolver.py",
+      "main_blob": "7cd56f4058020d519ec983303cbd8a13631184e3",
+      "correction_blob": "7cd56f4058020d519ec983303cbd8a13631184e3",
+      "identical": true
+    },
+    {
+      "group": "original_forecast_and_inverse",
+      "path": "src/pilotA_estimator.py",
+      "main_blob": "975a3d933f04b8a0e171ddc19065ba7a52455e63",
+      "correction_blob": "975a3d933f04b8a0e171ddc19065ba7a52455e63",
+      "identical": true
+    },
+    {
+      "group": "original_forecast_and_inverse",
+      "path": "src/forecastlib.py",
+      "main_blob": "0e4dc4054788c31aa980991ccb6966e10a97c7c4",
+      "correction_blob": "0e4dc4054788c31aa980991ccb6966e10a97c7c4",
+      "identical": true
+    },
+    {
+      "group": "original_forecast_and_inverse",
+      "path": "src/config.py",
+      "main_blob": "0910f77479d25e73cb04c23744576249205fabb0",
+      "correction_blob": "0910f77479d25e73cb04c23744576249205fabb0",
+      "identical": true
+    },
+    {
+      "group": "original_forecast_runners",
+      "path": "scripts/08_forecast_benchmark/54_forecast_inventory.py",
+      "main_blob": "92abf60f7111db6dbc53c62416d86097b6a3a744",
+      "correction_blob": "92abf60f7111db6dbc53c62416d86097b6a3a744",
+      "identical": true
+    },
+    {
+      "group": "original_forecast_runners",
+      "path": "scripts/08_forecast_benchmark/55_forecast_verification.py",
+      "main_blob": "88edb8d100ce1ad7599224eb6f98ab3e3c2fcbd8",
+      "correction_blob": "88edb8d100ce1ad7599224eb6f98ab3e3c2fcbd8",
+      "identical": true
+    },
+    {
+      "group": "original_forecast_runners",
+      "path": "scripts/08_forecast_benchmark/56_forecast_scores.py",
+      "main_blob": "6218f4cda764383ddf9a0e3c192eee8b9f5af389",
+      "correction_blob": "6218f4cda764383ddf9a0e3c192eee8b9f5af389",
+      "identical": true
+    },
+    {
+      "group": "original_forecast_runners",
+      "path": "scripts/08_forecast_benchmark/56b_forecast_tail.py",
+      "main_blob": "263f10fed241e5cf9584fcd47dab96b5fce1c51a",
+      "correction_blob": "263f10fed241e5cf9584fcd47dab96b5fce1c51a",
+      "identical": true
+    },
+    {
+      "group": "original_forecast_runners",
+      "path": "scripts/08_forecast_benchmark/57_forecast_figure.py",
+      "main_blob": "d11a6587bdc012a53fb47e4478b022640d56019e",
+      "correction_blob": "d11a6587bdc012a53fb47e4478b022640d56019e",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/06_phase3_events_and_pilotA/31_phase3_download.py",
+      "main_blob": "4caec845d9f90bb58064fe0a7c8f343b8d3dff1e",
+      "correction_blob": "4caec845d9f90bb58064fe0a7c8f343b8d3dff1e",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/06_phase3_events_and_pilotA/32_event_inventory.py",
+      "main_blob": "a45a7113087f8cc3f183fa324df64db6e490135b",
+      "correction_blob": "a45a7113087f8cc3f183fa324df64db6e490135b",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/06_phase3_events_and_pilotA/33_thermal_check.py",
+      "main_blob": "628936df6d1dae70ff5c2b23bb00ca36679a96e5",
+      "correction_blob": "628936df6d1dae70ff5c2b23bb00ca36679a96e5",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/06_phase3_events_and_pilotA/35_c_feasibility.py",
+      "main_blob": "8894522696acfdc5cb908df289b0288d25155ef1",
+      "correction_blob": "8894522696acfdc5cb908df289b0288d25155ef1",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/06_phase3_events_and_pilotA/39_pilotA_solver_check.py",
+      "main_blob": "4e61c05732e6e9365742b02a8744ad3727cfe633",
+      "correction_blob": "4e61c05732e6e9365742b02a8744ad3727cfe633",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/06_phase3_events_and_pilotA/40_pilotA_run.py",
+      "main_blob": "2865440893b0c22e8cf96667077fd036f85e657e",
+      "correction_blob": "2865440893b0c22e8cf96667077fd036f85e657e",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/06_phase3_events_and_pilotA/44_archive_and_repro_setup.py",
+      "main_blob": "491f86921dcf45985e37c7afaa9cf43e75abd3e9",
+      "correction_blob": "491f86921dcf45985e37c7afaa9cf43e75abd3e9",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/07_layered_and_identifiability/45_frozen_columns.py",
+      "main_blob": "88d03b73d09563fa1b313bea84c2e2b800a017ad",
+      "correction_blob": "88d03b73d09563fa1b313bea84c2e2b800a017ad",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/07_layered_and_identifiability/46_layered_diagnostic.py",
+      "main_blob": "9a138b572045fa6656331bfa10a09a274013d67a",
+      "correction_blob": "9a138b572045fa6656331bfa10a09a274013d67a",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/07_layered_and_identifiability/47_compare_repro.py",
+      "main_blob": "11900df4d9ef1d8d222b46f469d9bde26681ac97",
+      "correction_blob": "11900df4d9ef1d8d222b46f469d9bde26681ac97",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/07_layered_and_identifiability/48_layered_verification.py",
+      "main_blob": "35a8eea55e08777b35bf9ddfc2d02c20b50542ea",
+      "correction_blob": "35a8eea55e08777b35bf9ddfc2d02c20b50542ea",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/07_layered_and_identifiability/49_layered_analysis.py",
+      "main_blob": "0d81b586ace315a03da7d613df54ad27efcfb0b4",
+      "correction_blob": "0d81b586ace315a03da7d613df54ad27efcfb0b4",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/07_layered_and_identifiability/50_observed_selection_checks.py",
+      "main_blob": "78b118eca43851f55cace994e7b05899eed55943",
+      "correction_blob": "78b118eca43851f55cace994e7b05899eed55943",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/07_layered_and_identifiability/51_layered_extra_stats.py",
+      "main_blob": "dd95e14c65025cd1695c43ca4d52b474cf9ab5fd",
+      "correction_blob": "dd95e14c65025cd1695c43ca4d52b474cf9ab5fd",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/07_layered_and_identifiability/52_ident_diagnostic.py",
+      "main_blob": "ea542ef967c6ac1c16fe56b400e364f9a9d70d8e",
+      "correction_blob": "ea542ef967c6ac1c16fe56b400e364f9a9d70d8e",
+      "identical": true
+    },
+    {
+      "group": "original_event_and_inverse_runners",
+      "path": "scripts/07_layered_and_identifiability/53_ident_diag_extra.py",
+      "main_blob": "76eea39bd86745fae60de6c34d1eea2b2f6d0ee1",
+      "correction_blob": "76eea39bd86745fae60de6c34d1eea2b2f6d0ee1",
+      "identical": true
+    },
+    {
+      "group": "forecast_data_training",
+      "path": "soilsens/src/data/loader.py",
+      "main_blob": "e68c805caf2a722b1cb6f57bf861703c969438e1",
+      "correction_blob": "e68c805caf2a722b1cb6f57bf861703c969438e1",
+      "identical": true
+    },
+    {
+      "group": "forecast_data_training",
+      "path": "soilsens/src/forecasting/data.py",
+      "main_blob": "e5d7d51f9075109ed147e816519d18c06aeda866",
+      "correction_blob": "e5d7d51f9075109ed147e816519d18c06aeda866",
+      "identical": true
+    },
+    {
+      "group": "forecast_data_training",
+      "path": "soilsens/src/forecasting/train.py",
+      "main_blob": "9af80ea28339d542374f75a9b2428f348af8d12e",
+      "correction_blob": "9af80ea28339d542374f75a9b2428f348af8d12e",
+      "identical": true
+    },
+    {
+      "group": "forecast_data_training",
+      "path": "soilsens/scripts/train_purged.py",
+      "main_blob": "a6a1718b9f43f8eaefb886da402cce949c74dce2",
+      "correction_blob": "a6a1718b9f43f8eaefb886da402cce949c74dce2",
+      "identical": true
+    },
+    {
+      "group": "forecast_data_training",
+      "path": "soilsens/scripts/train_multiseed.py",
+      "main_blob": "a8a3fd2920a613143d4101b7abcd49a3b8244b22",
+      "correction_blob": "a8a3fd2920a613143d4101b7abcd49a3b8244b22",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/gru_V1.pt",
+      "main_blob": "7c292f82695f2788f5bc6c171bffb7636c84f5d1",
+      "correction_blob": "7c292f82695f2788f5bc6c171bffb7636c84f5d1",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/gru_V2.pt",
+      "main_blob": "602b4ca36e0e7804d3003839c8f82d4d28c0de87",
+      "correction_blob": "602b4ca36e0e7804d3003839c8f82d4d28c0de87",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/gru_V3.pt",
+      "main_blob": "663605619f0bc0c296ebac709e442fbcc1d0c478",
+      "correction_blob": "663605619f0bc0c296ebac709e442fbcc1d0c478",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/gru_V4.pt",
+      "main_blob": "9a5023930f5392807c8f3e2c2fddc0e759d6eb62",
+      "correction_blob": "9a5023930f5392807c8f3e2c2fddc0e759d6eb62",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/lgbm/lgbm_V1.pkl",
+      "main_blob": "55a041cca08ce4cc400c7ba168b0ae2fc6389be4",
+      "correction_blob": "55a041cca08ce4cc400c7ba168b0ae2fc6389be4",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/lgbm/lgbm_V2.pkl",
+      "main_blob": "3772ac85ed7698f2524ce36038fca17ff406c14d",
+      "correction_blob": "3772ac85ed7698f2524ce36038fca17ff406c14d",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/lgbm/lgbm_V3.pkl",
+      "main_blob": "5ef353ef6e8c858c76347106d4eb1c8ecc113b14",
+      "correction_blob": "5ef353ef6e8c858c76347106d4eb1c8ecc113b14",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/lgbm/lgbm_V4.pkl",
+      "main_blob": "b3d2f34295be5a182a105f7443d0d4905ab3ba0e",
+      "correction_blob": "b3d2f34295be5a182a105f7443d0d4905ab3ba0e",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V1_s20260001.pt",
+      "main_blob": "1cdffca227a1faac61d35e4a418ba99e8e2ace09",
+      "correction_blob": "1cdffca227a1faac61d35e4a418ba99e8e2ace09",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V1_s20260002.pt",
+      "main_blob": "23b49ccf6aef0813800065b04807b9471ee616f6",
+      "correction_blob": "23b49ccf6aef0813800065b04807b9471ee616f6",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V1_s20260003.pt",
+      "main_blob": "6c75f51354fe6167b5661a143eadfe585839e580",
+      "correction_blob": "6c75f51354fe6167b5661a143eadfe585839e580",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V2_s20260001.pt",
+      "main_blob": "b6bc6d3bb18162fbfe4f9fc3f879473f37387db6",
+      "correction_blob": "b6bc6d3bb18162fbfe4f9fc3f879473f37387db6",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V2_s20260002.pt",
+      "main_blob": "627f60a7b8f85f3462161db6efb0c96e8e49eccb",
+      "correction_blob": "627f60a7b8f85f3462161db6efb0c96e8e49eccb",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V2_s20260003.pt",
+      "main_blob": "073bd2b4a60948692f5a472d972d82b2da2c2b11",
+      "correction_blob": "073bd2b4a60948692f5a472d972d82b2da2c2b11",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V3_s20260001.pt",
+      "main_blob": "c7b50daea232574505ae765d3cf4f642b1fd6e73",
+      "correction_blob": "c7b50daea232574505ae765d3cf4f642b1fd6e73",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V3_s20260002.pt",
+      "main_blob": "5f3e8b120c9ffa2edb282026b477ea9bf3ca1214",
+      "correction_blob": "5f3e8b120c9ffa2edb282026b477ea9bf3ca1214",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V3_s20260003.pt",
+      "main_blob": "ec6d93eea344c3cb850577c5a080f16e98f1319e",
+      "correction_blob": "ec6d93eea344c3cb850577c5a080f16e98f1319e",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V4_s20260001.pt",
+      "main_blob": "0d90bd72e47bb0d430c82c7fc2c7e498632813d3",
+      "correction_blob": "0d90bd72e47bb0d430c82c7fc2c7e498632813d3",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V4_s20260002.pt",
+      "main_blob": "babc57db41d366fa7fc7cb0670de4ad692e98052",
+      "correction_blob": "babc57db41d366fa7fc7cb0670de4ad692e98052",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/multiseed/gru_V4_s20260003.pt",
+      "main_blob": "182bfdd3419b347e0cf8dbd20850a5a68d17b074",
+      "correction_blob": "182bfdd3419b347e0cf8dbd20850a5a68d17b074",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/gru_V1.pt",
+      "main_blob": "b4e796a1894038fe557720c47324682831da3c4c",
+      "correction_blob": "b4e796a1894038fe557720c47324682831da3c4c",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/gru_V2.pt",
+      "main_blob": "9e1087070673e272c1ba94abe7ed1ce32127a2b2",
+      "correction_blob": "9e1087070673e272c1ba94abe7ed1ce32127a2b2",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/gru_V3.pt",
+      "main_blob": "9be10e76389a0017222056a888e4aa289533d8fb",
+      "correction_blob": "9be10e76389a0017222056a888e4aa289533d8fb",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/gru_V3_geoholdout33.pt",
+      "main_blob": "8738ff5c061384ab16b82738c43bea514ee1313d",
+      "correction_blob": "8738ff5c061384ab16b82738c43bea514ee1313d",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/gru_V4.pt",
+      "main_blob": "27ba903816a6350e6602d04327d0d6d844d2d214",
+      "correction_blob": "27ba903816a6350e6602d04327d0d6d844d2d214",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/lgbm_V1.pkl",
+      "main_blob": "ab039d8fc7ba97f17d481cb7ee5b7759ae8b6c11",
+      "correction_blob": "ab039d8fc7ba97f17d481cb7ee5b7759ae8b6c11",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/lgbm_V2.pkl",
+      "main_blob": "efcf4a224765343cc9530c0a5ad2f1207ae12005",
+      "correction_blob": "efcf4a224765343cc9530c0a5ad2f1207ae12005",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/lgbm_V3.pkl",
+      "main_blob": "ecf120ce58c2b494647e2f295f46337d1054c5fe",
+      "correction_blob": "ecf120ce58c2b494647e2f295f46337d1054c5fe",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/lgbm_V3_geoholdout33.pkl",
+      "main_blob": "d8554e57e4ff7b0c9c89be664e8752e88ac04d0e",
+      "correction_blob": "d8554e57e4ff7b0c9c89be664e8752e88ac04d0e",
+      "identical": true
+    },
+    {
+      "group": "historical_model_weights",
+      "path": "soilsens/models/purged/lgbm_V4.pkl",
+      "main_blob": "e7cbe1df4126775ed1b1e453cf243f707e2d294c",
+      "correction_blob": "e7cbe1df4126775ed1b1e453cf243f707e2d294c",
+      "identical": true
+    }
+  ],
+  "group_counts": {
+    "original_forecast_and_inverse": {
+      "files": 5,
+      "different": 0
+    },
+    "original_forecast_runners": {
+      "files": 5,
+      "different": 0
+    },
+    "original_event_and_inverse_runners": {
+      "files": 16,
+      "different": 0
+    },
+    "forecast_data_training": {
+      "files": 5,
+      "different": 0
+    },
+    "historical_model_weights": {
+      "files": 30,
+      "different": 0
+    }
+  },
+  "historical_flat_grus": [
+    "soilsens/models/gru_V1.pt",
+    "soilsens/models/gru_V2.pt",
+    "soilsens/models/gru_V3.pt",
+    "soilsens/models/gru_V4.pt"
+  ],
+  "historical_multiseed_grus": [
+    "soilsens/models/multiseed/gru_V1_s20260001.pt",
+    "soilsens/models/multiseed/gru_V1_s20260002.pt",
+    "soilsens/models/multiseed/gru_V1_s20260003.pt",
+    "soilsens/models/multiseed/gru_V2_s20260001.pt",
+    "soilsens/models/multiseed/gru_V2_s20260002.pt",
+    "soilsens/models/multiseed/gru_V2_s20260003.pt",
+    "soilsens/models/multiseed/gru_V3_s20260001.pt",
+    "soilsens/models/multiseed/gru_V3_s20260002.pt",
+    "soilsens/models/multiseed/gru_V3_s20260003.pt",
+    "soilsens/models/multiseed/gru_V4_s20260001.pt",
+    "soilsens/models/multiseed/gru_V4_s20260002.pt",
+    "soilsens/models/multiseed/gru_V4_s20260003.pt"
+  ],
+  "purged_grus": [
+    "soilsens/models/purged/gru_V1.pt",
+    "soilsens/models/purged/gru_V2.pt",
+    "soilsens/models/purged/gru_V3.pt",
+    "soilsens/models/purged/gru_V3_geoholdout33.pt",
+    "soilsens/models/purged/gru_V4.pt"
+  ],
+  "main_has_registered_replicated_registry": false,
+  "corrected_verified_checkpoints": 12,
+  "verified_training_present_on_main": false
+}

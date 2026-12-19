@@ -1,3 +1,11 @@
+# Main-branch and original forecast benchmark audit follow-up
+
+Fetched main remains `b6e31bc` and is unchanged. [Branch-specific audit](results/constants_audit_main_b6e31bc/MAIN_BRANCH_FOLLOWUP.md) verifies original libraries/runners and historical models are identical where stated, reproduces all716B1/B2/C1/C2/C3/RECON event scores(maxMAEdifference4.44e-16C), and completes2148identification-gate policy replays. Current corrected-GRU comparison tables re-score identically across144rows. Historical ensemble-versus-mean-seed scoring and one further historical epoch-label mismatch are documented.
+
+Main contains historical single-seed, historical three-seed and purged single-seed weights; the new corrected12-model registered family is on the correction branch only. Its engineering default is one development-selected seed, not a three-network ensemble. Metadata/aggregation fixes require reporting/re-scoring, not blanket retraining. Local cable-physics changes require affected engineering reruns; changed forecasting data/features/targets/loss/protocol require a new versioned fit. Main's older local physics is not cleared by passing original environmental-forecast checks. No production source, model weight, main branch or UI was modified.
+
+---
+
 # Post-freeze constants audit: corrections and uncertainty remain open
 
 The fresh audit of checkpoint `9eef56c` is recorded in [the constants audit](results/constants_audit_9eef56c/FRESH_CONSTANTS_AUDIT.md), [86-group source register](results/constants_audit_9eef56c/evidence/CONSTANTS_REGISTER.csv), and [six complete controlled electrical sensitivities](results/constants_audit_9eef56c/evidence/FULL_WINDOW_SENSITIVITY.csv). This is a new audit checkpoint; the historical final-design freeze below remains preserved.

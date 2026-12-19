@@ -1,0 +1,204 @@
+[
+  {
+    "path": "soilsens/results/forecast/learning_curve_gru_V1.csv",
+    "epochs": 17,
+    "thresholded_best_epoch": 13,
+    "raw_min_epoch": 13,
+    "thresholded_best_value": 1.3047690332211213,
+    "raw_min_value": 1.3047690332211213,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/learning_curve_gru_V2.csv",
+    "epochs": 18,
+    "thresholded_best_epoch": 16,
+    "raw_min_epoch": 16,
+    "thresholded_best_value": 1.251373020232372,
+    "raw_min_value": 1.251373020232372,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/learning_curve_gru_V3.csv",
+    "epochs": 18,
+    "thresholded_best_epoch": 17,
+    "raw_min_epoch": 17,
+    "thresholded_best_value": 0.8052390289811118,
+    "raw_min_value": 0.8052390289811118,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/learning_curve_gru_V4.csv",
+    "epochs": 18,
+    "thresholded_best_epoch": 16,
+    "raw_min_epoch": 16,
+    "thresholded_best_value": 0.8044439897933707,
+    "raw_min_value": 0.8044439897933707,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V1_s20260001.csv",
+    "epochs": 60,
+    "thresholded_best_epoch": 58,
+    "raw_min_epoch": 58,
+    "thresholded_best_value": 1.1809074897876957,
+    "raw_min_value": 1.1809074897876957,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V1_s20260002.csv",
+    "epochs": 53,
+    "thresholded_best_epoch": 45,
+    "raw_min_epoch": 45,
+    "thresholded_best_value": 1.1799748813212496,
+    "raw_min_value": 1.1799748813212496,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V1_s20260003.csv",
+    "epochs": 56,
+    "thresholded_best_epoch": 48,
+    "raw_min_epoch": 48,
+    "thresholded_best_value": 1.189951150610237,
+    "raw_min_value": 1.189951150610237,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V2_s20260001.csv",
+    "epochs": 59,
+    "thresholded_best_epoch": 51,
+    "raw_min_epoch": 51,
+    "thresholded_best_value": 1.1581925722689763,
+    "raw_min_value": 1.1581925722689763,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V2_s20260002.csv",
+    "epochs": 55,
+    "thresholded_best_epoch": 47,
+    "raw_min_epoch": 47,
+    "thresholded_best_value": 1.187675225470038,
+    "raw_min_value": 1.187675225470038,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V2_s20260003.csv",
+    "epochs": 51,
+    "thresholded_best_epoch": 43,
+    "raw_min_epoch": 43,
+    "thresholded_best_value": 1.1835181432799884,
+    "raw_min_value": 1.1835181432799884,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V3_s20260001.csv",
+    "epochs": 46,
+    "thresholded_best_epoch": 38,
+    "raw_min_epoch": 38,
+    "thresholded_best_value": 0.7868503116758441,
+    "raw_min_value": 0.7868503116758441,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V3_s20260002.csv",
+    "epochs": 37,
+    "thresholded_best_epoch": 29,
+    "raw_min_epoch": 34,
+    "thresholded_best_value": 0.7982589133431315,
+    "raw_min_value": 0.7981835932423258,
+    "definitions_differ": true,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family.",
+    "saved_prediction_recomputed_original_batch_weighted_val_loss": 0.7982589178704532,
+    "prediction_source": "soilsens/results/forecast/multiseed/pred_gru_V3_s20260002_val.npz"
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V3_s20260003.csv",
+    "epochs": 44,
+    "thresholded_best_epoch": 36,
+    "raw_min_epoch": 36,
+    "thresholded_best_value": 0.7890740662231439,
+    "raw_min_value": 0.7890740662231439,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V4_s20260001.csv",
+    "epochs": 46,
+    "thresholded_best_epoch": 38,
+    "raw_min_epoch": 38,
+    "thresholded_best_value": 0.7869155369382593,
+    "raw_min_value": 0.7869155369382593,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V4_s20260002.csv",
+    "epochs": 44,
+    "thresholded_best_epoch": 36,
+    "raw_min_epoch": 36,
+    "thresholded_best_value": 0.7886892914097029,
+    "raw_min_value": 0.7886892914097029,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V4_s20260003.csv",
+    "epochs": 39,
+    "thresholded_best_epoch": 31,
+    "raw_min_epoch": 31,
+    "thresholded_best_value": 0.7865060295367309,
+    "raw_min_value": 0.7865060295367309,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/purged/learning_curve_gru_V1.csv",
+    "epochs": 45,
+    "thresholded_best_epoch": 37,
+    "raw_min_epoch": 37,
+    "thresholded_best_value": 1.2172680764559825,
+    "raw_min_value": 1.2172680764559825,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/purged/learning_curve_gru_V2.csv",
+    "epochs": 49,
+    "thresholded_best_epoch": 41,
+    "raw_min_epoch": 41,
+    "thresholded_best_value": 1.183653598564772,
+    "raw_min_value": 1.183653598564772,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/purged/learning_curve_gru_V3.csv",
+    "epochs": 49,
+    "thresholded_best_epoch": 41,
+    "raw_min_epoch": 41,
+    "thresholded_best_value": 0.7907694470285833,
+    "raw_min_value": 0.7907694470285833,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  },
+  {
+    "path": "soilsens/results/forecast/purged/learning_curve_gru_V4.csv",
+    "epochs": 44,
+    "thresholded_best_epoch": 36,
+    "raw_min_epoch": 36,
+    "thresholded_best_value": 0.7921349508232938,
+    "raw_min_value": 0.7921349508232938,
+    "definitions_differ": false,
+    "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family."
+  }
+]

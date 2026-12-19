@@ -1,0 +1,14 @@
+{
+  "events_per_policy": 716,
+  "n_policy_runs": 2148,
+  "policies": [
+    0.3,
+    0.6,
+    1.2
+  ],
+  "main_policy": 0.6,
+  "max_abs_main_MAE_difference_from_archive": 4.440892098500626e-16,
+  "all_finite_main": true,
+  "elapsed_s": 25.575083255767822,
+  "scope": "All716original evaluation issues replayed from exact main source. Sensitivity changes identification width and the development references derived with that same gate; empirical choices are not optimized on evaluation error. No GRU retraining or local cable-model run."
+}

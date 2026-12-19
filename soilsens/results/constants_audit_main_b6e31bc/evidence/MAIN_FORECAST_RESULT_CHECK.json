@@ -1,0 +1,22 @@
+{
+  "historical_learning_curves_checked": 20,
+  "historical_curves_where_thresholded_and_raw_minimum_epochs_differ": [
+    {
+      "path": "soilsens/results/forecast/multiseed/learning_curve_gru_V3_s20260002.csv",
+      "epochs": 37,
+      "thresholded_best_epoch": 29,
+      "raw_min_epoch": 34,
+      "thresholded_best_value": 0.7982589133431315,
+      "raw_min_value": 0.7981835932423258,
+      "definitions_differ": true,
+      "scope": "Replay of main trainer selection rule on saved learning curve; independent tensor-best-state verification is available only for new verified family.",
+      "saved_prediction_recomputed_original_batch_weighted_val_loss": 0.7982589178704532,
+      "prediction_source": "soilsens/results/forecast/multiseed/pred_gru_V3_s20260002_val.npz"
+    }
+  ],
+  "updated_event_table_rows_recomputed": 144,
+  "max_difference_from_saved_corrected_model_MAE": 5.551115123125783e-17,
+  "ensemble_scope": "Historical identical_event_vs_baselines.py/evaluate_vs_baselines averages individual-seed MAEs despite GRU_ens3 naming; common_mask evaluator averages predictions correctly. New registered selected-checkpoint comparison uses one selected seed and is not affected.",
+  "baseline_canonical_files_identical_to_main": true,
+  "scope": "No retraining, model changes, source edits or full historical benchmark re-execution. Saved-prediction re-scoring on identical716events plus exact source replay records accompany this check."
+}
