@@ -1,0 +1,16 @@
+{
+  "schema": "soilsens.corrective.evidence.v1",
+  "reference_commit": "eeb0c6fe2c2ce4fc715d5bc26915974e51866f6b",
+  "reference_manifest": "soilsens/results/corrective_research/stage0/FROZEN_REFERENCE.json",
+  "reference_manifest_sha256": "a52aa815033bb564388d500ec7bc0612165f128e195e2a027d4a666662ffa3ae",
+  "stages": {
+    "0": {
+      "status": "reference_frozen_baseline_verification_pending",
+      "path": "soilsens/results/corrective_research/stage0"
+    },
+    "1": {
+      "status": "pending"
+    }
+  },
+  "historical_evidence": "Preserved in original paths and reference Git index; not overwritten or silently relabelled as corrected results."
+}

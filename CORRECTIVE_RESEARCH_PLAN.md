@@ -1,0 +1,24 @@
+# Corrective research program
+
+The governing request is preserved in `soilsens/results/corrective_research/stage0/USER_REQUEST.txt`. Work proceeds on `codex/corrective-research`; main, UI and the prior correction branch remain preserved. The scientific reference is the exact pre-correction tree, not an assertion that all of its assumptions are established.
+
+|Stage|Deliverable|Current status|
+|---|---|---|
+|0|Freeze reference, reconcile branches, inventory all 86 findings|Reference frozen; baseline verification pending|
+|1|Copper reference, exact thermal support, accepted-state metadata, genuine ensemble scoring|Next; no retraining required|
+|2|Material characterization, Pierre, conductivity convention, hydraulic/thermal support|Pending source reconciliation and controlled research|
+|3|Boundary, initialization and installation physics|Pending; historical sensitivities retained|
+|4|Constitutive, numerical and guarded-search verification|Existing scope preserved; targeted extensions pending|
+|5|Darmstadt and independent experimental evidence|Historical reconstruction preserved; loam/silt unresolved|
+|6|Environmental/forecasting rigor, population and statistics|Frozen GRUr reference; new training only for a justified changed hypothesis|
+|7|Matched engineering and uncertainty propagation|Pending adoption of corrected reference|
+|8|Primary literature, differentiation and journal suitability|Pending structured review|
+|9|Manuscript evidence and backend handover|Pending; UI excluded|
+
+## Execution gates
+
+Every correction needs a failing/analytical case, controlled implementation, numerical verification, affected-result classification and immutable old evidence. Expensive campaigns require a recorded cost/value estimate and restart checkpoints. Old source-bound journals cannot migrate silently. New outputs use new directories. Completed stages receive commits; scientific promotion requires justification and applicability, not lower MAE. All C001–C086 remain in the resolution register, including blocked or inactive findings.
+
+## Immediate bounded campaign
+
+Stage-0 SHA256/reference capture and baseline tests are read-only, estimated minutes and <20 MB new artifacts. Stage-1 unit tests and stored-prediction rescoring require minutes and no retraining; checkpoint identity scans require sequential I/O, not optimization. Matched 72 h screening copper replays cost about 1–4 minutes each from prior audit timings. Current-search cost must be measured/estimated from candidate cost before launch; use independent directories and source-bound accepted-state journals.

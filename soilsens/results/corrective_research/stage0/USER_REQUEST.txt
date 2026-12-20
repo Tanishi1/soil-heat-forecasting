@@ -1,0 +1,900 @@
+# SoilSens: Comprehensive Corrective Research, Scientific Verification and Journal Preparation
+
+## 1. Project context and objective
+
+SoilSens has progressed from subsurface environmental research into a forecast-driven, coupled electro-hydrothermal assessment framework for underground electrical cables under climate-sensitive soil conditions.
+
+The hackathon prototype is complete. The objective is now to develop the research to a standard appropriate for submission to a reputable Q2 journal.
+
+This is no longer a hackathon implementation task. Prioritize scientific correctness, reproducibility, physical justification, experimental validation, statistical rigor and defensible conclusions over feature count, attractive results or demonstration convenience.
+
+The existing research includes:
+
+- Original USCRN environmental investigations.
+- Soil thermal propagation and thermal-memory studies.
+- Inverse modelling and thermal-diffusivity identifiability studies.
+- The original 716-event forecasting benchmark.
+- Statistical and physical conduction forecasting baselines.
+- Corrected multivariate, multidepth GRU and LightGBM forecasting frameworks.
+- Coupled electrical, thermal, liquid-water and vapour transport.
+- Material-specific constitutive formulations.
+- Radial and spatially resolved cable models.
+- Darmstadt experimental reconstruction.
+- Guarded whole-horizon current and loading-profile searches.
+- Matched environmental-to-engineering experiments.
+- Preliminary uncertainty, installation and climate sensitivity studies.
+- Numerical verification and simulation checkpointing.
+
+Do not discard or unnecessarily replace these contributions.
+
+Your task is to resolve or appropriately characterize the scientific issues identified in the completed audits and strengthen the evidence supporting the final research framework.
+
+## 2. Mandatory context acquisition
+
+Before implementing changes, inspect the full project, including both main and codex/physics-audit-corrections.
+
+Read the following in depth:
+
+1. SoilSens_Project_Synthesis_V4_Updated.pdf.
+2. Original main-branch research history, reports, experiments and forecasting implementations.
+3. Current correction-branch scientific implementations.
+4. Final design adoption and validation reports.
+5. Darmstadt experimental reconstruction reports and primary experimental sources.
+6. soilsens/results/constants_audit_9eef56c/FRESH_CONSTANTS_AUDIT.md
+7. soilsens/results/constants_audit_9eef56c/evidence/CONSTANTS_REGISTER.csv
+8. soilsens/results/constants_audit_main_b6e31bc/MAIN_BRANCH_FOLLOWUP.md
+9. Associated diagnostic scripts, sensitivity trajectories, comparison tables and source provenance.
+
+Known checkpoints:
+
+- Original audited correction implementation: 9eef56c.
+- Constants audit: 8ba0d66.
+- Main-branch follow-up audit: eeb0c6fe.
+- Main baseline inspected by that audit: b6e31bc.
+
+Verify current repository state and any changes made since these checkpoints.
+
+Do not assume that a filename, report, passing test or previously promoted configuration establishes scientific correctness.
+
+Do not repeat the entire broad constants audit without a specific reason. It has already identified 86 groups of consequential choices. Use it as the starting point for corrective research.
+
+## 3. Scientific integrity and preservation rules
+
+These constraints are mandatory.
+
+### Repository preservation
+
+- Preserve the existing branches and verified checkpoints.
+- Create a dedicated corrective-research branch.
+- Establish a pre-correction commit and tag.
+- Do not delete historical files, scripts, datasets, models, unsuccessful experiments, logs, intermediate outputs or documentation.
+- Do not rewrite Git history.
+- Preserve historical results under their original configuration and provenance.
+- Do not overwrite historical outputs with corrected results.
+- Do not merge experimental changes into main until their scientific validity has been established and repository integration is explicitly authorized.
+
+### Scientific integrity
+
+- Never choose material parameters solely because they improve Darmstadt MAE.
+- Never inflate porosity, clip incompatible actual observations or relax physical guards merely to complete simulations.
+- Never conceal failed, refused or incomplete experiments.
+- Never use evaluation-set performance to choose model parameters, architectures, seeds or physical formulations.
+- Distinguish numerical verification, experimental validation, calibration, reconstruction, sensitivity analysis and prospective forecasting.
+- Distinguish measured properties, empirical closures, theoretical constants, numerical settings and hypothetical scenarios.
+- Do not claim uncertainty intervals from arbitrary sensitivity endpoints.
+- Do not claim validated operational ampacity or safety from simulated comparisons alone.
+- Do not claim Q2 or Q1 publication readiness merely because code executes or tests pass.
+- Avoid unnecessary retraining, architectural replacement or computational campaigns.
+
+A physically justified correction that worsens an existing experimental score must not be rejected simply because the score worsens.
+
+Negative results are scientific evidence.
+
+### UI
+
+The UI is developed separately by another teammate.
+
+Do not modify, repair or redesign it. The subject of this task is the scientific research backend and its evaluation.
+
+## 4. Execution management and persistent research tracking
+
+This is a multi-stage research program, not a single unbounded implementation task.
+
+Create and continuously maintain:
+
+- CORRECTIVE_RESEARCH_PLAN.md
+- CONSTANTS_RESOLUTION_REGISTER.csv
+- RESEARCH_PROGRESS.md
+- EVIDENCE_MANIFEST.json
+- SCIENTIFIC_DECISIONS.md
+
+The resolution register must account for every finding C001–C086.
+
+For each finding, record:
+
+- Original ID and source location.
+- Original scientific or numerical choice.
+- Classification.
+- Evidence supporting the classification.
+- Demonstrated consequence.
+- Proposed corrective action.
+- Experiments required.
+- Acceptance criteria.
+- Implementation status.
+- Revalidation status.
+- Resulting scientific interpretation.
+- Remaining uncertainty.
+- Relevant commit and artifact paths.
+
+Classify every item as one or more of:
+
+- Confirmed implementation defect.
+- Confirmed reporting or provenance defect.
+- Measured or well-established physical property.
+- Literature-supported empirical formulation.
+- Weakly identified material or environmental assumption.
+- Numerical approximation requiring convergence assessment.
+- Statistical or experimental design choice.
+- Historical-only or inactive issue.
+- Unsupported extrapolation.
+- Unresolved evidence gap.
+
+Possible final dispositions include corrected, retained with justification, bounded by sensitivity evidence, explicitly unsupported, deferred with reason, or unresolved.
+
+Resolving a finding does not require changing its value.
+
+Commit independently completed stages and sub-stages. Save resumable checkpoints for expensive experiments. Make experiment execution idempotent where feasible.
+
+Before starting lengthy campaigns, estimate execution time, storage requirements and scientific value. Begin with appropriately controlled screening experiments, then use reference fidelity for consequential conclusions.
+
+If an agent session or computational limit interrupts work, the next session must be able to continue from persistent records rather than reconstructing context.
+
+## 5. Stage 0 — Freeze and reconcile the scientific reference
+
+Establish exactly which implementation, configurations, model artifacts and datasets generated the currently promoted results.
+
+Verify:
+
+- Git commits and working-tree status.
+- Source identities and dependency paths.
+- Forecasting model registry, masks, scalers and checkpoints.
+- Selected GRU model and actual training epoch.
+- Physical parameters and material profiles.
+- Solver fidelity settings.
+- Boundary and initial conditions.
+- Current-search configuration.
+- Experiment case inventories.
+- Existing results and associated failures.
+- Simulation journal compatibility.
+
+Reconcile the difference between main and the correction branch.
+
+The original main environmental experiments are reproducible. Main's older local cable solver is not interchangeable with the corrected solver.
+
+Preserve the original 716-event benchmark and historical model families. Use the corrected GRUr family as the current reference unless separately controlled research establishes a successor.
+
+Produce a frozen reference manifest before modifying scientific code.
+
+## 6. Stage 1 — Correct established defects
+
+Address verified defects before investigating speculative model improvements.
+
+### 6.1 Copper electrical resistance convention — C030
+
+Correct the inconsistent reference-temperature treatment between the catalogue copper resistance at 25°C and the copper temperature coefficient referenced to 20°C.
+
+- Derive the reference-temperature conversion explicitly.
+- Verify it against an authoritative electrical reference.
+- Ensure that the implementation uses a consistent resistance reference and coefficient.
+- Audit affected cable configurations and historical result provenance.
+- Add analytical and regression tests.
+- Rerun representative affected copper thermal and current-search experiments.
+
+Do not modify the Darmstadt aluminium formulation merely because the copper convention requires correction.
+
+### 6.2 Thermal-property lookup support — C057
+
+Correct unintended validity erosion introduced by discretized thermal-property lookup tables.
+
+- Compare raw measured support, interpolated support and lookup-table support.
+- Test exact supported endpoints.
+- Test genuine unsupported gaps and values.
+- Investigate resolution-dependent false refusals.
+- Preserve strict handling of truly unsupported physical states.
+- Distinguish wet-range, dry-range, gap-related and numerical failures.
+
+The measured sand thermal-property limit near 0.35 m³/m³ remains a real evidence limitation. Do not rescue recorded wet failures above that limit by changing numerical support checks alone.
+
+### 6.3 Forecasting metadata and ensemble reporting — C067 and main-branch follow-up
+
+Correct the discrepancy between thresholded checkpoint selection and the unthresholded minimum used in metadata.
+
+- Persist the actual accepted best epoch and validation score.
+- Correct affected current and historical metadata.
+- Preserve actual checkpoint tensors.
+- Verify prediction identities.
+- Correct registry and report labels.
+
+The selected corrected V4 model contains epoch-28 weights rather than epoch-36 weights. Do not silently replace these weights.
+
+Correct historical comparisons that label mean individual-seed MAE as ensemble prediction MAE.
+
+Rerun scoring using existing predictions where necessary.
+
+No GRU retraining is required for these metadata and aggregation corrections alone.
+
+### 6.4 Additional definite inconsistencies
+
+Investigate other audit entries for demonstrable implementation defects, without treating every heuristic or uncertain assumption as a bug.
+
+For each correction, provide a failing or analytical verification case, the corrected result and relevant regression evidence.
+
+**Stage 1 exit condition:** confirmed defects are corrected, independently tested and versioned; affected results are identified; untouched scientific evidence remains traceable.
+
+## 7. Stage 2 — Reconcile physical material characterization
+
+This is a primary scientific priority.
+
+### 7.1 Native soil assignment and Pierre — C001–C004
+
+Investigate the distinction between:
+
+- USCRN environmental observations.
+- Actual station-specific material properties.
+- Hypothetical, explicitly specified cable installations.
+- Darmstadt experimental material properties.
+
+Darmstadt sand porosity 0.391 is not a universal soil limit.
+
+For Pierre, reproduce the documented incompatibility:
+
+- 377 of 845 observed moisture readings exceed the assigned sand porosity.
+- Historical clipping altered 387 observations.
+- The station is described as predominantly clay.
+
+Investigate available station-specific characterization, depth-dependent texture, bulk density, porosity, hydraulic properties and sensor calibration.
+
+Determine whether sufficient independent evidence exists to construct a physically defensible Pierre installation model.
+
+If it does not, retain Pierre as unsupported for site-specific engineering assessment.
+
+Do not simply substitute another Darmstadt material or fit porosity to observed maxima.
+
+Clearly distinguish:
+
+1. Site-specific assessments supported by characterized materials.
+2. Hypothetical installations driven by observed station environments.
+
+Report applicability and coverage explicitly.
+
+### 7.2 Apparent versus conductive thermal conductivity — C005
+
+This is one of the highest-priority unresolved scientific issues.
+
+Establish:
+
+- What the original thermal conductivity experiments actually measured.
+- Measurement apparatus and protocol.
+- Applicable temperatures and moisture conditions.
+- Whether the measured quantity includes vapour-related heat transport.
+- Whether and how conductive-reference subtraction is justified.
+- Whether the assumed 20°C reference has independent support.
+
+Trace the original Darmstadt dataset, publication, supplementary material and related primary experimental literature.
+
+Reproduce the previously demonstrated 10/20/30°C sensitivity.
+
+Investigate the effect across additional physically relevant moisture states, cable loading conditions and reference-grid cases.
+
+Do not select a reference temperature by minimizing cable temperature error.
+
+If the measurement convention cannot be resolved, propagate the physically defensible alternatives or uncertainty explicitly.
+
+### 7.3 Hydraulic and constitutive laws — C006–C022
+
+Systematically investigate:
+
+- Clay mass fraction.
+- Published Cass enhancement coefficients.
+- Thermal-gradient-driven liquid transport.
+- Material applicability of the sand thermal-liquid enhancement factor.
+- Van Genuchten and Mualem retention/conductivity.
+- Unmeasured dry-range continuation.
+- Residual water content.
+- Near-saturation interpolation.
+- Pressurized storage and positive-head bounds.
+- Retention smoothing.
+- Constitutive-table resolution.
+- Hydraulic conductivity extrapolation.
+- Generic hydraulic fallback values.
+- Conductivity and numerical floors.
+- Vapour tortuosity and diffusivity formulations.
+- Saturation-vapour pressure and derivative accuracy.
+- Fluid-property approximations.
+- Optional temperature-dependent viscosity and stagnant-air/Stefan treatments.
+
+Compare the implemented formulations against reliable primary literature and documented applicability conditions.
+
+Do not describe the implementation as an exact HYDRUS or Saito model unless all relevant equations and closures are actually equivalent.
+
+Where dry-range data are unavailable, investigate whether physically motivated alternatives such as film-flow or PDI-type formulations can be independently parameterized. Do not introduce extra unconstrained fitting parameters simply to improve reconstruction.
+
+Separate:
+
+- Numerical regularization.
+- Physical constitutive relationships.
+- Measured material properties.
+- Empirical coefficients.
+- Unsupported extrapolations.
+
+Quantify exposure to unmeasured portions of constitutive curves during actual simulations.
+
+### 7.4 Thermal properties and capacity — C029, C033–C034, C055–C056, C084
+
+Investigate:
+
+- Temperature-dependent porous heat capacity.
+- Appropriate enthalpy and energy-storage formulation.
+- Moisture-dependent thermal conductivity.
+- Polymer insulation and jacket properties.
+- Conductor material and volume conventions.
+- Differences between nominal and geometrically represented conductor area.
+- Thermal-property binning and duplicate aggregation.
+- Interpolation across sparse measured ranges.
+- Inconsistencies between historical and current conductivity formulations.
+
+Where implementing variable heat capacity, ensure that storage and energy conservation remain physically consistent. Do not simply substitute C(T) into an equation without deriving its appropriate enthalpy treatment.
+
+Establish which historical results used superseded material formulations.
+
+**Stage 2 exit condition:** the material model has explicit composition, measurement provenance, support domains and uncertainty; consequential assumptions are corrected, justified or bounded rather than concealed.
+
+## 8. Stage 3 — Boundary conditions, initialization and installation physics
+
+Address C023–C028, C031–C038 and C044, together with related evidence from C081–C083.
+
+### Environmental and hydraulic boundaries
+
+Investigate:
+
+- Artificial maintained water sources.
+- Surface evaporation stress assumptions.
+- Rainfall infiltration and runoff.
+- Ponding assumptions and infiltration capacity.
+- Radiation and meteorological evaporation forcing.
+- Unavailable future rainfall and evaporation inputs.
+- Depth interpolation and extrapolation.
+- Surface temperature representation.
+- Deep thermal and hydraulic boundaries.
+- Lateral boundary conditions.
+
+In particular, distinguish actual observed-future weather forcing from information available at forecast issue time.
+
+Comparisons involving surface rain and evaporation must use equivalent information availability or explicitly identify why a scenario is retrospective.
+
+### Initialization
+
+Investigate:
+
+- Prior electrical loading.
+- Thermal and hydraulic warm-up duration.
+- Initial temperature and moisture distributions.
+- Background/native soil equilibrium.
+- Engineered backfill equilibrium.
+- Stored cable heat.
+- Missing or uncertain experimental prehistory.
+
+Quantify the interaction of physical initialization uncertainty with forecast-driven engineering changes.
+
+The previously observed 20.66 A spread across warm-up scenarios is scientifically consequential. Do not hide this through a single undocumented default.
+
+### Cable and installation engineering
+
+Investigate:
+
+- Resistive, skin, proximity, screen and dielectric loss assumptions.
+- Applicability of low-voltage experimental cable conditions to field configurations.
+- Duct radiation and natural-convection limitations.
+- Cable and backfill geometry.
+- Burial-depth definitions.
+- Circuit spacing and mutual heating.
+- Domain extent.
+- Installation support limitations.
+
+Do not transfer Darmstadt-specific electrical-loss omissions to arbitrary real-world installations without justification.
+
+**Stage 3 exit condition:** boundary, initialization and installation assumptions are traceable, scientifically scoped and tested for their consequences.
+
+## 9. Stage 4 — Physical and numerical verification
+
+Address C038–C054, C057 and C075.
+
+Conduct a systematic verification campaign for the adopted physical formulation.
+
+### Constitutive verification
+
+Test:
+
+- Retention monotonicity.
+- Hydraulic conductivity continuity.
+- Saturation and dry-range behavior.
+- Correct thermodynamic reference conventions.
+- Vapour transport direction and magnitude.
+- Material-interface fluxes.
+- Temperature-dependent storage.
+- Consistency between implemented equations and analytical expectations.
+
+### Numerical verification
+
+Investigate:
+
+- Spatial convergence.
+- Angular cable resolution.
+- Surface mesh resolution.
+- Domain size and boundary-placement effects.
+- Timestep convergence.
+- Constitutive lookup-table convergence.
+- Nonlinear solver convergence.
+- Adaptive timestep behavior.
+- Energy and mass conservation.
+- Local and global conservation residuals.
+- Rollback and restart correctness.
+
+Audit numerical ghost values and confirm they do not appear as unintended physical material properties.
+
+Identify inactive numerical controls, including C054, rather than reporting them as consequential active parameters.
+
+### Guarded engineering search
+
+Verify:
+
+- Feasible and infeasible bracket construction.
+- Whole-horizon temperature constraints.
+- Numerical refusal versus actual thermal violation.
+- Nonmonotonic response handling.
+- Current and loading-profile multiplier tolerances.
+- Replay consistency.
+- Neighboring-current verification.
+- Sensitivity of small reported rating improvements to search resolution.
+
+Do not loosen tolerances, remove rollback or bypass validity checks to make simulations complete.
+
+For every numerical verification, report the tested configuration and limitations.
+
+Passing conservation checks is not experimental validation.
+
+## 10. Stage 5 — Darmstadt experimental reconstruction and independent validation
+
+Address C081–C082 and relevant physical model findings from earlier stages.
+
+The objective is to understand and improve experimentally observed thermal and moisture behavior, not merely minimize aggregate temperature MAE.
+
+### 10.1 Reconstruct the experimental protocol
+
+Verify from primary sources and associated datasets:
+
+- Cable construction.
+- Experimental electrical loading.
+- Material measurements.
+- Experimental geometry.
+- Initial conditions.
+- Prior loading history.
+- Sensor positions and spatial support.
+- Soil temperature and moisture observations.
+- Meteorological and surface boundary conditions.
+- Measurement intervals.
+- Experimental phases and scoring windows.
+
+Distinguish MF_III and MF_IV and their material-specific conditions.
+
+Do not silently treat assumed sensor locations, evaporation scenarios or initial states as measured facts.
+
+### 10.2 Diagnose existing discrepancies
+
+Investigate, through controlled comparisons:
+
+- Cable/sheath temperature underprediction.
+- Peak temperature error.
+- Temperature bias.
+- Drying magnitude.
+- Drying onset and timing.
+- Near-cable moisture redistribution.
+- Rewetting magnitude and timing.
+- Silt and loam discrepancies.
+- Material-specific hydraulic resistance.
+- Heat transfer through cable–soil interfaces.
+- Sensitivity to uncertain initial and boundary conditions.
+
+Do not presume these discrepancies have a single cause.
+
+Examine spatial and temporal error patterns, not only aggregate MAE.
+
+### 10.3 Controlled model development
+
+Where alternative formulations are considered:
+
+- State the scientific hypothesis before testing it.
+- Identify independent literature and material evidence.
+- Change one mechanism at a time where practical.
+- Retain comparable baseline configurations.
+- Include both improvements and degraded outcomes.
+- Use development/calibration evidence separately from validation evidence.
+
+The previously examined Darmstadt data are already familiar research data. Do not label them untouched independent validation merely because the implementation is new.
+
+Where feasible, identify additional independent experimental datasets or held-out experimental regimes with defensible separation.
+
+### 10.4 Quantitative reporting
+
+Report, where supported:
+
+- MAE.
+- RMSE.
+- Mean bias.
+- Maximum and peak error.
+- Timing of peak temperatures.
+- Drying and rewetting magnitudes.
+- Temperature and moisture trajectory errors.
+- Spatial profiles.
+- Numerical convergence.
+- Physical support violations.
+- Sensitivity to uncertain experimental inputs.
+
+Preserve the existing 840-hour sand reconstruction and its historical provenance.
+
+Promote a new physical formulation only when justified by scientific evidence and appropriate validation, not simply a lower error on the same reconstruction.
+
+**Stage 5 exit condition:** the experimental evidence, applicable materials, remaining discrepancies and physical limitations are sufficiently characterized to support an honest journal manuscript.
+
+If available data cannot resolve a material-specific discrepancy, report that limitation rather than forcing agreement.
+
+## 11. Stage 6 — Environmental and forecasting methodological rigor
+
+Address C058–C077, C079–C080 and the main-branch forecasting follow-up.
+
+Do not assume that physical solver corrections require GRU retraining. They are separate components.
+
+### 11.1 Preserve and reproduce the original investigation
+
+Retain:
+
+- Original environmental observations.
+- Heat-spell and thermal-memory analyses.
+- Original inverse-modelling experiments.
+- Identification-threshold sensitivity.
+- Original thermal diffusivity reference estimates.
+- The reproduced 716-event B1/B2/C1/C2/C3/RECON benchmark.
+
+Investigate any remaining sensitivity of the original conclusions to:
+
+- Data-quality thresholds.
+- Event definitions.
+- Station-selection criteria.
+- Inverse identifiability gates.
+- Parameter search bounds.
+- Numerical discretization.
+- Boundary extrapolation.
+- Missing observations.
+
+Use continuous identifiability evidence where appropriate rather than relying solely on a binary threshold.
+
+### 11.2 Forecast data and protocol audit
+
+Reconcile:
+
+- NOAA flags and missing-value conventions.
+- Zero-moisture observations.
+- Causal filling and observation ages.
+- Training versus engineering history handling.
+- Target masks.
+- Normalization and scaling.
+- Chronological target-window purging.
+- Station and temporal splits.
+- Event-selection dependence.
+- Forecast issue time.
+- Input and prediction horizons.
+
+Establish an explicit data availability contract for scientific comparators.
+
+Do not accept or reject all zero-moisture observations without evidence from the sensor and data conventions.
+
+### 11.3 Model-objective and training investigation
+
+Retain the current corrected GRUr checkpoints as a frozen reference.
+
+Investigate whether the current equal standardized temperature/moisture loss appropriately serves the scientific and engineering objective.
+
+The completed audit shows that changing the validation objective can select V3 instead of V4 among existing checkpoints.
+
+Study:
+
+- Temperature-only versus joint forecasting objectives.
+- Depth-dependent weighting.
+- Moisture prediction.
+- GRU/persistence moisture blending.
+- Horizon-dependent performance.
+- Training convergence.
+- Seed variability.
+- Selection consistency.
+- True ensemble performance.
+- Negative moisture prediction handling.
+
+Use development data for model selection and protocol design.
+
+Only perform new training when a changed forecasting hypothesis or corrected data/training protocol requires it.
+
+### 11.4 Comparator models
+
+Maintain meaningful comparators including:
+
+- Persistence.
+- Climatology plus anomaly.
+- Original physical conduction models.
+- LightGBM.
+- Corrected GRU variants.
+- Observed-boundary reconstruction diagnostics.
+
+Review whether the tree-based forecast interpolation and baseline forcing extrapolation impose consequential limitations.
+
+Consider stronger alternative models only when justified by a clear scientific comparison. Do not conduct indiscriminate architecture searches.
+
+RECON receives actual future boundary temperatures. It is not an operational forecasting competitor.
+
+### 11.5 Generalization and statistics
+
+Establish a journal-grade evaluation protocol, accounting for:
+
+- Familiarity with existing evaluation years.
+- Chronological independence.
+- Geographic generalization.
+- Correlation among overlapping forecast windows.
+- Clustering by station and event.
+- Appropriate common observation masks.
+- Sample weighting.
+- Paired comparisons.
+- Seed variability.
+- Confidence intervals and their assumptions.
+
+Where possible, obtain a genuinely untouched prospective temporal or geographic evaluation population.
+
+If suitable untouched data are unavailable, clearly disclose the retrospective nature of the existing evidence.
+
+Report environmental temperature and moisture performance separately.
+
+Do not claim that a GRU outperforms the laws of physics.
+
+**Stage 6 exit condition:** the forecasting framework supports reproducible, appropriately scoped conclusions about environmental predictive skill.
+
+## 12. Stage 7 — Integrated engineering evaluation and uncertainty
+
+Address C044–C046, C078–C080, C083 and consequences of all previous corrections.
+
+After adopting a scientifically justified physical configuration, rerun the matched environmental-to-engineering comparisons.
+
+### Matched experiments
+
+Keep identical, except for the intended experimental variable:
+
+- Installation.
+- Geometry.
+- Material properties.
+- Previous electrical loading.
+- Initial physical state.
+- Electrical load profile.
+- Numerical fidelity.
+- Boundary information availability.
+- Temperature limits.
+- Search tolerances.
+
+Compare environmental forcing from relevant statistical, physical and learned forecasting methods, together with appropriately labelled observed-future references.
+
+Separate:
+
+- Fixed-current conductor-temperature trajectory comparisons.
+- Whole-horizon permissible-current comparisons.
+- Thermal-only versus hydrothermal comparisons.
+- Forecast errors versus physical-model uncertainty.
+- Hypothetical installation scenarios versus characterized real installations.
+
+Retain failure denominators and unsupported configurations.
+
+Investigate selection effects caused by preflight, thermal-property support, material assignment and solver refusal.
+
+Do not restrict the final claims to successful cases without reporting why others failed.
+
+### Uncertainty analysis
+
+Propagate relevant uncertainty through the engineering framework, including:
+
+1. Environmental forecast uncertainty.
+2. Material-property uncertainty.
+3. Constitutive-model uncertainty.
+4. Conductivity-reference uncertainty.
+5. Thermal and hydraulic initialization uncertainty.
+6. Boundary-condition uncertainty.
+7. Electrical and installation uncertainty.
+8. Numerical and current-search resolution.
+9. Experimental measurement uncertainty.
+10. Remaining model discrepancy.
+
+Investigate first-order sensitivity and interactions of consequential variables before conducting large joint campaigns.
+
+Use physically justified parameter ranges or distributions. Distinguish scenario envelopes from probabilistic uncertainty intervals.
+
+Investigate whether the benefit of improved environmental forecasts exceeds uncertainty in the downstream engineering assessment.
+
+The objective is to determine where forecast-driven assessment adds meaningful value, not to prove that it must add value under every configuration.
+
+### Climate and installation relevance
+
+Reassess the climate-stress and installation-sensitivity experiments using the adopted corrected physics.
+
+Distinguish controlled warming/drying scenarios from actual future climate projections.
+
+Report realistic scope, adaptation implications and limitations.
+
+**Stage 7 exit condition:** the integrated engineering claims remain defensible under matched comparisons and appropriately characterized uncertainty.
+
+## 13. Mandatory traceability of all 86 findings
+
+Use the following coverage map alongside the full constants register. The full register remains authoritative.
+
+| Finding IDs | Required research coverage |
+|---|---|
+| C001–C004 | Material assignment, porosity, historical clipping and native-soil characterization |
+| C005–C008 | Conductivity convention, clay descriptor and empirical thermal/vapour transport coefficients |
+| C009–C017 | Dry/wet constitutive support, retention, hydraulic conductivity, table resolution, fallbacks and floors |
+| C018–C022 | Vapour closures, fluid properties, saturation-pressure accuracy and optional formulations |
+| C023–C028 | Water sources, evaporation, infiltration, meteorology and environmental boundary extrapolation |
+| C029–C035 | Heat capacity, electrical losses, copper reference, cable materials, conductor area and duct heat transfer |
+| C036–C042 | Geometry, installation scope, domain size, mesh, cable resolution and ghost-value treatment |
+| C043–C048 | Time discretization, warm-up, search controls, thermal constraints and numerical acceptance |
+| C049–C054 | Physical guards, conservation guards, nonlinear solvers, work limits and inactive controls |
+| C055–C057 | Thermal-curve processing, genuine measurement support and lookup support defect |
+| C058–C064 | Data decoding, zeros, causal filling, forecast protocol and normalization |
+| C065–C071 | GRU architecture, training, metadata, objectives, prediction treatment, blending and tree baselines |
+| C072–C077 | Original conduction forecasting, inverse fitting, numerical settings, events and station selection |
+| C078–C080 | Engineering sampling, uncertainty scenarios and statistical reporting |
+| C081–C082 | Darmstadt experimental assumptions and material-specific transferability |
+| C083–C084 | Historical unmatched engineering comparisons and incompatible material-model versions |
+| C085–C086 | Research presentation accuracy and distinction between final scientific backend and legacy/UI paths |
+
+No finding should disappear from the tracking register simply because it is difficult to resolve.
+
+For C085 and C086, correct scientific reporting and ensure that the final supported backend path is explicitly identified. Do not undertake UI development.
+
+## 14. Stage 8 — Literature, novelty and journal-readiness assessment
+
+Conduct a structured review of relevant primary literature.
+
+Cover:
+
+- Subsurface temperature and moisture forecasting.
+- Soil thermal-property estimation.
+- Thermal diffusivity identifiability.
+- Coupled liquid–vapour–heat transport.
+- Underground cable thermal modelling.
+- Cable-induced soil drying.
+- Dynamic cable rating.
+- Experimental cable validation.
+- Climate-related electrical infrastructure vulnerability.
+- Uncertainty-aware engineering assessment.
+
+Trace the scientific provenance of equations, empirical parameters and material properties.
+
+Create a literature comparison matrix containing:
+
+- Research problem.
+- Dataset.
+- Forecasting method.
+- Physical formulation.
+- Spatial representation.
+- Moisture coupling.
+- Electrical coupling.
+- Experimental validation.
+- Uncertainty analysis.
+- Limitations.
+- Relationship to SoilSens.
+
+Identify the actual methodological and empirical contributions of SoilSens.
+
+Do not claim novelty simply because the system combines GRU and physical equations. Establish differentiation from published work.
+
+Evaluate possible journals based on current scope, relevant published papers, indexing, genuine quartile classification and submission requirements.
+
+Do not guarantee acceptance.
+
+## 15. Stage 9 — Scientific manuscript and research release preparation
+
+Prepare a coherent manuscript evidence package.
+
+The proposed research narrative should connect:
+
+1. Environmental subsurface thermal dynamics.
+2. Identifiability and forecasting limitations.
+3. Multivariate environmental forecasting.
+4. Forecast-driven coupled electro-hydrothermal simulation.
+5. Numerical verification.
+6. Experimental validation.
+7. Integrated engineering evaluation.
+8. Uncertainty and climate adaptation implications.
+
+Maintain a direct mapping from manuscript claims to reproducible evidence.
+
+Produce:
+
+- Scientific methodology documentation.
+- Equation and parameter provenance tables.
+- Dataset and evaluation protocol descriptions.
+- Publication-quality figures.
+- Corrected result tables.
+- Experimental failure and exclusion summaries.
+- Sensitivity and uncertainty figures.
+- Limitations.
+- Reproducibility instructions.
+- Proposed manuscript structure.
+- Journal suitability assessment.
+
+Distinguish the substantial original environmental research from subsequent forecasting and cable-modelling contributions, while presenting them as one coherent scientific investigation.
+
+Once the research release is justified, prepare a clean developer-facing backend handover without deleting or rewriting historical research.
+
+Do not merge branches without reporting the integration plan, scientific regression results and preservation audit.
+
+## 16. Promotion criteria for research changes
+
+A new model or scientific configuration must not be promoted solely because it produces a lower MAE.
+
+Promotion requires:
+
+1. A clearly stated scientific hypothesis.
+2. Physical, mathematical or empirical justification.
+3. Documented material applicability.
+4. Appropriate unit and reference-convention consistency.
+5. Numerical verification.
+6. Controlled comparison with the previous reference.
+7. Suitable experimental evidence where available.
+8. Assessment of uncertainty and limitations.
+9. Preservation of previous configurations and results.
+10. Explicit scientific decision and commit provenance.
+
+If competing formulations remain plausible, retain them as explicitly labelled alternatives rather than presenting one as established truth.
+
+## 17. Final success criteria
+
+The objective is not to eliminate every uncertainty.
+
+The objective is to produce a scientifically defensible research framework in which:
+
+- Confirmed defects are corrected.
+- Physical assumptions are traceable and appropriately justified.
+- Unsupported configurations are honestly identified.
+- Environmental forecasting conclusions are reproducible.
+- The coupled solver is numerically verified within its claimed scope.
+- Experimental agreement and discrepancies are transparently characterized.
+- Engineering comparisons are genuinely matched.
+- Uncertainty is propagated and interpreted appropriately.
+- All 86 audit findings have documented dispositions.
+- Historical evidence remains preserved.
+- Claims in the manuscript are supported by reproducible results.
+
+Begin with Stage 0 and Stage 1.
+
+Proceed sequentially through subsequent stages, committing completed work and maintaining resumable research records.
+
+Where a later stage requires unavailable experimental evidence, an inadequately characterized material, substantial new computational resources or a consequential scientific design decision that cannot be justified from available evidence, document the blocker and proceed with other scientifically valid work.
+
+Do not invent missing evidence.
+
+At every completed stage, report:
+
+- What was established.
+- What changed.
+- Why it changed.
+- What was tested.
+- What results changed.
+- What evidence was preserved.
+- What remains uncertain.
+- What should happen next.
+
+Scientific credibility, rather than favorable numerical performance, is the overriding objective.
