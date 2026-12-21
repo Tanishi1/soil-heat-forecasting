@@ -47,6 +47,8 @@ def main():
    assert request['variant']==variant and request['seed']==seed and request['protocol']==protocol['protocol']
    for name in ['model.pt','latest.pt','learning_curve.csv','request.json','COMPLETED.json','pred_val.npz','pred_eval_all.npz','pred_eval_spell.npz']:assert (folder/name).is_file(),str(folder/name)
    checkpoint_sha=sha(folder/'model.pt');assert checkpoint_sha==done['model_sha256'];archive_members(folder/'model.pt');archive_members(folder/'latest.pt')
+   from soilsens.src.forecasting.selection import accepted_checkpoint
+   done=dict(done,**accepted_checkpoint(__import__('pandas').read_csv(folder/'learning_curve.csv').to_dict('records')))
    run=dict(variant=variant,seed=seed,model_path=(folder/'model.pt').relative_to(root).as_posix(),model_sha256=checkpoint_sha,best_epoch=done['best_epoch'],epochs_run=done['epochs'],best_validation_loss=done['best_val_loss'],predictions={})
    for split in ['val','eval_all','eval_spell']:
     path=folder/f'pred_{split}.npz';members=archive_members(path)

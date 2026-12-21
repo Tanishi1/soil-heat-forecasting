@@ -21,6 +21,8 @@ def manifest(model):
     return dict(model=model,protocol=data['protocol'],registry_sha256=digest(REGISTRY),
         checkpoint_sha256=data.get('model_sha256'),scaler_sha256=data.get('scaler_sha256'),
         selection=data.get('selection'),variant=data.get('variant'),seed=data.get('seed'),
+        best_state_epoch=data.get('best_state_epoch'),validation_loss=data.get('validation_loss'),
+        selection_metadata_source=data.get('selection_metadata_source'),
         moisture_treatment='development-fitted convex blend with causal persistence, nonnegative' if model.endswith('+VM') else
             ('causal persistence' if model.endswith('+PM') else 'nonnegative linear-head output' if base.startswith('GRUr_') else 'historical linear-head output'))
 

@@ -29,6 +29,23 @@ EDS = "PG&E EDS 038193 Rev16 / EDS 062288 Rev21"
 DAR = "Verschaffel-Drefke et al. 2021, Energies 14(23):7189, Table 1"
 
 
+def resistance_coefficient_at_reference(alpha, from_C, to_C):
+    """Convert the coefficient of a linear R(T) law to a new reference.
+
+    alpha_b = alpha_a / (1 + alpha_a*(b-a)), derived by equating R(T).
+    NBS Circular 31, 4th ed., section 1.1b and Table 3 (1956).
+    The assumed annealed-copper alpha20=.00393/K is not a measurement
+    of each catalogue product. Aluminium coefficients are not altered.
+    """
+    values = (float(alpha), float(from_C), float(to_C))
+    if not all(math.isfinite(v) for v in values):
+        raise ValueError("Finite resistance coefficient and reference temperatures required")
+    denominator = 1. + values[0]*(values[2]-values[1])
+    if denominator <= 0.:
+        raise ValueError("Reference conversion gives nonpositive resistance")
+    return values[0]/denominator
+
+
 # ------------------------------------------------------------------------------ 1. PG&E-style reference, radial
 def pge_example():
     r_c = 0.616 * IN / 2
@@ -55,7 +72,8 @@ def pge_example():
             "construction": "single_core_MV", "n_conductors": 1,
             "conductor": {"material_ref": "copper", "area_m2": sn(177.3e-6, "m2", "derived", "350 kcmil x 0.5067 mm2/kcmil"),
                           "R_dc_ref_ohm_per_m": sn(0.10171e-3, "ohm/m", "sourced", SW + " (0.10171 ohm/km at 25 C)"),
-                          "T_ref_C": sn(25.0, "C", "sourced", SW), "alpha_per_K": sn(0.00393, "1/K", "assumed", "copper temperature coefficient, standard value")},
+                          "T_ref_C": sn(25.0, "C", "sourced", SW), "alpha_per_K": sn(resistance_coefficient_at_reference(0.00393, 20., 25.), "1/K", "derived",
+                              "Assumed annealed Cu alpha20=.00393/K converted to catalogue R25 reference; NBS Circular31 4th ed section1.1b/Table3")},
             "layers": [
                 {"name": "insulation", "r_inner_m": sn(r_c, "m", "sourced", SW + " conductor OD 0.616 in"), "r_outer_m": sn(r_ins, "m", "sourced", SW + " OD over insulation 1.102 in"), "material_ref": "EPR"},
                 {"name": "shield_layer", "r_inner_m": sn(r_ins, "m", "sourced", SW), "r_outer_m": sn(r_sh, "m", "sourced", SW + " OD over shield 1.162 in"), "material_ref": "EPR"},

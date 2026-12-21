@@ -1,0 +1,127 @@
+Windows fatal exception: access violation
+
+Current thread 0x00005ec8 (most recent call first):
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 1293 in create_module
+  File "<frozen importlib._bootstrap>", line 813 in module_from_spec
+  File "<frozen importlib._bootstrap>", line 921 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyarrow\__init__.py", line 71 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\compat\pyarrow.py", line 12 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\compat\__init__.py", line 28 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\__init__.py", line 34 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\verified_training.py", line 10 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1415 in _handle_fromlist
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\tests\test_training_selection_resume.py", line 3 in <module>
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\assertion\rewrite.py", line 197 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1387 in _gcd_import
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py", line 90 in import_module
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\pathlib.py", line 587 in import_path
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\python.py", line 507 in importtestmodule
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\python.py", line 560 in _getobj
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\python.py", line 289 in obj
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\python.py", line 576 in _register_setup_module_fixture
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\python.py", line 563 in collect
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 398 in collect
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 353 in from_call
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 400 in pytest_make_collect_report
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 576 in collect_one_node
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 883 in _collect_one_node
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 1020 in genitems
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 857 in perform_collect
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 382 in pytest_collection
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 371 in _main
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 318 in wrap_session
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 365 in pytest_cmdline_main
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\config\__init__.py", line 199 in main
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\config\__init__.py", line 223 in console_main
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pytest\__main__.py", line 9 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main
+Windows fatal exception: access violation
+
+Thread 0x00007be8 (most recent call first):
+  <no Python frame>
+
+Current thread 0x00005ec8 (most recent call first):
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\arrays\string_arrow.py", line 239 in _from_sequence
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\construction.py", line 671 in sanitize_array
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\indexes\base.py", line 580 in __new__
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\indexes\base.py", line 7973 in ensure_index
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\internals\construction.py", line 889 in _list_of_dict_to_arrays
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\internals\construction.py", line 804 in to_arrays
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\internals\construction.py", line 477 in nested_data_to_arrays
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\frame.py", line 837 in __init__
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\verified_training.py", line 103 in fit
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\tests\test_training_selection_resume.py", line 21 in test_best_epoch_survives_resume_without_replacing_tensor_state
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\python.py", line 166 in pytest_pyfunc_call
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\python.py", line 1720 in runtest
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 179 in pytest_runtest_call
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 245 in <lambda>
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 353 in from_call
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 244 in call_and_report
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 137 in runtestprotocol
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\runner.py", line 118 in pytest_runtest_protocol
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 396 in pytest_runtestloop
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 372 in _main
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 318 in wrap_session
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\main.py", line 365 in pytest_cmdline_main
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\config\__init__.py", line 199 in main
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\config\__init__.py", line 223 in console_main
+  File "C:\Users\jtani\AppData\Local\Programs\Python\Python312\Lib\site-packages\pytest\__main__.py", line 9 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main

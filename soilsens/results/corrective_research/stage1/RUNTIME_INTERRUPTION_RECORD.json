@@ -1,0 +1,13 @@
+{
+  "failure": "Windows native access violation during pyarrow extension import, before training-test execution",
+  "original_logs": [
+    "selection_resume_tests.txt",
+    "selection_resume_tests_stderr.txt"
+  ],
+  "retry_logs": [
+    "selection_resume_tests_retry.txt",
+    "selection_resume_tests_retry_stderr.txt"
+  ],
+  "retry": "Production-driver import order (pandas before torch) and one numerical thread; 26 targeted tests passed",
+  "scope": "Environment/test startup issue; no trained artifacts created or scientific acceptance criteria changed. Tool runtime was also replaced; research jobs and atomic journals were inspected before continuation."
+}

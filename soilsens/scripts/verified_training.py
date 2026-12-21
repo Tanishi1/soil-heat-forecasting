@@ -13,6 +13,7 @@ import torch
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT))
 from soilsens.src.forecasting import data as D, train as T
+from soilsens.src.forecasting.selection import accepted_checkpoint
 
 
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
@@ -74,6 +75,11 @@ def fit(variant,seed,tr,va,config,directory,stop_after=None):
         if ck['signature']!=signature:raise ValueError('Checkpoint request/data/source mismatch; use a new directory')
         model.load_state_dict(ck['state_dict']);opt.load_state_dict(ck['optimizer'])
         history=ck['history'];best=ck['best'];bad=ck['bad'];best_state=ck['best_state']
+        selected=accepted_checkpoint(history)
+        if abs(best-selected['best_val_loss'])>1e-12:
+            raise ValueError('Checkpoint accepted score disagrees with selection history')
+        if ck.get('best_state_epoch',selected['best_state_epoch'])!=selected['best_state_epoch']:
+            raise ValueError('Checkpoint accepted epoch disagrees with selection history')
         torch.set_rng_state(ck['torch_rng'].cpu());np.random.set_state(ck['numpy_rng']);random.setstate(ck['python_rng'])
         if device.type=='cuda':torch.cuda.set_rng_state_all([s.cpu() for s in ck['cuda_rng']])
     for epoch in range(len(history),config['epochs']):
@@ -92,7 +98,7 @@ def fit(variant,seed,tr,va,config,directory,stop_after=None):
             best=vl;bad=0;best_state=copy.deepcopy(model.state_dict())
         else:bad+=1
         atomic_torch(dict(signature=signature,state_dict=model.state_dict(),optimizer=opt.state_dict(),history=history,
-            best=best,bad=bad,best_state=best_state,torch_rng=torch.get_rng_state(),numpy_rng=np.random.get_state(),
+            best=best,bad=bad,best_state=best_state,best_state_epoch=accepted_checkpoint(history)['best_state_epoch'],torch_rng=torch.get_rng_state(),numpy_rng=np.random.get_state(),
             python_rng=random.getstate(),cuda_rng=torch.cuda.get_rng_state_all() if device.type=='cuda' else []),latest)
         pd.DataFrame(history).to_csv(directory/'learning_curve.csv',index=False)
         print(variant,seed,history[-1],flush=True)
@@ -141,7 +147,7 @@ def main():
             model,hist=fit(variant,seed,tr,va,config,directory)
             checkpoint=dict(state_dict={k:v.cpu() for k,v in model.state_dict().items()},n_feat=nf,hidden=64,variant=variant,seed=seed,
                 features=D.feature_names(variant),protocol=base['protocol'],scaler_sha256=sha(T.CACHE_PURGED/'scaler.pkl'),config=config,
-                best_epoch=int(np.argmin([h['val_loss'] for h in hist]))+1)
+                **accepted_checkpoint(hist))
             atomic_torch(checkpoint,directory/'model.pt');model.to(device)
             for name in ['val','eval_all','eval_spell']:
                 b=val if name=='val' else load_split(name)
@@ -149,7 +155,7 @@ def main():
                 tmp=directory/(f'pred_{name}.tmp.npz');np.savez_compressed(tmp,dT=pt.astype('float32'),M=pm.astype('float32'),station=b['station'],time=b['time'])
                 os.replace(tmp,directory/f'pred_{name}.npz')
                 if name!='val':del b
-            atomic_json(dict(epochs=len(hist),best_epoch=checkpoint['best_epoch'],best_val_loss=min(h['val_loss'] for h in hist),model_sha256=sha(directory/'model.pt')),
+            atomic_json(dict(epochs=len(hist),**accepted_checkpoint(hist),model_sha256=sha(directory/'model.pt')),
                         directory/'COMPLETED.json')
             del model;torch.cuda.empty_cache() if device.type=='cuda' else None
         del tr,va

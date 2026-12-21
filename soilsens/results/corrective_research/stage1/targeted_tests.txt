@@ -1,0 +1,21 @@
+....................F.........                                           [100%]
+================================== FAILURES ===================================
+________________ test_dry_extension_and_johansen_exact_limits _________________
+
+    def test_dry_extension_and_johansen_exact_limits():
+        mats=copy.deepcopy(I.MX.pge_example()['materials'])
+        mats['backfill_FBF']['conductivity'].update(dry_extension='constant_to_zero',gap_policy='interpolate_labelled')
+        tables=C.PropertyTables(mats)
+        assert not tables.evaluate('backfill_FBF',np.array([0.,1e-12]))[2].any()
+        phi=I.R.val(mats['native_sand']['conductivity']['porosity'])
+        assert not tables.evaluate('native_sand',np.array([phi]))[2].any()
+        assert tables.evaluate('native_sand',np.array([0.,np.nextafter(phi,np.inf)]))[2].all()
+>       assert tables.evaluate('backfill_FBF',np.array([.3832,.3680]))[2].all()
+E       assert np.False_
+E        +  where np.False_ = <built-in method all of numpy.ndarray object at 0x000001D1F3BE3870>()
+E        +    where <built-in method all of numpy.ndarray object at 0x000001D1F3BE3870> = array([False, False]).all
+
+soilsens\tests\test_corrective_stage1.py:63: AssertionError
+=========================== short test summary info ===========================
+FAILED soilsens/tests/test_corrective_stage1.py::test_dry_extension_and_johansen_exact_limits
+1 failed, 29 passed in 4.38s

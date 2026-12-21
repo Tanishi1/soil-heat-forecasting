@@ -253,7 +253,7 @@ def assess_coupled(station, issue, mode, model="GRU_V3", *, T_limit_C=90.0, prio
     except H.HydroWorkLimit as e:
         out.update(status="work_budget_exceeded",error=str(e));traj=warm=None
     except C.DryRangeUnsupported as e:
-        out.update(status="dry_range_unsupported", error=str(e)); traj = warm = None
+        out.update(status=e.status, error=str(e), **e.details()); traj = warm = None
     except (ValueError, INS.UnsupportedInstallation, H.HydroError) as e:
         out.update(status="unsupported_or_failed", error=f"{type(e).__name__}: {e}"); traj = warm = None
     out["runtime_s"] = round(time.time() - t0, 1)

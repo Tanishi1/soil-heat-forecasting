@@ -73,13 +73,17 @@ def build_registry():
         for seed in [20260001,20260002,20260003]:
             p=TR/f'{v}_s{seed}';receipt=json.loads((p/'COMPLETED.json').read_text())
             if sha(p/'model.pt')!=receipt['model_sha256']:raise ValueError('Model completion hash mismatch')
+            from soilsens.src.forecasting.selection import accepted_checkpoint
+            accepted=accepted_checkpoint(pd.read_csv(p/'learning_curve.csv').to_dict('records'))
+            receipt=dict(receipt,**accepted)
             choices.append((receipt['best_val_loss'],seed,p,receipt))
             seeds.append(dict(variant=v,seed=seed,**receipt))
         loss,seed,p,receipt=min(choices)
         registry['GRUr_'+v]=dict(model_path=str((p/'model.pt').relative_to(ROOT)),model_sha256=receipt['model_sha256'],
             scaler_path=str((T.CACHE_PURGED/'scaler.pkl').relative_to(ROOT)),scaler_sha256=sha(T.CACHE_PURGED/'scaler.pkl'),
             variant=v,seed=seed,protocol='purged_replicated_v2',selection='minimum exact valid-count standardized joint validation MAE among three declared seeds',
-            validation_loss=loss,predictions={nm:str((p/f'pred_{nm}.npz').relative_to(ROOT)) for nm in ['val','eval_all','eval_spell']})
+            validation_loss=loss,best_state_epoch=receipt['best_state_epoch'],
+            selection_metadata_source='threshold-accepted state replay; original checkpoint and receipt retained',predictions={nm:str((p/f'pred_{nm}.npz').relative_to(ROOT)) for nm in ['val','eval_all','eval_spell']})
         for prefix,filename in [('GRUp','gru'),('LGBMp','lgbm')]:
             registry[prefix+'_'+v]=dict(protocol='purged_historical_single_seed',variant=v,
                 predictions={nm:str((T.RES/'purged'/f'pred_{filename}_{v}_{nm}.npz').relative_to(ROOT)) for nm in ['val','eval_all','eval_spell']})

@@ -1,0 +1,97 @@
+{
+  "reference_commit": "eeb0c6fe2c2ce4fc715d5bc26915974e51866f6b",
+  "preserved_critical_files": 249,
+  "changed_critical_files": [
+    {
+      "path": "proposal/code/07_local_ground_model/make_examples.py",
+      "expected": "2a87c4718872ab049b5f83547ed6301e55e24972eb32d80d83c0cbb8e20522f5",
+      "actual": "566943470c062fe1d6021935778ee1661a7340fcc01f4b945dc50ade63ebe089"
+    },
+    {
+      "path": "soilsens/models/verified/registry.json",
+      "expected": "3f286a4a15cec2480f8d735286b91fd6618026cdbe43509d24a63e1d8bf3fbb1",
+      "actual": "7f99a210aa84af0339beba8105fc57017bb9493b1102d5945a2e2596ebd8a4e9"
+    },
+    {
+      "path": "soilsens/scripts/audit_multiseed_artifacts.py",
+      "expected": "21c3e0ece761b0255e6004e816acdd87272e912894e9a9c13a172d84cf2bb0eb",
+      "actual": "5607e9b0189f27d33d3d9231763fb6fbadd1025918de9a3dc76e198568ea35c7"
+    },
+    {
+      "path": "soilsens/scripts/evaluate_framework.py",
+      "expected": "a229cef1540ff966732e8137ad676c59cb251c7293322e81c8a256c6df3e4a6d",
+      "actual": "3eee8466d12ddae9422fc22c1a95e40914943341a448426cd9229c7c83548ec1"
+    },
+    {
+      "path": "soilsens/scripts/evaluate_vs_baselines.py",
+      "expected": "63aad684c41516809109e78e3e4e820baac3959a5abe031b2fafb29418bde202",
+      "actual": "a53d55edb07de35aad02fc08ed0a39d1781b60d7881d7f88e617351bd78705ce"
+    },
+    {
+      "path": "soilsens/scripts/train_multiseed.py",
+      "expected": "bd2fc72b74613d462d9fa7dba5c2ca0afbb35434cebfe4fb54d9361324a2683a",
+      "actual": "4b26a532c9a0535f2a28e4ffc23ea7f35e6a2955d2a7039466f4b36a7095d46c"
+    },
+    {
+      "path": "soilsens/scripts/train_purged.py",
+      "expected": "ca281ff65a54251081c171552eb8cbd35aacef5ebd92430de7984b98384f9504",
+      "actual": "c0c0ad6a6c217df08ea83eed18d11c26817bf2369cfe44126d2e964950c68795"
+    },
+    {
+      "path": "soilsens/scripts/verified_training.py",
+      "expected": "472060745af937c86b9fb4aa4af51ff4d972c7201513592d0afff1eab63261a8",
+      "actual": "0b2ecc1581c96f863afae6e6bdf0aefcc9f7ba3a47455f2c368b68a19a1dd536"
+    },
+    {
+      "path": "soilsens/src/assessment/coupled_service.py",
+      "expected": "d1ba43993b46491f12635b008c0bc52badcfa38dfc75dc398bc96cc25d7115c9",
+      "actual": "c5f9bf29c23f364211fe5a7d68aba3fa13ad523ac5f7f81b6b688cefbc9be4a6"
+    },
+    {
+      "path": "soilsens/src/forecasting/registered_models.py",
+      "expected": "b82c14cbda97cba787a63ffc2284ec86db0eb26089c6acb49dd3b1d7ae0c3bcd",
+      "actual": "eb85b0b42e581b71298bce972089d92c102c07aaed07c938b4df07ef16bd2a71"
+    },
+    {
+      "path": "soilsens/src/physics/coupled.py",
+      "expected": "302a9515fd632f13ca9fab856e652d9fada0e86909c82cbad8fb293d5746672d",
+      "actual": "fd83e42d02d4b0ee4c4f14323758996c286ffd5250262796911ddcb1b735ea63"
+    },
+    {
+      "path": "soilsens/src/physics/installation.py",
+      "expected": "769ee18a6a17acf77b8d396cb006abc84786afbeac6d60dbcad2831cd665bbc5",
+      "actual": "cdb87f7289b58b6878e90f199c5b04b12f022c9613dc84ea38b96876e40a7250"
+    }
+  ],
+  "registered_and_historical_training_artifacts": "No changes to original model/latest/scaler/prediction artifacts",
+  "historical_results_and_material_data": "Unchanged",
+  "preserved_branch_refs": {
+    "main": "b6e31bc7dfba6a46e7b47704497cd4ce39f650f2",
+    "origin/main": "b6e31bc7dfba6a46e7b47704497cd4ce39f650f2",
+    "codex/physics-audit-corrections": "eeb0c6fe2c2ce4fc715d5bc26915974e51866f6b",
+    "UI": "7828eeb64ac8a5a7014271769d7dc9954b94efc6"
+  },
+  "lookup_interior_checks": [
+    {
+      "material": "backfill_FBF",
+      "old_accepted_queries": 8282,
+      "newly_supported": 31,
+      "max_k_difference_on_old_accepted": 0.0,
+      "max_capacity_difference_on_old_accepted": 0.0
+    },
+    {
+      "material": "native_sand",
+      "old_accepted_queries": 11631,
+      "newly_supported": 35,
+      "max_k_difference_on_old_accepted": 0.0,
+      "max_capacity_difference_on_old_accepted": 0.0
+    }
+  ],
+  "ensemble_independently_matches_prior_audit": true,
+  "registered_checkpoint_selection": "Current metadata describes accepted tensor state; checkpoint hashes preserved",
+  "source_sha256": {
+    "soilsens\\src\\physics\\coupled.py": "fd83e42d02d4b0ee4c4f14323758996c286ffd5250262796911ddcb1b735ea63",
+    "soilsens\\src\\physics\\installation.py": "cdb87f7289b58b6878e90f199c5b04b12f022c9613dc84ea38b96876e40a7250",
+    "proposal\\code\\07_local_ground_model\\make_examples.py": "566943470c062fe1d6021935778ee1661a7340fcc01f4b945dc50ade63ebe089"
+  }
+}

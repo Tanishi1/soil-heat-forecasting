@@ -5,11 +5,14 @@
   "reference_manifest_sha256": "a52aa815033bb564388d500ec7bc0612165f128e195e2a027d4a666662ffa3ae",
   "stages": {
     "0": {
-      "status": "reference_frozen_baseline_verification_pending",
+      "status": "complete_reference_frozen_baseline_233_passed",
       "path": "soilsens/results/corrective_research/stage0"
     },
     "1": {
-      "status": "pending"
+      "status": "implementation_verified_current_search_revalidation_running",
+      "path": "soilsens/results/corrective_research/stage1",
+      "report_sha256": "a47b740f4e4ca2fc2f24187df782dcd6ec1c8b96c01d40d76a604396a1d603ba",
+      "model_artifacts_unchanged": true
     }
   },
   "historical_evidence": "Preserved in original paths and reference Git index; not overwritten or silently relabelled as corrected results."

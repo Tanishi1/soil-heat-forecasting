@@ -68,7 +68,13 @@ def cable_type_from_catalogue(cable_id: str, base_type: dict) -> dict:
                           float(r.od_over_insulation_shield_mm) / 2000, float(r.overall_od_mm) / 2000)
     ct["conductor"]["area_m2"] = MX.sn(_area_m2(r.conductor_size_awg_kcmil), "m2", "derived", f"{r.conductor_size_awg_kcmil} size to area")
     ct["conductor"]["R_dc_ref_ohm_per_m"] = MX.sn(float(r.dc_resistance_ohm_per_km) / 1000.0, "ohm/m", "sourced", src)
-    ct["conductor"]["T_ref_C"] = MX.sn(float(r.dc_resistance_ref_temp_C), "C", "sourced", src)
+    new_reference = float(r.dc_resistance_ref_temp_C)
+    old_reference = float(R.val(ct["conductor"]["T_ref_C"]))
+    old_alpha = float(R.val(ct["conductor"]["alpha_per_K"]))
+    ct["conductor"]["alpha_per_K"] = MX.sn(
+        MX.resistance_coefficient_at_reference(old_alpha, old_reference, new_reference), "1/K", "derived",
+        f"Base Cu coefficient {old_alpha}/K at {old_reference} C converted to catalogue reference {new_reference} C; NBS Circular31 Table3; product coefficient assumed")
+    ct["conductor"]["T_ref_C"] = MX.sn(new_reference, "C", "sourced", src)
     for L, (a, b) in zip(ct["layers"], ((r_c, r_i), (r_i, r_s), (r_s, r_j))):
         L["r_inner_m"] = MX.sn(a, "m", "sourced", src); L["r_outer_m"] = MX.sn(b, "m", "sourced", src)
     ct["T_max_C"] = MX.sn(float(r.max_conductor_temp_normal_C), "C", "sourced", src + " normal operation")

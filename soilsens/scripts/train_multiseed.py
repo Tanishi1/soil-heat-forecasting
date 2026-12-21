@@ -20,6 +20,8 @@ import torch                                          # noqa: E402
 from soilsens.src.forecasting import train as T       # noqa: E402
 from soilsens.src.forecasting import data as D        # noqa: E402
 
+from soilsens.src.forecasting.selection import accepted_checkpoint
+
 SEEDS = [20260001, 20260002, 20260003]
 EPOCHS, PATIENCE = 60, 8
 OUT_M = ROOT / "soilsens" / "models" / "multiseed"
@@ -39,7 +41,7 @@ for seed in SEEDS:
         t0 = time.time()
         model, hist, nf = T.train_gru(v, sets, sc, epochs=EPOCHS, patience=PATIENCE, seed=seed)
         n_ep = len(hist)
-        best_ep = int(np.argmin([h["val_loss"] for h in hist])) + 1
+        best_ep = accepted_checkpoint(hist)["best_epoch"]
         hit_cap = n_ep >= EPOCHS
         torch.save({"state_dict": model.state_dict(), "n_feat": nf, "variant": v, "hidden": 64, "features": D.feature_names(v),
                     "seed": seed, "torch": torch.__version__, "epochs_cap": EPOCHS, "patience": PATIENCE}, OUT_M / f"gru_{v}_s{seed}.pt")
@@ -51,7 +53,7 @@ for seed in SEEDS:
         pT, pM = T.predict(model, sets["val"], sc, nf)
         np.savez_compressed(OUT_R / f"pred_gru_{v}_s{seed}_val.npz", dT=pT, M=pM)
         rows.append(dict(variant=v, seed=seed, epochs_run=n_ep, best_epoch=best_ep, hit_epoch_cap=hit_cap,
-                         best_val_loss=min(h["val_loss"] for h in hist), final_val_T=hist[best_ep - 1]["val_T"],
+                         best_val_loss=accepted_checkpoint(hist)["best_val_loss"], final_val_T=hist[best_ep - 1]["val_T"],
                          final_val_M=hist[best_ep - 1]["val_M"], minutes=round((time.time() - t0) / 60, 1)))
         pd.DataFrame(rows).to_csv(summary_path, index=False)
         print(f"[{v} s{seed}] epochs {n_ep} best {best_ep} cap={hit_cap} {rows[-1]['minutes']} min", flush=True)

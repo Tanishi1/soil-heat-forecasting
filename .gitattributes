@@ -20,3 +20,25 @@ soilsens/results/final_design_20261218/** -text whitespace=cr-at-eol
 
 # Keep registered model provenance hashes independent of checkout line endings.
 soilsens/models/verified/registry.json -text whitespace=cr-at-eol
+
+# Corrective scientific code: preserve executed source bytes and restart hashes.
+proposal/code/07_local_ground_model/make_examples.py -text whitespace=cr-at-eol
+soilsens/scripts/archive_corrective_sources.py -text whitespace=cr-at-eol
+soilsens/scripts/audit_multiseed_artifacts.py -text whitespace=cr-at-eol
+soilsens/scripts/consolidate_stage1.py -text whitespace=cr-at-eol
+soilsens/scripts/correct_selection_metadata.py -text whitespace=cr-at-eol
+soilsens/scripts/evaluate_framework.py -text whitespace=cr-at-eol
+soilsens/scripts/evaluate_vs_baselines.py -text whitespace=cr-at-eol
+soilsens/scripts/stage1_extra_checks.py -text whitespace=cr-at-eol
+soilsens/scripts/stage1_revalidate.py -text whitespace=cr-at-eol
+soilsens/scripts/train_multiseed.py -text whitespace=cr-at-eol
+soilsens/scripts/train_purged.py -text whitespace=cr-at-eol
+soilsens/scripts/verified_training.py -text whitespace=cr-at-eol
+soilsens/src/assessment/coupled_service.py -text whitespace=cr-at-eol
+soilsens/src/forecasting/aggregation.py -text whitespace=cr-at-eol
+soilsens/src/forecasting/registered_models.py -text whitespace=cr-at-eol
+soilsens/src/forecasting/selection.py -text whitespace=cr-at-eol
+soilsens/src/physics/coupled.py -text whitespace=cr-at-eol
+soilsens/src/physics/installation.py -text whitespace=cr-at-eol
+soilsens/tests/test_corrective_stage1.py -text whitespace=cr-at-eol
+soilsens/tests/test_training_selection_resume.py -text whitespace=cr-at-eol

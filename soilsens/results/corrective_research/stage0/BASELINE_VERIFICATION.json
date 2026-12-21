@@ -1,0 +1,10 @@
+{
+  "reference_commit": "eeb0c6fe2c2ce4fc715d5bc26915974e51866f6b",
+  "result": "233 passed",
+  "command": "python -X utf8 -B -m pytest soilsens/tests proposal/code/07_local_ground_model -q -p no:cacheprovider",
+  "logs": {
+    "baseline_tests.txt": "292552432310ac822e9a6c3cf8827d3309fa9d490bd5f8cbb6f1b237e034e151",
+    "baseline_tests_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "source_identity": "FROZEN_REFERENCE.json and PRE_CORRECTION_GIT_INDEX.txt.gz; scientific code unchanged at test launch"
+}

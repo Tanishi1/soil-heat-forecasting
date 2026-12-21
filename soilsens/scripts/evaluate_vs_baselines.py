@@ -13,6 +13,7 @@ Paired difference = baseline MAE - model MAE (positive = model is better). Inter
 Both historical unpurged and corrected purged checkpoints are evaluated and explicitly labelled via `checkpoint_family`.
 """
 import sys
+import argparse
 from pathlib import Path
 
 import numpy as np
@@ -23,7 +24,14 @@ sys.path.insert(0, str(ROOT))
 from soilsens.src.data import loader as L                      # noqa: E402
 from soilsens.src.forecasting import train as TR               # noqa: E402
 
-RES = ROOT / "soilsens" / "results" / "forecast"
+from soilsens.src.forecasting.aggregation import mean_prediction,cluster_bootstrap_mean
+INPUT = ROOT / "soilsens" / "results" / "forecast"
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--out',type=Path,default=ROOT/'soilsens/results/corrective_research/stage1/ensemble')
+args=parser.parse_args()
+RES=args.out.resolve()
+if RES==INPUT.resolve():raise ValueError('Historical report directory is immutable; choose a new output directory')
+RES.mkdir(parents=True,exist_ok=True)
 sets, sc = TR.load_sets()
 es = sets["eval_spell"]
 key = pd.DataFrame({"station": es["station"], "issue": pd.to_datetime(es["time"]), "row": np.arange(len(es["station"]))})
@@ -50,31 +58,25 @@ def per_event_stats(dT, depth_idx, horizon=72):
     return mae, rmse, bias
 
 
-def boot(diff, clusters, n=2000, seed=42):
-    rng = np.random.RandomState(seed)
-    cl = np.unique(clusters)
-    if len(cl) < 2:
-        return np.nan, np.nan
-    idx = {c: np.where(clusters == c)[0] for c in cl}
-    m = np.array([diff[np.concatenate([idx[c] for c in rng.choice(cl, len(cl))])].mean() for _ in range(n)])
-    return float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))
+def boot(diff,clusters,n=2000,seed=42):
+    return cluster_bootstrap_mean(diff,clusters,n,seed)
 
 
 models = []  # (name, checkpoint_family, variant, arch, list_of_dT_arrays)
 for v in ("V1", "V2", "V3", "V4"):
-    fp = RES / "purged" / f"pred_gru_{v}_eval_spell.npz"
+    fp = INPUT / "purged" / f"pred_gru_{v}_eval_spell.npz"
     if fp.exists():
         models.append((f"GRU_{v} [purged]", "purged_corrected", v, "GRU", [np.load(fp)["dT"]]))
-    lp = RES / "purged" / f"pred_lgbm_{v}_eval_spell.npz"
+    lp = INPUT / "purged" / f"pred_lgbm_{v}_eval_spell.npz"
     if lp.exists():
         models.append((f"LGBM_{v} [purged]", "purged_corrected", v, "LGBM", [np.load(lp)["dT"]]))
-    f0 = RES / f"pred_gru_{v}_eval_spell.npz"
+    f0 = INPUT / f"pred_gru_{v}_eval_spell.npz"
     if f0.exists():
         models.append((f"GRU_{v} (original, 18-epoch cap, 1 seed)", "unpurged_historical", v, "GRU_orig18", [np.load(f0)["dT"]]))
-    ms = sorted((RES / "multiseed").glob(f"pred_gru_{v}_s*_eval_spell.npz"))
+    ms = sorted((INPUT / "multiseed").glob(f"pred_gru_{v}_s*_eval_spell.npz"))
     if ms:
-        models.append((f"GRU_{v} (multi-seed, <=60 epochs)", "unpurged_historical", v, "GRU_ens3", [np.load(f)["dT"] for f in ms]))
-    lg = RES / f"pred_lgbm_{v}_eval_spell.npz"
+        models.append((f"GRU_{v} (mean-prediction ensemble, <=60 epochs)", "unpurged_historical", v, "GRU_ens3", [np.load(f)["dT"] for f in ms]))
+    lg = INPUT / f"pred_lgbm_{v}_eval_spell.npz"
     if lg.exists():
         models.append((f"LGBM_{v}", "unpurged_historical", v, "LGBM_unpurged", [np.load(lg)["dT"]]))
 
@@ -86,14 +88,18 @@ DEPTH_SPECS = (
 # 1. Full 72 h comparison & 24/48/72 h cumulative comparison
 rows_72 = []
 rows_cum = []
+seed_rows = []
 for h in (24, 48, 72):
     for dname, di, bcols in DEPTH_SPECS:
         for mname, fam, var, arch, preds in models:
             stats = [per_event_stats(p, di, horizon=h) for p in preds]
             seed_pop_means = [s[0].mean() for s in stats]
-            mae = np.mean([s[0] for s in stats], axis=0)
-            rmse = np.mean([s[1] for s in stats], axis=0)
-            bias = np.mean([s[2] for s in stats], axis=0)
+            mae,rmse,bias = per_event_stats(mean_prediction(preds),di,horizon=h)
+            seed_rows.append(dict(model=mname,checkpoint_family=fam,variant=var,depth=dname,horizon_h=h,
+                n_events=len(ev),n_seeds=len(preds),aggregation='mean individual-seed errors; not a prediction ensemble',
+                mean_seed_MAE=float(np.mean(seed_pop_means)),
+                seed_sd_of_population_mean=float(np.std(seed_pop_means,ddof=1)) if len(preds)>1 else np.nan,
+                ensemble_MAE=float(mae.mean()),ensemble_RMSE=float(rmse.mean()),ensemble_bias=float(bias.mean())))
             for bc in bcols:
                 bmae = ev[f"{bc}_h1_{h}_mae"].values
                 bbias = ev[f"{bc}_h1_{h}_bias"].values
@@ -101,6 +107,7 @@ for h in (24, 48, 72):
                 lo, hi = boot(diff, ev.cluster.values)
                 rec = dict(
                     depth=dname, horizon_h=h, model=mname, checkpoint_family=fam, variant=var, arch=arch,
+                    aggregation="error of mean predictions" if len(preds)>1 else "single checkpoint",
                     baseline=bc.split("_")[0],
                     is_diagnostic_oracle=bool(bc.startswith("RECON")),
                     n_events=len(ev), n_clusters=int(ev.cluster.nunique()),
@@ -120,6 +127,7 @@ for h in (24, 48, 72):
                 if h == 72:
                     rows_72.append(rec)
 
+pd.DataFrame(seed_rows).to_csv(RES / "individual_seed_vs_ensemble.csv",index=False)
 out72 = pd.DataFrame(rows_72)
 out72.to_csv(RES / "identical_event_vs_baselines.csv", index=False)
 pd.DataFrame(rows_cum).to_csv(RES / "identical_event_cumulative_24_48_72.csv", index=False)
@@ -136,8 +144,8 @@ for dname, di, _ in DEPTH_SPECS:
                 continue
             np_name, p_prev = by_arch_var[(arch, fam, vp)]
             nc_name, p_cur = by_arch_var[(arch, fam, vc)]
-            mae_prev = np.mean([per_event_stats(p, di, 72)[0] for p in p_prev], axis=0)
-            mae_cur = np.mean([per_event_stats(p, di, 72)[0] for p in p_cur], axis=0)
+            mae_prev = per_event_stats(mean_prediction(p_prev), di, 72)[0]
+            mae_cur = per_event_stats(mean_prediction(p_cur), di, 72)[0]
             diff = mae_prev - mae_cur   # positive = added inputs reduced error
             lo, hi = boot(diff, ev.cluster.values)
             ab_rows.append(dict(
@@ -183,8 +191,7 @@ for dname, di, bcols in DEPTH_SPECS:
     pmae_all = ev[prim_col].values
     for mname, fam, var, arch, preds in models:
         stats = [per_event_stats(p, di, 72) for p in preds]
-        mae = np.mean([s[0] for s in stats], axis=0)
-        bias = np.mean([s[2] for s in stats], axis=0)
+        mae,_,bias = per_event_stats(mean_prediction(preds),di,72)
         for sname, mask, snote in STRATA:
             if mask.sum() == 0:
                 continue
@@ -213,7 +220,7 @@ for dname, di, bcols in DEPTH_SPECS:
         for mname, fam, var, arch, preds in models:
             if fam != "purged_corrected" and arch != "GRU_ens3":
                 continue
-            mae = np.mean([per_event_stats(p, di, 72)[0] for p in preds], axis=0)
+            mae = per_event_stats(mean_prediction(preds), di, 72)[0]
             st_rows.append(dict(station=stn, depth=dname, model=mname, checkpoint_family=fam,
                                 n_events=len(idx_s), mean_MAE=float(mae[idx_s].mean()), median_MAE=float(np.median(mae[idx_s]))))
 pd.DataFrame(st_rows).to_csv(RES / "identical_event_by_station.csv", index=False)

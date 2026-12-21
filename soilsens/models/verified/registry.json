@@ -167,7 +167,12 @@
             "development_MAE": 0.007404171559296287
           }
         ]
-      }
+      },
+      "best_state_epoch": 54,
+      "selection_min_delta": 0.0001,
+      "selection_metadata_source": "soilsens/results/corrective_research/stage1/forecast_metadata/CHECKPOINT_METADATA_CORRECTIONS.json",
+      "historical_metadata_epoch": 54,
+      "historical_metadata_loss": 1.1768105669019866
     },
     "GRUp_V1": {
       "protocol": "purged_historical_single_seed",
@@ -660,7 +665,12 @@
             "development_MAE": 0.007404171559296287
           }
         ]
-      }
+      },
+      "best_state_epoch": 56,
+      "selection_min_delta": 0.0001,
+      "selection_metadata_source": "soilsens/results/corrective_research/stage1/forecast_metadata/CHECKPOINT_METADATA_CORRECTIONS.json",
+      "historical_metadata_epoch": 56,
+      "historical_metadata_loss": 1.1626864106535526
     },
     "GRUp_V2": {
       "protocol": "purged_historical_single_seed",
@@ -1153,7 +1163,12 @@
             "development_MAE": 0.007335344830938531
           }
         ]
-      }
+      },
+      "best_state_epoch": 36,
+      "selection_min_delta": 0.0001,
+      "selection_metadata_source": "soilsens/results/corrective_research/stage1/forecast_metadata/CHECKPOINT_METADATA_CORRECTIONS.json",
+      "historical_metadata_epoch": 36,
+      "historical_metadata_loss": 0.786831982418594
     },
     "GRUp_V3": {
       "protocol": "purged_historical_single_seed",
@@ -1488,7 +1503,7 @@
       "seed": 20260003,
       "protocol": "purged_replicated_v2",
       "selection": "minimum exact valid-count standardized joint validation MAE among three declared seeds",
-      "validation_loss": 0.7854198723493178,
+      "validation_loss": 0.785510001491303,
       "predictions": {
         "val": "soilsens\\results\\framework_20261217\\training\\V4_s20260003\\pred_val.npz",
         "eval_all": "soilsens\\results\\framework_20261217\\training\\V4_s20260003\\pred_eval_all.npz",
@@ -1646,7 +1661,12 @@
             "development_MAE": 0.007369726318693272
           }
         ]
-      }
+      },
+      "best_state_epoch": 28,
+      "selection_min_delta": 0.0001,
+      "selection_metadata_source": "soilsens/results/corrective_research/stage1/forecast_metadata/CHECKPOINT_METADATA_CORRECTIONS.json",
+      "historical_metadata_epoch": 36,
+      "historical_metadata_loss": 0.7854198723493178
     },
     "GRUp_V4": {
       "protocol": "purged_historical_single_seed",

@@ -16,6 +16,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from soilsens.src.forecasting import train as T, data as D, baselines as B   # noqa: E402
 
+from soilsens.src.forecasting.selection import accepted_checkpoint
+
 OUT_M = ROOT / "soilsens" / "models" / "purged"; OUT_R = ROOT / "soilsens" / "results" / "forecast" / "purged"
 OUT_M.mkdir(parents=True, exist_ok=True); OUT_R.mkdir(parents=True, exist_ok=True)
 SEED, EPOCHS, PATIENCE = 20260001, 60, 8
@@ -48,14 +50,14 @@ elif cmd == "gru":
             continue
         t0 = time.time()
         model, hist, nf = T.train_gru(v, sets, sc, epochs=EPOCHS, patience=PATIENCE, seed=SEED)
-        best = int(np.argmin([h["val_loss"] for h in hist])) + 1
+        best = accepted_checkpoint(hist)["best_epoch"]
         torch.save({"state_dict": model.state_dict(), "n_feat": nf, "variant": v, "hidden": 64, "features": D.feature_names(v), "seed": SEED,
                     "protocol": "purged", "epochs_cap": EPOCHS, "patience": PATIENCE}, OUT_M / f"gru_{v}.pt")
         pd.DataFrame(hist).to_csv(OUT_R / f"learning_curve_gru_{v}.csv", index=False)
         for nm in ("val", "eval_all", "eval_spell"):
             pT, pM = T.predict(model, sets[nm], sc, nf)
             np.savez_compressed(OUT_R / f"pred_gru_{v}_{nm}.npz", dT=pT, M=pM)
-        rows.append(dict(variant=v, epochs_run=len(hist), best_epoch=best, hit_epoch_cap=len(hist) >= EPOCHS, best_val_loss=min(h["val_loss"] for h in hist),
+        rows.append(dict(variant=v, epochs_run=len(hist), best_epoch=best, hit_epoch_cap=len(hist) >= EPOCHS, best_val_loss=accepted_checkpoint(hist)["best_val_loss"],
                          minutes=round((time.time() - t0) / 60, 1)))
         pd.DataFrame(rows).to_csv(sp, index=False)
         print(rows[-1], flush=True)

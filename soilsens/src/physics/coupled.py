@@ -32,7 +32,8 @@ from . import hydro as H                        # noqa: E402
 
 FORMULATION_VERSION = "conservative_phase_enthalpy_v5_owned_materials"
 TRANSACTION_CONTRACT_VERSION = "all_exits_restore_v2"
-NUMERICAL_EXECUTION_VERSION = "bounded_nested_newton_v1"
+NUMERICAL_EXECUTION_VERSION = "bounded_nested_newton_exact_support_v2"
+PROPERTY_LOOKUP_VERSION = "exact_support_fallback_v2"
 T_CAP_REF = X2D.T_CAP_REF
 COUPLED_SCOPE = ("reduced coupled heat-liquid-vapour model on the 2D cross-section; first-order sequential coupling; surface is closed "
                  "unless a surface model is enabled; no shrinkage or moisture-dependent contact resistance; native-soil hydraulic "
@@ -44,13 +45,37 @@ class CoupledInstability(RuntimeError):
 
 
 class DryRangeUnsupported(RuntimeError):
-    """Local moisture left the range over which the material's measured conductivity curve is defined (or entered a gap)."""
+    """Backward-compatible base for thermal-property support refusals.
+
+    New failures carry a directional status. The historical class name remains
+    catchable, including for conductive/apparent decomposition refusals.
+    """
+
+    def __init__(self, message, *, reason="unspecified", reason_counts=None):
+        super().__init__(message)
+        self.reason = reason
+        self.reason_counts = reason_counts or {reason: 1}
+        self.status = {"wet_range": "wet_range_unsupported", "dry_range": "dry_range_unsupported",
+                       "gap": "property_gap_unsupported", "numerical": "property_evaluation_failure"}.get(
+                           reason, "thermal_property_unsupported")
+
+    def details(self):
+        return dict(property_support_reason=self.reason, property_support_counts=self.reason_counts)
 
 
 class PropertyTables:
-    """k(theta) and Cv(theta) per material from the configured relations, evaluated vectorised. Gaps / out-of-range -> invalid."""
+    """Fast interior interpolation with exact support and raw boundary fallback.
+
+    ``ok`` describes the conservative fast-interpolation stencil, not physical
+    support. Endpoint and gap-edge queries outside that stencil are evaluated
+    against the configured raw relation; no wet extrapolation or gap fill is
+    introduced. Previously accepted interior interpolation is unchanged.
+    """
 
     def __init__(self, materials: dict, phi_max=0.6, n=1500):
+        if n < 2 or not np.isfinite(phi_max) or phi_max <= 0.0005:
+            raise ValueError("Ordered lookup bounds and at least two nodes required")
+        self.materials = copy.deepcopy(materials)
         self.th = np.linspace(0.0005, phi_max, n)
         if any(M.get("conductivity",{}).get("dry_extension")=="constant_to_zero" for M in materials.values()):
             self.th=np.r_[np.geomspace(1e-8,self.th[0],40)[:-1],self.th]
@@ -66,17 +91,61 @@ class PropertyTables:
                     k[i] = R.conductivity(M, float(t)); C[i] = R.heat_capacity(M, float(t), T_CAP_REF)
                 except (ValueError, R.ConfigError):
                     pass
-            valid = np.isfinite(k)
+            valid = np.isfinite(k) & np.isfinite(C) & (k > 0) & (C > 0)
             ok = valid.copy(); ok[1:] &= valid[:-1]; ok[:-1] &= valid[1:]
             self.k[name] = np.where(valid, k, np.interp(self.th, self.th[valid], k[valid]) if valid.any() else 0.0)
-            self.C[name] = np.where(np.isfinite(C), C, np.interp(self.th, self.th[valid], C[valid]) if valid.any() else 0.0)
+            self.C[name] = np.where(valid, C, np.interp(self.th, self.th[valid], C[valid]) if valid.any() else 0.0)
             self.ok[name] = ok
 
-    def evaluate(self, name, theta):
-        i = np.clip(np.searchsorted(self.th, theta), 1, len(self.th) - 1)
-        bad = ~(self.ok[name][i] & self.ok[name][i - 1]) | (theta < self.th[0]) | (theta > self.th[-1])
-        return np.interp(theta, self.th, self.k[name]), np.interp(theta, self.th, self.C[name]), bad
+    def support_reasons(self, name, theta):
+        """Exact, vectorized support classification; empty strings are supported."""
+        theta = np.asarray(theta, dtype=float)
+        reason = np.full(theta.shape, "", dtype="<U12")
+        c = self.materials[name]["conductivity"]
+        if c["type"] == "measured_curve":
+            xs, _ = R.measured_curve(c["dataset_material_id"])
+            lo = 0. if c.get("dry_extension") == "constant_to_zero" else xs[0]
+            reason[theta < lo] = "dry_range"
+            reason[theta > xs[-1]] = "wet_range"
+            if c["gap_policy"] == "error":
+                j = np.clip(np.searchsorted(xs, theta), 1, len(xs)-1)
+                gap = (theta > xs[j-1]) & (theta < xs[j]) & (xs[j]-xs[j-1] > R.GAP_PTS)
+                reason[gap] = "gap"
+        elif c["type"] == "johansen_approximation":
+            reason[theta <= 0.] = "dry_range"
+            reason[theta > float(R.val(c["porosity"]))] = "wet_range"
+        elif c["type"] != "constant":
+            reason[...] = "numerical"
+        reason[~np.isfinite(theta)] = "numerical"
+        return reason
 
+    def evaluate(self, name, theta):
+        theta = np.asarray(theta, dtype=float)
+        reason = self.support_reasons(name, theta)
+        i = np.clip(np.searchsorted(self.th, theta), 1, len(self.th)-1)
+        fast = self.ok[name][i] & self.ok[name][i-1] & (theta >= self.th[0]) & (theta <= self.th[-1])
+        k = np.asarray(np.interp(theta, self.th, self.k[name]))
+        capacity = np.asarray(np.interp(theta, self.th, self.C[name]))
+        fallback = (reason == "") & ~fast
+        # Only the thin unsupported table-stencil fringe needs scalar raw calls.
+        for j in np.flatnonzero(fallback.ravel()):
+            try:
+                value = float(theta.ravel()[j])
+                k.ravel()[j] = R.conductivity(self.materials[name], value)
+                capacity.ravel()[j] = R.heat_capacity(self.materials[name], value, T_CAP_REF)
+            except (ValueError, R.ConfigError):
+                reason.ravel()[j] = "numerical"
+        bad = (reason != "") | ~np.isfinite(k) | ~np.isfinite(capacity) | (k <= 0) | (capacity <= 0)
+        return k, capacity, bad
+
+    def support_error(self, name, theta, bad):
+        reasons = self.support_reasons(name, np.asarray(theta)[bad])
+        reasons[reasons == ""] = "numerical"
+        labels, counts = np.unique(reasons, return_counts=True)
+        counts = dict(zip(labels.tolist(), counts.tolist()))
+        reason = str(labels[0]) if len(labels) == 1 else "mixed"
+        return DryRangeUnsupported(f"material {name}: thermal property support refused ({counts}); no extrapolation or implicit gap fill",
+                                   reason=reason, reason_counts=counts)
 
 @dataclass
 class Snapshot:
@@ -105,6 +174,7 @@ class CoupledModel:
         self.conductivity_convention=conductivity_convention
         self.property_reference_C=float(property_reference_C)
         self.physical_options={} if conductivity_convention=="as_measured" else dict(conductivity_convention=conductivity_convention,property_reference_C=self.property_reference_C)
+        self.physical_options["property_lookup_version"] = PROPERTY_LOOKUP_VERSION
         if thermal_liquid_gain is not None:self.physical_options["thermal_liquid_gain"]=float(thermal_liquid_gain)
         if liquid_face!="harmonic":self.physical_options["liquid_face"]=liquid_face
         if angular_sectors is not None:self.physical_options["cable_angular_sectors"]=int(angular_sectors)
@@ -178,8 +248,7 @@ class CoupledModel:
             th_eval = np.minimum(theta[sel], self.hy.phi[sel])       # pressurised cells (theta slightly above porosity) are saturated for conductivity
             kk, cc, bad = self.tables.evaluate(nm, th_eval)
             if bad.any():
-                raise DryRangeUnsupported(f"material {nm}: theta in [{th_eval[bad].min():.4f}, {th_eval[bad].max():.4f}] is outside "
-                                          f"the measured conductivity curve or inside an unsampled gap (not interpolated)")
+                raise self.tables.support_error(nm, th_eval, bad)
             cc += H.RHO_W*H.C_W*np.maximum(theta[sel]-self.hy.phi[sel],0.)
             if self.conductivity_convention=="conductive_reference" and mats[nm].get("conductivity",{}).get("type")=="measured_curve":
                 material=self.hmat[self.hy.mat_names[sel][0]]
@@ -300,7 +369,7 @@ class CoupledModel:
             if not sel.any():continue
             value=np.minimum(theta[sel],self.hy.phi[sel])
             _,cc,bad=self.tables.evaluate(name,value)
-            if bad.any():raise DryRangeUnsupported(f"material {name}: phase state outside thermal property support")
+            if bad.any():raise self.tables.support_error(name, value, bad)
             # theta above phi represents compressible water mass, not negative air.
             cc+=H.RHO_W*H.C_W*np.maximum(theta[sel]-self.hy.phi[sel],0.)
             C[sel]=cc
@@ -506,7 +575,7 @@ def find_current_limit(model: CoupledModel, T_limit_C, prior_A, *, shape_fn=None
     except H.HydroWorkLimit as e:
         return {**out,"status":"prior_load_work_budget_exceeded","error":str(e)}
     except DryRangeUnsupported as e:
-        return {**out, "status": "dry_range_unsupported_during_prior_load", "error": str(e)}
+        return {**out, "status": e.status+"_during_prior_load", "error": str(e), **e.details()}
     except Exception as e:
         return {**out, "status": "prior_load_solver_failure", "error": repr(e),
                 "note": "Numerical failure does not establish physical runaway or infeasibility."}
@@ -519,14 +588,14 @@ def find_current_limit(model: CoupledModel, T_limit_C, prior_A, *, shape_fn=None
                 cache[key] = execute_peak(model, snapshots[dt], scale(x), horizon_h, dt,
                                       stop_above=T_limit_C + 0.5)
             except (RuntimeError, ArithmeticError, ValueError) as e:
-                cache[key] = ("dry" if isinstance(e, DryRangeUnsupported) else "fail", repr(e))
-                out.setdefault("unresolved_candidates", []).append(dict(x=float(x), dt_h=dt, error=repr(e),failure_class="work_budget_exceeded" if isinstance(e,H.HydroWorkLimit) else "numerical_or_physical_refusal"))
+                cache[key] = (e.status if isinstance(e, DryRangeUnsupported) else "fail", repr(e))
+                out.setdefault("unresolved_candidates", []).append(dict(x=float(x), dt_h=dt, error=repr(e),failure_class=e.status if isinstance(e,DryRangeUnsupported) else "work_budget_exceeded" if isinstance(e,H.HydroWorkLimit) else "numerical_or_physical_refusal"))
         return cache[key]
 
     def solve_bracket(dt, guess):
         p0 = peak(0.0, dt)
         if isinstance(p0, tuple):
-            return None, "dry_range_unsupported" if p0[0] == "dry" else "solver_failure"
+            return None, p0[0] if p0[0] != "fail" else "solver_failure"
         if p0 > T_limit_C:
             return None, "infeasible_even_without_loading"
         lo, upper, hot = 0.0, float(guess), None
@@ -596,7 +665,7 @@ def find_current_limit(model: CoupledModel, T_limit_C, prior_A, *, shape_fn=None
                        plus_1_exceeds=bool((not isinstance(plus, tuple) and plus>T_limit_C) or (not isinstance(plus_coarse,tuple) and plus_coarse>T_limit_C)),
                        peak_plus_1_C=None if isinstance(plus, tuple) else plus, refinement_shrinks=0))
     except DryRangeUnsupported as e:
-        out.update(status="dry_range_unsupported", error=str(e))
+        out.update(status=e.status, error=str(e), **e.details())
     except Exception as e:
         out.update(status="solver_failure", error=repr(e))
     out["runtime_s"] = round(time.time()-started, 1)

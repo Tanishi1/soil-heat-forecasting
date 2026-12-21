@@ -11,3 +11,15 @@ Accepted for implementation: C030 reference-consistent copper resistance, C057 e
 ## CR-D003 — No silent journal migration
 
 Old simulations remain bound to their executed source and requests. Reuse completed evidence only when unaffected and explicitly justified; unfinished experiments require matching signatures. New scientific code uses new simulation/journal directories. No guard or acceptance tolerance is relaxed.
+
+## CR-D004 — Reference-consistent copper source
+
+Implemented and analytically verified: convert the assumed alpha20=.00393/K to the catalogue resistance reference, retaining its physical R(T) line. At R25 this gives .0038542637179424318/K. Catalogue changes to another reference convert again; no aluminium coefficient is changed. Matched full-window 750A replays quantify the effect without thermal-property fitting. Previous copper ratings retain their historical provenance and require targeted current-search revalidation.
+
+## CR-D005 — Exact support without extrapolation
+
+Implemented and verified: use existing fast interpolation in its previously accepted interior; fall back to the configured raw relation at valid boundaries/knots. Do not erode measured support because of table spacing. Genuine gaps and raw wet/dry limits remain enforced. Expose directional refusal reasons and bind the numerical lookup version into checkpoint signatures. Previously accepted probe values are bitwise unchanged; this is not proof of general physical validity or mesh convergence.
+
+## CR-D006 — Metadata and ensemble attribution
+
+Implemented and verified: metadata identifies threshold-accepted states, preserving old tensors/receipts/predictions byte-for-byte with correction overlays. The selected V4 seed3 remains epoch28; no retraining. Historical mean individual-seed errors remain seed-performance evidence; separately score errors of averaged predictions for actual ensembles. The 716-event original baselines and current selected-model predictions remain unchanged.

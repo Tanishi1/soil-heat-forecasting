@@ -1,0 +1,208 @@
+{
+  "copper": {
+    "alpha_applied_at25": 0.00393,
+    "expected_alpha_at25": 0.0038542637179424318,
+    "factor_at90": 1.25545,
+    "expected_factor_at90": 1.2505271416662582
+  },
+  "lookup": [
+    {
+      "dataset": "DARM_SAND",
+      "n": 150,
+      "raw_endpoints": [
+        0.0005,
+        0.35
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_SAND",
+      "n": 1500,
+      "raw_endpoints": [
+        0.0005,
+        0.35
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_SAND",
+      "n": 3000,
+      "raw_endpoints": [
+        0.0005,
+        0.35
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_SILT",
+      "n": 150,
+      "raw_endpoints": [
+        0.0004,
+        0.385
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_SILT",
+      "n": 1500,
+      "raw_endpoints": [
+        0.0004,
+        0.385
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_SILT",
+      "n": 3000,
+      "raw_endpoints": [
+        0.0004,
+        0.385
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_LOAM",
+      "n": 150,
+      "raw_endpoints": [
+        0.0004,
+        0.37
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_LOAM",
+      "n": 1500,
+      "raw_endpoints": [
+        0.0004,
+        0.37
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_LOAM",
+      "n": 3000,
+      "raw_endpoints": [
+        0.0004,
+        0.37
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_FBF",
+      "n": 150,
+      "raw_endpoints": [
+        0.0008,
+        0.405
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_FBF",
+      "n": 1500,
+      "raw_endpoints": [
+        0.0008,
+        0.405
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    },
+    {
+      "dataset": "DARM_FBF",
+      "n": 3000,
+      "raw_endpoints": [
+        0.0008,
+        0.405
+      ],
+      "raw_supported": [
+        true,
+        true
+      ],
+      "table_bad": [
+        true,
+        true
+      ]
+    }
+  ],
+  "sources": {
+    "soilsens\\src\\physics\\coupled.py": "302a9515fd632f13ca9fab856e652d9fada0e86909c82cbad8fb293d5746672d",
+    "soilsens\\src\\physics\\installation.py": "769ee18a6a17acf77b8d396cb006abc84786afbeac6d60dbcad2831cd665bbc5",
+    "proposal\\code\\07_local_ground_model\\make_examples.py": "2a87c4718872ab049b5f83547ed6301e55e24972eb32d80d83c0cbb8e20522f5"
+  },
+  "scope": "Reproduced confirmed defects before changing scientific code; raw support endpoints are valid and table masks falsely refuse them."
+}

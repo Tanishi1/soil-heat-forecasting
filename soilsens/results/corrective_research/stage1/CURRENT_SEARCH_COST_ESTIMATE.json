@@ -1,0 +1,18 @@
+{
+  "campaign": "Matched copper convention current searches",
+  "created_utc": "2026-12-20T22:14:34.476644+00:00",
+  "measured_full_replay_seconds": {
+    "corrected_alpha25": 69.54612755775452,
+    "legacy_alpha25": 82.86520552635193
+  },
+  "estimated_pair_wall_minutes": [
+    10,
+    30
+  ],
+  "estimated_storage_GB_upper": 2.0,
+  "scientific_value": "Quantify rating impact of confirmed C030 using identical guards, environment, history and coarse/refined full-horizon brackets.",
+  "cases": 2,
+  "numerical_profile": "4mm 8sectors screening; dt1h search / .25h verification",
+  "checkpoints": "12h accepted-state journals with strict source/request/config identity",
+  "scope": "Representative corrective revalidation, not population-level or field-certified ampacity evidence."
+}
