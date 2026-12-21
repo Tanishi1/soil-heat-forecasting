@@ -53,3 +53,6 @@ soilsens/scripts/record_material_findings.py -text whitespace=cr-at-eol
 soilsens/scripts/pierre_revalidate.py -text whitespace=cr-at-eol
 soilsens/scripts/finalize_stage1.py -text whitespace=cr-at-eol
 soilsens/scripts/snapshot_material_stage.py -text whitespace=cr-at-eol
+soilsens/scripts/consolidate_conductivity_campaign.py -text whitespace=cr-at-eol
+soilsens/scripts/refine_resolution_criteria.py -text whitespace=cr-at-eol
+soilsens/scripts/vapour_reference_diagnostic.py -text whitespace=cr-at-eol

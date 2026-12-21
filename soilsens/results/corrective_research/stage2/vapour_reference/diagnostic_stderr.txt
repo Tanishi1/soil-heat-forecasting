@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\vapour_reference_diagnostic.py", line 27, in <module>
+    pr,dp,rv,drv,rl,lv=reference(np.array([.01,373.1243-273.15]))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\vapour_reference_diagnostic.py", line 18, in reference
+    if np.any((T<273.16)|(T>=TC)):raise ValueError('Reference domain is triple point to below critical')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Reference domain is triple point to below critical

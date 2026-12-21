@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "path": "soilsens/scripts/consolidate_conductivity_campaign.py",
+      "archive": "analysis_sources/soilsens/scripts/consolidate_conductivity_campaign.py",
+      "sha256": "f991e5ac8ef52cda2efda6fc583431cdf9ca094851ea25344dc66e563520e5d8"
+    },
+    {
+      "path": "soilsens/scripts/refine_resolution_criteria.py",
+      "archive": "analysis_sources/soilsens/scripts/refine_resolution_criteria.py",
+      "sha256": "ebb3c15c7a46c440f978495ec0901df098b410d96181166d8bdef2dcc9a1c857"
+    },
+    {
+      "path": "soilsens/scripts/vapour_reference_diagnostic.py",
+      "archive": "analysis_sources/soilsens/scripts/vapour_reference_diagnostic.py",
+      "sha256": "b6c5a40898e5d97369d1b0d584197b55d61bf265f22b205f9bef7a55f2a25d4f"
+    }
+  ],
+  "scope": "Post-campaign reporting/reference diagnostics; production numerical sources remain bound by endpoint_correction/SOURCE_BINDINGS.json"
+}

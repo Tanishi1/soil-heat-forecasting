@@ -1,0 +1,10 @@
+{
+  "original_intended_cases": 20,
+  "preserved_common_environment_cases": 14,
+  "current_sand_preflight_admissible": 12,
+  "selected_environment_examples": 2,
+  "declared_scenarios": 9,
+  "successful": 9,
+  "source_population_register": "soilsens\\results\\framework_20261217\\engineering_population\\case_admissibility.csv",
+  "source_population_sha256": "bcb4fc0bbde044f242c1b9d49080879c767cbf7b2392a11f2072d437ee157c2a"
+}

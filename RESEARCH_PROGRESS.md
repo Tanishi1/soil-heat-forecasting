@@ -1,24 +1,39 @@
 # Corrective research progress
 
-- Branch `codex/corrective-research`; main, UI and previous correction branch preserved.
-- Stage0 complete: pre-correction tag, all-file inventory, critical hashes, all86 findings, original233 tests.
-- Stage1 complete at `corrective-stage1-verified` (`1bed54a7`): C030/C057/C067 and ensemble attribution;259 tests; full matched copper750A peak89.472019→89.007601C; current751.462698→752.850652A. Weights/predictions unchanged; V4 epoch28; no research-model retraining.
-- Stage2 source reconciliation and C055 endpoint correction verified:264 full tests,40 targeted,11 backend checks. Complete matched endpoint replay unchanged. True sand wet endpoint .3525; wet failures .3680/.3832 remain unsupported. Small table-stencil effect retained in evidence, not hidden.
-- Pierre reproduced377/845 above sand phi;387 historical altered readings; no observations changed. Site-specific material support remains inadequate.
-- Primary field measurement temperature unresolved. Related tank20C evidence is separately scoped. Clay descriptor, dry-range laws, variable enthalpy, loam/silt discrepancies and other Stage2 issues remain open.
+## Verified checkpoint
 
-## Resume safely
+- Branch: `codex/corrective-research`. Original `main`, `codex/physics-audit-corrections` and `UI` preserved.
+- Stage0 complete: `64884e0e`, tag `corrective-research-pre-correction`; baseline233 tests, exact original tree/model/data reference, all86 findings.
+- Stage1 complete: `1bed54a7`, tag `corrective-stage1-verified`. C030/C057/C067 and historical ensemble attribution corrected.259 tests. Full96h+72h matched copper750A peak89.472019→89.007601C; guarded permissible current751.462698→752.850652A. Actual selected V4 seed3 weights remain epoch28; no research-model retraining.
+- Adopted C055 source-endpoint correction: `fef069f7`;264 tests,11 additional existing backend/integration checks; full matched endpoint replay unchanged. Raw sand support ends .3525, not rounded .35. True wet failures .3680/.3832 remain outside support. Small lookup-stencil effects are quantified and old evidence retained.
+- C005 campaign complete: `stage2/C005_v3`, nine full-duration successes, six screening and three reference-grid controls. Fine-grid Fairhope10/20/30C peaks87.308391/89.069017/92.019260C. Maximum tested two-level temperature-trajectory difference .167956C. No reference temperature chosen from outcomes.
+- Population accounting: original20 intended cases→14 preserved common-environment cases→12 current conservative preflight-admissible→two selected sensitivity examples. This does not increase the prior n=4 matched forecast-rating population.
+- C020/C021 diagnostic: authoritative saturation-property comparisons, a few-ppm derivative-step difference and quantified high-temperature correlation/fluid approximations. No production thermodynamics change.
+- Pierre reproduced377/845 above assigned sand phi and387 historical altered readings. Raw observations untouched; site-specific coupled assessment remains unsupported.
+- Every C001–C086 now has specific acceptance criteria, original provenance, status and remaining uncertainty. No unresolved item is hidden or marked scientifically established because a test passes.
 
-Read `soilsens/results/corrective_research/stage2/ENDPOINT_CORRECTION_RESULTS.md` and `CURRENT_IMPLEMENTED_CONFIGURATION.json`, then the86-row resolution register. Use new output directories when source or requests change. Do not enter Stage1 journals with Stage2 source or restore the old source archive over new work. All current jobs are complete unless a subsequent campaign status states otherwise. Check running processes before launching a duplicate numerical worker.
+## Exact continuation point
 
-Next: controlled conductivity-reference alternatives across matched environments/load conditions and reference-grid checks; continue Stage2 independently supported material/constitutive work before Stages3–9. No UI work or branch merge is authorized. Journal/manuscript completion is not claimed.
+There are no active research numerical workers after this checkpoint. C005's transient GitHub500 error and successful push retry are retained; completed simulations were skipped on resume. All current numerical requests are terminal. Partial journals and original sources remain available; do not rerun completed campaigns without a changed scientific reason.
 
-## Prepared next campaign — C005
+Read these files before continuing:
 
-Nine source/data-bound requests are frozen at `soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json`: Fairhope reference case and highest issue-moisture admissible comparison (Northgate), three reference temperatures, plus Fairhope reference-grid controls. Two earlier unexecuted preparations are explicitly superseded and retained. Cost/value estimate is in the request. Launch/resume:
+1. `soilsens/results/corrective_research/stage2/ENDPOINT_CORRECTION_RESULTS.md`
+2. `soilsens/results/corrective_research/stage2/conductivity_results/CONDUCTIVITY_REFERENCE_RESULTS.md`
+3. `soilsens/results/corrective_research/stage2/vapour_reference/REFERENCE_PROPERTY_RESULTS.md`
+4. `soilsens/results/corrective_research/stage2/CURRENT_IMPLEMENTED_CONFIGURATION.json`
+5. `CONSTANTS_RESOLUTION_REGISTER.csv` and `SCIENTIFIC_DECISIONS.md`
+
+Continue Stage2: independent native/backfill characterization and consistent thermal/hydraulic properties (C001-C004), conductivity measurement convention (C005), material-specific dry-range transport/constitutive applicability (C006-C022), and temperature-dependent enthalpy/capacity (C029/C033-C034). Original field method full text and dry-range measurements remain evidence gaps; do not fit parameters solely to Darmstadt error. C005 scenarios bound a sensitivity, not the true measurement protocol. Loam/silt, prehistory, rainfall and wet-front limitations remain open.
+
+Then proceed sequentially through Stages3-9, reusing unaffected verified evidence. Main's environmental716-event evidence and frozen GRUr predictions remain valid; historical copper/current outputs retain old-version provenance and cannot be relabelled as the final upgraded model. No UI changes, main merge, certification or journal-readiness claim.
+
+## Reproduction and journal rules
+
+Use Python3.12 with `-X utf8 -B` and one BLAS/OpenMP thread. New source/parameters require new output directories. Old source-bound journals must not migrate silently. Stage1 exact source archive and Stage2 source bindings remain separate. To regenerate current C005 tables without rerunning simulations:
 
 ```powershell
-python -X utf8 -B soilsens/scripts/conductivity_reference_campaign.py --out soilsens/results/corrective_research/stage2/C005_v3 --checkpoint --push
+python -X utf8 -B soilsens/scripts/consolidate_conductivity_campaign.py --campaign soilsens/results/corrective_research/stage2/C005_v3 --out soilsens/results/corrective_research/stage2/conductivity_results
 ```
 
-The worker writes12h accepted-state journals, complete-only metrics/failure classifications and `LIVE_STATUS.json`, commits completed cases and pushes only the corrective branch. Check process state before launching; never start two workers on the same journal. Source/data mismatch requires a new directory. No Tref is selected automatically. Current numerical source must remain fixed during this campaign.
+The original source reconciliation is pre-correction evidence; do not overwrite it with a post-correction rerun. `CURRENT_IMPLEMENTED_CONFIGURATION.json` describes implemented source corrections and retained assumptions, not completion of all material validation or of the research release.

@@ -31,3 +31,7 @@ Adopted after source-level failing cases, numerical verification and complete ma
 ## CR-D008 — Bound conductivity-reference alternatives without choosing by fit
 
 C005 remains unresolved for the field workbook. A distinct tank primary study supports apparent conductivity at20C for that study; no field temperature is invented. Predeclare10/20/30C scenarios on the corrected source, two environment regimes selected without cable errors, and fine-grid controls. Cases remain hypothetical installations driven by observed environments, with full exclusion and failure denominators. Scenario spread is not a probabilistic interval. Do not select a reference temperature from these outcomes.
+
+## CR-D009 — Separate thermodynamic diagnostic accuracy from model adoption
+
+Reference saturation-property checks quantify C020/C021 without changing production functions. The finite derivative step contributes only a few ppm relative to its analytic correlation; empirical/ideal-fluid approximations have larger reference differences at high temperature. This does not establish their end-to-end cable effect. Retain the current source during controlled scenarios; any later fluid-property adoption must preserve phase storage, transported enthalpy and conservation consistently. The IAPWS primary release and its unrestricted publication permission are archived.

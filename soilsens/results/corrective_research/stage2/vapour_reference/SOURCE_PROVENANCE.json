@@ -1,0 +1,9 @@
+{
+  "url": "https://iapws.org/public/documents/6dGkr/Supp-sat.pdf",
+  "sha256": "a10d38d73339b0713c86cfac88f9adcba137202167ccdfa1cd58238c438361d7",
+  "release": "IAPWS SR1-86(1992)",
+  "reproduction_permission": "Unrestricted publication allowed in all countries.",
+  "permission_location": "Page1, visually checked",
+  "equations": "Pages3-4 Eq1-3; rounded independent checks Table1 page7",
+  "production_physics_changed": false
+}
