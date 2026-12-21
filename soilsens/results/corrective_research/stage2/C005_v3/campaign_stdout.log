@@ -1,0 +1,12 @@
+COMPLETED C18_s_T10 {'status': 'ok', 'completed_h': 72.0, 'peak_C': 87.19048722195956, 'final_near_theta': 0.09888941108370985, 'near_drying_drop': 0.02627031515425854, 'max_water_relative': 7.060171460250662e-11, 'max_abs_energy_J_m': 2.0691222744062543e-06, 'cpu_s': 66.359375, 'wall_s': 66.91973304748535, 'restored_segments': 0}
+diff --git a/soilsens/results/corrective_research/stage2/C005_v3/C18_s_T10/COMPLETED.json b/soilsens/results/corrective_research/stage2/C005_v3/C18_s_T10/COMPLETED.json
+new file mode 100644
+index 00000000..0c69fd8f
+COMPLETED C18_s_T20 {'status': 'ok', 'completed_h': 72.0, 'peak_C': 89.0076014609323, 'final_near_theta': 0.09795606218509106, 'near_drying_drop': 0.027160132538084636, 'max_water_relative': 7.05796324652797e-11, 'max_abs_energy_J_m': 2.0279258023947477e-06, 'cpu_s': 65.421875, 'wall_s': 66.02238655090332, 'restored_segments': 0}
+diff --git a/soilsens/results/corrective_research/stage2/C005_v3/C18_s_T20/COMPLETED.json b/soilsens/results/corrective_research/stage2/C005_v3/C18_s_T20/COMPLETED.json
+new file mode 100644
+index 00000000..0075b8de
+COMPLETED C18_s_T30 {'status': 'ok', 'completed_h': 72.0, 'peak_C': 92.0143012334909, 'final_near_theta': 0.09628440359511813, 'near_drying_drop': 0.028755945013942144, 'max_water_relative': 7.054294166989321e-11, 'max_abs_energy_J_m': 1.5961122699081898e-06, 'cpu_s': 74.828125, 'wall_s': 75.92199492454529, 'restored_segments': 0}
+diff --git a/soilsens/results/corrective_research/stage2/C005_v3/C18_s_T30/COMPLETED.json b/soilsens/results/corrective_research/stage2/C005_v3/C18_s_T30/COMPLETED.json
+new file mode 100644
+index 00000000..9e9d1fae

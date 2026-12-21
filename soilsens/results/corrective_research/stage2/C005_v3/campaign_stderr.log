@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\conductivity_reference_campaign.py", line 117, in <module>
+    p.add_argument('--prepare-only',action='store_true');p.add_argument('--checkpoint',action='store_true');p.add_argument('--push',action='store_true');main(p.parse_args())
+                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\conductivity_reference_campaign.py", line 112, in main
+    if a.checkpoint:checkpoint(a.out,a.push)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\conductivity_reference_campaign.py", line 73, in checkpoint
+    if result.returncode:raise RuntimeError('Push failed; local evidence and commit preserved')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Push failed; local evidence and commit preserved
