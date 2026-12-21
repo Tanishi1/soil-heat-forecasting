@@ -1,0 +1,31 @@
+{
+  "scope": "Existing productionVG continuation is separate from the exploratoryPDI fits;no production source or values changed.",
+  "hydro_sha256": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce",
+  "liquid_capillary_exponent": 0.5,
+  "materials": {
+    "sand": {
+      "alpha": 3.2050571081340387,
+      "n": 1.648248212537804,
+      "fit_RMS_log10_suction": 0.309947192402682,
+      "gas_tortuosity": 0.66
+    },
+    "silt": {
+      "alpha": 0.11860960916156911,
+      "n": 1.41936216698417,
+      "fit_RMS_log10_suction": 0.08087513190446413,
+      "gas_tortuosity": 0.66
+    },
+    "loam": {
+      "alpha": 0.6867877051246455,
+      "n": 1.2074764689580821,
+      "fit_RMS_log10_suction": 0.3162202332283269,
+      "gas_tortuosity": 0.66
+    },
+    "fbf": {
+      "alpha": 0.3436167704322366,
+      "n": 1.339576718716669,
+      "fit_RMS_log10_suction": 0.5819950584824327,
+      "gas_tortuosity": 0.66
+    }
+  }
+}

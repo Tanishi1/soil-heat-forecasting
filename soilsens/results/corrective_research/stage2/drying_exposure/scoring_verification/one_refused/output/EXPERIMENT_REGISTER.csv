@@ -1,0 +1,4 @@
+variant,status,completed_h,full_horizon_metrics_valid,error
+fixed600,failed_or_refused,144.0,False,
+integrated600,active_or_incomplete,,False,
+integrated2400,active_or_incomplete,,False,

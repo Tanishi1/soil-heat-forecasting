@@ -1,0 +1,10 @@
+{
+  "attempt": "attempt002",
+  "issue": "t_480h_2f48a7313446/issue.npz",
+  "issue_sha256": "61ee380d1c2f17fb9109228e878e4aaebc4257b20936942f765ca0e514800552",
+  "records": "t_480h_2f48a7313446/prefix.csv",
+  "records_sha256": "178174eae220a6c6b96f4d50e7f218f90b2cf2b708e07bec3fc88260ee9472eb",
+  "state": "t_480h_2f48a7313446/state.npz",
+  "state_sha256": "2f48a73134468cc817fa708fa446d94c9c14dd2d62f07011153abcc2bbc3178c",
+  "t_h": 480.0
+}

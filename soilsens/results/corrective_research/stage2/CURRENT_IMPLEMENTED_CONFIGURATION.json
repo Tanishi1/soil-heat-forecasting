@@ -155,7 +155,7 @@
     "C016 explicit conductivity/provenance or refusal for missing-K materials"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "330 complete live tests;97 unchanged frozen inputs;construction full controls terminal;840h exposure active",
+  "verification": "337 complete live tests;corrected0.5 diagnostic downstream verified;97 frozen inputs unchanged;840h controls active",
   "available_verified_alternatives": {
     "integrated_capacity": {
       "version": "porous_integrated_cs20_70_v1",
@@ -172,5 +172,9 @@
     "darmstadt_storage_table_controls": "--heat-storage fixed_reference|integrated_capacity and --hydraulic-table-nodes;default600/fixed unchanged.840h verification active;see drying_exposure/PROTOCOL_AND_RESUME.md"
   },
   "source_accounting": "Raw retention-versus-porosity counts and generic/published assignment provenance are exposed;no physical data or filter change",
-  "material_applicability": "API applies specified hypothetical library-material installations;station-specific native properties are not supplied/inferred"
+  "material_applicability": "API applies specified hypothetical library-material installations;station-specific native properties are not supplied/inferred",
+  "production_capillary_mualem_exponent": 0.5,
+  "laboratory_only_alternatives": {
+    "PDI": "Implemented and constitutively verified;not integrated/enabled.Only corrected_results0.5 is current diagnostic evidence;see pdi_laboratory/LABORATORY_RESULTS.md"
+  }
 }

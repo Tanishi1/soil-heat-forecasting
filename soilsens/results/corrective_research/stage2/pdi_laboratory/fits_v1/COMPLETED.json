@@ -1,0 +1,9 @@
+{
+  "status": "complete_laboratory_diagnostic",
+  "materials": 4,
+  "retention_fits": 16,
+  "CPU_s": 6.8125,
+  "model_adopted": false,
+  "independent_field_validation": false,
+  "protocol_sha256": "748982a95690936f336b6b3bfedab9ef2b3c5a84ebb5d870fbe5c11628948ea1"
+}

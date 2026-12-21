@@ -1,0 +1,14 @@
+BOUND 1.001 fit n 1.0010000000000001 Kcap_sat 0.042520992546484
+BOUND 1.00001 fit n 1.0000100000000003 Kcap_sat 423.3752336564833
+BOUND 1.0000001 fit n 1.0000001000000003 Kcap_sat 4233570.380260202
+{
+  "max_abs_algebraic_water_change": 2.4980018054066022e-15,
+  "maximum_log10K_prediction_change": 0.0035003595615776817,
+  "capillary_scale_ratio": 99564241.7244155,
+  "source_sha256": {
+    "soilsens\\scripts\\pdi_bound_sensitivity.py": "904c4346685c98fc3e1f3c12c396a51a2a23be7895cc4beb79ab73e21069cdcd",
+    "soilsens\\experiments\\soil\\pdi_constitutive_probe.py": "9887fc78a528fdc2db3a98641276e2a8629e6ccdfc2438732c5a246984f35176",
+    "soilsens\\scripts\\fit_pdi_laboratory.py": "ef2b4abd9db59a40d7342db8fdb558e01b2b260577dbc4778216de0c411c3c48"
+  },
+  "interpretation": "Numerical lower bounds are not measured n. Bound-hitting fits and unstable inferred saturated capillary scale cannot establish a physically identified loam model. This remains a laboratory-only alternative,not a production correction."
+}

@@ -1,0 +1,52 @@
+{
+  "temperature_analytic": {
+    "n": 3,
+    "MAE": 1.0,
+    "RMSE": 1.0,
+    "bias": 1.0,
+    "peak_error": 1.0,
+    "evaluated_timestamps_sha256": "2c89cf54de043428f9e50868c9e674ad293a360494ea5b8e81573fd81f93ff07"
+  },
+  "moisture_analytic": {
+    "n": 4,
+    "MAE": 0.009999999999999995,
+    "RMSE": 0.009999999999999995,
+    "bias": -0.009999999999999995,
+    "peak_error": -0.009999999999999995,
+    "evaluated_timestamps_sha256": "152651f3c0ac9db64be239f8bca850f1ea9de73564cf3c41a903b1b94f05bc97"
+  },
+  "gates": [
+    {
+      "fixture": "all_pending",
+      "gate": {
+        "complete_matched_cases": 0,
+        "requested": 3,
+        "comparison_ready": false,
+        "reason": "No full-window comparison or figure produced until all three matched controls are complete and valid."
+      },
+      "full_scores_and_plots_absent": true
+    },
+    {
+      "fixture": "one_complete",
+      "gate": {
+        "complete_matched_cases": 1,
+        "requested": 3,
+        "comparison_ready": false,
+        "reason": "No full-window comparison or figure produced until all three matched controls are complete and valid."
+      },
+      "full_scores_and_plots_absent": true
+    },
+    {
+      "fixture": "one_refused",
+      "gate": {
+        "complete_matched_cases": 0,
+        "requested": 3,
+        "comparison_ready": false,
+        "reason": "No full-window comparison or figure produced until all three matched controls are complete and valid."
+      },
+      "full_scores_and_plots_absent": true
+    }
+  ],
+  "analysis_source_sha256": "def95aaafc5a2ef1a5917828d9399d82f36c6332516db92576264450bbf89f02",
+  "scope": "Synthetic analysis self-checks only;not physical simulations or independent experimental cases."
+}

@@ -1,5 +1,13 @@
 # Corrective research progress
 
+## Verified0.5 diagnostics;active full-exposure controls
+
+337 live tests pass. The exploratory laboratory pipeline now uses capillary connectivity0.5 throughout every current fit,K prediction,score,figure and bound calculation;the downstream consolidator rejects any other value. Earlier0.66 comparisons are preserved and superseded. Production always used0.5;its temperature/ampacity results and the running840h cases were unaffected. Read stage2/pdi_laboratory/LABORATORY_RESULTS.md and corrected_results/DOWNSTREAM_VERIFIED.json.
+
+PDI remains a diagnostic,not an adopted production correction. SandK representation improves in the conditional laboratory comparison;loam/siltK does not. Loam's extrapolated capillary scale varies by about1e8 under numerical-bound changes while measured-range predictions barely change. Do not insert that unidentifiable scale into the solver. The separate productionVG loam fit is not at the exploratory bound.
+
+Three840h C029/C014 runs remain ACTIVE with source-bound24h journals and immutable checkpoint_002 backups. Read their actual latest pointers before resuming;do not restart accepted computation or compare prefixes against complete history. All97 frozen inputs remain unchanged. Stage2 is OPEN;no UI work,GRU retraining,main merge or final freeze.
+
 ## Active Stage2 drying exposure and verified material scope
 
 330 live backend/original-solver tests pass. C002/C004 API scope is explicit:hypothetical library-material installations,not station-characterized soils;the metadata-only change preserves AST/numerical controls and97 frozen inputs. C029/C014 are exposed in the Darmstadt runner,whose default24h replay is exact. Three full840h controls are ACTIVE with immutable24h recovery receipts;checkpoint_001 preserves accepted prefixes and source identities. Read stage2/drying_exposure/PROTOCOL_AND_RESUME.md. Interruption recovery reused120h(fixed600) and72h(both integrated) prefixes. No full-horizon result or convergence claim yet;Stage2 stays OPEN.

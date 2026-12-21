@@ -70,3 +70,12 @@ Eleven full controls and325 tests verify explicit source-based construction opti
 ## CR-D016 — Station environments do not characterize native materials
 
 Current coupled API labels every outcome as a specified hypothetical installation and exposes the assigned native proxy. No site characterization is inferred from station names or observations. Source-metadata AST identity and independent API replay prove numerics unchanged;330 tests pass. Pierre remains unsupported. Severe-drying storage/table exposure is separate active numerical evidence,not a physical parameter fit.
+
+
+## CR-D017 — Correct diagnostic connectivity;do not promote unidentified loam scales
+
+337 live tests pass. The exploratory laboratory pipeline now uses capillary connectivity0.5 throughout every current fit,K prediction,score,figure and bound calculation;the downstream consolidator rejects any other value. Earlier0.66 comparisons are preserved and superseded. Production always used0.5;its temperature/ampacity results and the running840h cases were unaffected. Read stage2/pdi_laboratory/LABORATORY_RESULTS.md and corrected_results/DOWNSTREAM_VERIFIED.json.
+
+PDI remains a diagnostic,not an adopted production correction. SandK representation improves in the conditional laboratory comparison;loam/siltK does not. Loam's extrapolated capillary scale varies by about1e8 under numerical-bound changes while measured-range predictions barely change. Do not insert that unidentifiable scale into the solver. The separate productionVG loam fit is not at the exploratory bound.
+
+Three840h C029/C014 runs remain ACTIVE with source-bound24h journals and immutable checkpoint_002 backups. Read their actual latest pointers before resuming;do not restart accepted computation or compare prefixes against complete history. All97 frozen inputs remain unchanged. Stage2 is OPEN;no UI work,GRU retraining,main merge or final freeze.

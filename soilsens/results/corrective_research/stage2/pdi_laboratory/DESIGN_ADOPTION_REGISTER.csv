@@ -1,0 +1,5 @@
+id,change,diagnosed,implemented,verified,integrated,enabled,disposition
+PDI-D01,Source-based capillary+film formulation,True,True,True,False,False,Laboratory diagnostic only;no production promotion
+PDI-D02,Liquid connectivity0.5 correction,True,True,True,True,True,Enabled in diagnostic downstream pipeline;production already0.5
+PDI-D03,Treat loam fitted saturated capillary scale as measured physical parameter,True,False,False,False,False,Rejected:about1e8 bound sensitivity with nearly identical data-range curves
+PDI-D04,Transfer one PDI formulation to all materials,True,False,False,False,False,"Unresolved/not adopted:mixedK evidence,source pairing and wet extrapolation"

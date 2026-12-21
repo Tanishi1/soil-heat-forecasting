@@ -1,0 +1,11 @@
+{
+  "max_abs_algebraic_water_change": 2.4980018054066022e-15,
+  "maximum_log10K_prediction_change": 0.003488191165919474,
+  "capillary_scale_ratio": 99554664.09121737,
+  "source_sha256": {
+    "soilsens\\scripts\\pdi_bound_sensitivity.py": "912cf62c2d18caa0ba386446da742c8466bd87293b5179667a5e2db1055dde10",
+    "soilsens\\experiments\\soil\\pdi_constitutive_probe.py": "9cd87fd8f5e00699bd0f5f4547366e5809c81da54ccbfce55faec9fe8661a6fe",
+    "soilsens\\scripts\\fit_pdi_laboratory.py": "62728ac50558451ad57c93fd4d368e4713e1cda3edf89dc2f27dcd79aea246c4"
+  },
+  "interpretation": "Numerical lower bounds are not measured n. Bound-hitting fits and unstable inferred saturated capillary scale cannot establish a physically identified loam model. This remains a laboratory-only alternative,not a production correction."
+}

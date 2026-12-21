@@ -1,0 +1,34 @@
+{
+  "tests": 337,
+  "capillary_connectivity": 0.5,
+  "all_downstream_outputs_verified": true,
+  "inputs_verified_unchanged": 97,
+  "physical_solver_changed": false,
+  "model_adopted": false,
+  "active_accepted_prefixes": [
+    {
+      "variant": "fixed600",
+      "accepted_h": 648.0,
+      "attempt": "attempt002",
+      "state_sha256": "a1a171fb2c34c23e23a5915755bb95042ac8968d3a7d7b10f0a6e69348cfb416",
+      "scope": "Accepted prefix,not a full840h result"
+    },
+    {
+      "variant": "integrated600",
+      "accepted_h": 504.0,
+      "attempt": "attempt002",
+      "state_sha256": "9fb93ad37f11fc408e199fa18c72ca0a180dbdf727d984ae74068c47f386355c",
+      "scope": "Accepted prefix,not a full840h result"
+    },
+    {
+      "variant": "integrated2400",
+      "accepted_h": 480.0,
+      "attempt": "attempt002",
+      "state_sha256": "2f48a73134468cc817fa708fa446d94c9c14dd2d62f07011153abcc2bbc3178c",
+      "scope": "Accepted prefix,not a full840h result"
+    }
+  ],
+  "corrected_results": "pdi_laboratory/corrected_results",
+  "lab_report_sha256": "8056e0056d7000deff1a989e6190465d86652360dd8cb61be2cc09360818313d",
+  "active_scope": "840h requests remain active;checkpoint_002 is an immutable accepted-prefix backup,not full validation."
+}

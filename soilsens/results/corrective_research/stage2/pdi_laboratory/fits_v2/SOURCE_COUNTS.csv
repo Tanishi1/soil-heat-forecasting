@@ -1,0 +1,5 @@
+material,phi,phi_source,raw_retention,admissible_retention,above_porosity,excluded_retention
+sand,0.391,"Verschaffel-Drefke et al. 2021, Energies 14(23):7 (TUdatalib-665), workbook sheet 'Basic Bedding Properties'",206,206,0,0
+silt,0.35600000000000004,"Verschaffel-Drefke et al. 2021, Energies 14(23):7 (TUdatalib-665), workbook sheet 'Basic Bedding Properties'",205,110,94,95
+loam,0.364,"Verschaffel-Drefke et al. 2021, Energies 14(23):7 (TUdatalib-665), workbook sheet 'Basic Bedding Properties'",204,159,44,45
+fbf,0.40399999999999997,"Verschaffel-Drefke et al. 2021, Energies 14(23):7 (TUdatalib-665), workbook sheet 'Basic Bedding Properties'",204,204,0,0

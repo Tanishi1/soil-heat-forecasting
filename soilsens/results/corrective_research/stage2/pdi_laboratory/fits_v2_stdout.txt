@@ -1,0 +1,33 @@
+FIT_COMPLETED sand vg all 0.657619525239933
+FIT_COMPLETED sand vg wet_only 0.5867624235088206
+FIT_COMPLETED sand pdi all 0.5110451561011979
+FIT_COMPLETED sand pdi wet_only 0.5081062092788775
+FIT_COMPLETED silt vg all 0.017296814316908965
+FIT_COMPLETED silt vg wet_only 0.017093581514456627
+FIT_COMPLETED silt pdi all 0.015887574500439393
+FIT_COMPLETED silt pdi wet_only 0.015106436963976642
+FIT_COMPLETED loam vg all 0.13550535987470558
+FIT_COMPLETED loam vg wet_only 0.06929663247816761
+FIT_COMPLETED loam pdi all 0.016822860101906586
+FIT_COMPLETED loam pdi wet_only 0.013732568855659608
+FIT_COMPLETED fbf vg all 0.04792594460054047
+FIT_COMPLETED fbf vg wet_only 0.04524868613023358
+FIT_COMPLETED fbf pdi all 0.04586302729382245
+FIT_COMPLETED fbf pdi wet_only 0.04527691690467705
+material family              quantity  common_points  unsupported_points  log10K_n  log10K_MAE  log10K_RMSE  log10K_bias
+    sand     vg                liquid             30                   4        30    0.347424     0.717598    -0.334621
+    sand     vg liquid_plus_vapour20C             30                   4        30    0.345560     0.710679    -0.332757
+    sand    pdi                liquid             30                   0        30    0.249377     0.275634    -0.249377
+    sand    pdi liquid_plus_vapour20C             30                   0        30    0.249357     0.275618    -0.249357
+    silt     vg                liquid            104                   0       104    0.277765     0.320662    -0.275317
+    silt     vg liquid_plus_vapour20C            104                   0       104    0.277762     0.320655    -0.275314
+    silt    pdi                liquid            104                   0       104    0.301793     0.340730    -0.300756
+    silt    pdi liquid_plus_vapour20C            104                   0       104    0.301791     0.340726    -0.300754
+    loam     vg                liquid             97                   0        97    0.163969     0.220936    -0.068037
+    loam     vg liquid_plus_vapour20C             97                   0        97    0.163966     0.220916    -0.068033
+    loam    pdi                liquid             97                   0        97    0.221995     0.248501    -0.197075
+    loam    pdi liquid_plus_vapour20C             97                   0        97    0.221995     0.248499    -0.197074
+     fbf     vg                liquid              9                   0         9    0.170720     0.348452     0.170720
+     fbf     vg liquid_plus_vapour20C              9                   0         9    0.170721     0.348454     0.170721
+     fbf    pdi                liquid              9                   0         9    0.166108     0.336822     0.166108
+     fbf    pdi liquid_plus_vapour20C              9                   0         9    0.166109     0.336824     0.166109

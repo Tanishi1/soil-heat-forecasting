@@ -1,0 +1,6 @@
+{
+  "complete_matched_cases": 1,
+  "requested": 3,
+  "comparison_ready": false,
+  "reason": "No full-window comparison or figure produced until all three matched controls are complete and valid."
+}

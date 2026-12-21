@@ -16,7 +16,7 @@
       "verified_search_table": "soilsens/results/corrective_research/stage1/COPPER_SEARCH_VERIFIED.csv"
     },
     "2": {
-      "status": "330_tests_material_scope_verified_840h_exposure_active_stage2_open",
+      "status": "337_tests_corrected0.5_laboratory_diagnostic_verified_840h_active_stage2_open",
       "path": "soilsens/results/corrective_research/stage2",
       "endpoint_report_sha256": "aec9b6f1215d08d6b46c1970de2704912dfe5bd65d2a888475c7ecd8b11d5a06",
       "conductivity_campaign": "soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json",
@@ -83,7 +83,37 @@
             "state_sha256": "e7a7d9b9ea71b5ca14ae29fcda85db9302b9b9c20e26260df0e155e2f4e407c6",
             "status": "accepted_prefix_not_full_result"
           }
+        ],
+        "latest_immutable_checkpoint": "soilsens/results/corrective_research/stage2/drying_exposure/checkpoint_002/CHECKPOINT.json",
+        "latest_accepted_prefixes": [
+          {
+            "variant": "fixed600",
+            "accepted_h": 648.0,
+            "attempt": "attempt002",
+            "state_sha256": "a1a171fb2c34c23e23a5915755bb95042ac8968d3a7d7b10f0a6e69348cfb416",
+            "scope": "Accepted prefix,not a full840h result"
+          },
+          {
+            "variant": "integrated600",
+            "accepted_h": 504.0,
+            "attempt": "attempt002",
+            "state_sha256": "9fb93ad37f11fc408e199fa18c72ca0a180dbdf727d984ae74068c47f386355c",
+            "scope": "Accepted prefix,not a full840h result"
+          },
+          {
+            "variant": "integrated2400",
+            "accepted_h": 480.0,
+            "attempt": "attempt002",
+            "state_sha256": "2f48a73134468cc817fa708fa446d94c9c14dd2d62f07011153abcc2bbc3178c",
+            "scope": "Accepted prefix,not a full840h result"
+          }
         ]
+      },
+      "PDI_laboratory": {
+        "report": "soilsens/results/corrective_research/stage2/pdi_laboratory/LABORATORY_RESULTS.md",
+        "capillary_connectivity": 0.5,
+        "production_adopted": false,
+        "artifact_manifest_sha256": "5843be23eeb566bc7357403181fa779983a2c5a15f9d83568f53581c4895171d"
       }
     }
   },

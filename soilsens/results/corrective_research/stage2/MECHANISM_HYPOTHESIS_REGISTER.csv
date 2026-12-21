@@ -1,0 +1,7 @@
+id,hypothesis,status,evidence,path
+H-C033,Omitted catalogue tape supplies missing thermal resistance,Ruled out within testedSouthwire template,Source-based tape lowers peak about0.91C at1mm64;not a Darmstadt transfer,cable_inventory/CABLE_INVENTORY_RESULTS.md
+H-C034,Nominal-metal capacity accounts for large sustained thermal bias,Not supported within tested template,Fast transient effect up to0.494C;72h peaks only0.009-0.015C,cable_inventory/CABLE_INVENTORY_RESULTS.md
+H-C029,Integrated sensible enthalpy materially changes full840h drying/rainfall,Active controlled exposure,72h effects small;no full840h conclusion yet,drying_exposure/PROTOCOL_AND_RESUME.md
+H-C014,Hydraulic table refinement changes severe drying/rainfall,Active controlled exposure,600/2400-node pair in progress;do not score prefix against full history,drying_exposure/PROTOCOL_AND_RESUME.md
+H-PDI,Film transport gives a uniformly better independently parameterized material model,Mixed conditional laboratory evidence;not adopted,Sand improves;K silt/loam worsen;source pairing and extrapolation unresolved,pdi_laboratory/LABORATORY_RESULTS.md
+H-PDI-LOAM,Exploratory loam parameters are uniquely identified by current curves,Rejected as a unique parameter interpretation,About1e8 capillary-scale change from numerical bound;K curves nearly invariant,pdi_laboratory/corrected_results/LOAM_BOUND_SENSITIVITY.csv

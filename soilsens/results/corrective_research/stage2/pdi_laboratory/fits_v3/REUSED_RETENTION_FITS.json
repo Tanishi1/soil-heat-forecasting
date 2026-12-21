@@ -1,0 +1,181 @@
+{
+  "records": [
+    {
+      "source": "fits_v2/fbf_pdi_all.json",
+      "source_sha256": "13314603a15d3b654aca4af220e44094aeb0f9a2af67a16ca2d50cfb54078bf7",
+      "target": "fbf_pdi_all.json",
+      "target_sha256": "d67f9795acf33c6c52ecc044ce2a83d0fc19c81d80e07f46ecc13cb00ff25adb",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/fbf_pdi_wet_only.json",
+      "source_sha256": "73ed5df2312918e2ea0207a74567eff644c7261102ff86640a7a5c1628a2c5d6",
+      "target": "fbf_pdi_wet_only.json",
+      "target_sha256": "19fedc7d1092c154fd21adc28c70501fdbeebfadff2c8008554a30752d249169",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/fbf_vg_all.json",
+      "source_sha256": "7163688a4cef8c4a845bf51cb2059ad6d7feb45ff063294daf59799d9abc0d30",
+      "target": "fbf_vg_all.json",
+      "target_sha256": "e72b9fe6c208c08454c7da69728bb5564f3abcc1a10c6086d1274ed8d9c6e457",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/fbf_vg_wet_only.json",
+      "source_sha256": "33bd845053e9f2787f9f314519c1d2214b1fae216dba428c56b3ba9636ff764e",
+      "target": "fbf_vg_wet_only.json",
+      "target_sha256": "36d2e0faf882d312815e8a075ab40fd9360c0542810bd8ab440bd350e861bcf8",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/loam_pdi_all.json",
+      "source_sha256": "4efe54e3ae5e1f634423c06de4b25da7f830cd31a6622c6b946f8365f55c463f",
+      "target": "loam_pdi_all.json",
+      "target_sha256": "92183f80422e28399dc19ca97a02f296cf41ef9790a5c2e1a6a2329eb9404f25",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/loam_pdi_wet_only.json",
+      "source_sha256": "cc16a9c94bdf27d97627fd8435a48360ec8889b8e54a98b203d0644043fb9283",
+      "target": "loam_pdi_wet_only.json",
+      "target_sha256": "14bf00e974ff9874a60757f4fd20712787a8e21957a6ea09eacbbc0096d3f10c",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/loam_vg_all.json",
+      "source_sha256": "c99bc6eabf7b12cced6353bf31231fc58fdd55502e7503d4468898e523096303",
+      "target": "loam_vg_all.json",
+      "target_sha256": "1006575db1e16e8d5ad8a8579606b93cf26d4659a8abae1276b926352d2c4bfb",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/loam_vg_wet_only.json",
+      "source_sha256": "b8eddc594fb3ba1efe6ca30c929795ce909b5bf907ce272a9939646057442ef2",
+      "target": "loam_vg_wet_only.json",
+      "target_sha256": "755902e19b15d6d3b226a4be246be8edfe62f343c135635f0a7afb70e9b6688b",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/sand_pdi_all.json",
+      "source_sha256": "9b571b16f7cb77a45ea46f3bfd8e5e3094fb92e0ab11167f24b29818ddc87966",
+      "target": "sand_pdi_all.json",
+      "target_sha256": "1d4504650569c1ec36a580b7a24088d0bec8f350654d5523e27b31619e20c693",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/sand_pdi_wet_only.json",
+      "source_sha256": "4ddcb159f07c16ca024b07ddece1c192a1030a3a335e0675816a1212b492bb3e",
+      "target": "sand_pdi_wet_only.json",
+      "target_sha256": "afc64bc567174560a24b8b14d8aca199fd309ebe621098e4ed05781f44f6e917",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/sand_vg_all.json",
+      "source_sha256": "4b13ed4b415d7e8ce757810752b3780809a48a7dd8b9542ef4ecf2b39b2af98b",
+      "target": "sand_vg_all.json",
+      "target_sha256": "44b589ff06dd998a994fef22c7c9858ded3097c9113ee8a69c1f25185106e892",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/sand_vg_wet_only.json",
+      "source_sha256": "26db5739d06ae5c5228f4c051471388ce7cf47cd7fe80974e88c4ada40cb9316",
+      "target": "sand_vg_wet_only.json",
+      "target_sha256": "3ac8944db477e26182de65b47e90b639c74f8c6608575669a9879a32acee5610",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/silt_pdi_all.json",
+      "source_sha256": "a3b31532bafb3d24fc56b0abd776bff53d54358c970b2ae45af7a323858bf38b",
+      "target": "silt_pdi_all.json",
+      "target_sha256": "1d6fe1a8c24e825910eb64051c79cf72756cd6fd8f11dbac6aa1319d8e5d0422",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/silt_pdi_wet_only.json",
+      "source_sha256": "b547261ab9ee5934fdff3640277025664118a98a5d2f5bcd6ff7a3e59aeec664",
+      "target": "silt_pdi_wet_only.json",
+      "target_sha256": "9fa0410bd3880b84bc9ecf5f7ed211c7005f67a63fca390d22a9eeb448910f81",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/silt_vg_all.json",
+      "source_sha256": "143871de9647567e8e5580b881a64cfe58167214060cc1c61018d67ff2887f64",
+      "target": "silt_vg_all.json",
+      "target_sha256": "804fc83a7e02ce3c0a1a590b2b23a88b9c0f193f6986307e52f5177be9c92919",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    },
+    {
+      "source": "fits_v2/silt_vg_wet_only.json",
+      "source_sha256": "875f888ba73beecbb431ea95383e518f5d8f79593f2a0b8268b57b58a071e597",
+      "target": "silt_vg_wet_only.json",
+      "target_sha256": "62bb2147af50660036d4d59931a44e1f737703598450354388a373d6be9651e4",
+      "retention_water_function_bitwise_identical": true,
+      "only_connectivity_changed": [
+        0.66,
+        0.5
+      ]
+    }
+  ],
+  "reason": "Capillary connectivity affects K only,not retention objective/optimizer. Reuse16 completed fits;do not refit unchanged data."
+}

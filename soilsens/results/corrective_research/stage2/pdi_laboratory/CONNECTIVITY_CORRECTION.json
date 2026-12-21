@@ -1,0 +1,13 @@
+{
+  "production_capillary_exponent": 0.5,
+  "production_gas_tortuosity": 0.66,
+  "prior_diagnostic_connectivity": 0.66,
+  "prior_directories": [
+    "fits_v1",
+    "fits_v2",
+    "bound_sensitivity_v1"
+  ],
+  "current_directory": "fits_v3",
+  "invalidation": "Prior mathematical probes remain explicit0.66 alternatives but were incorrectly described as matching current liquid connectivity. Superseded for that comparison;do not overwrite or relabel. No production numerical source,parameter or runningDarmstadt case changed.",
+  "source": "soilsens/src/physics/hydro.py:K_vg uses Se**0.5;HydraulicMaterial tortuosity=.66 is the distinct gas-transport assumption."
+}

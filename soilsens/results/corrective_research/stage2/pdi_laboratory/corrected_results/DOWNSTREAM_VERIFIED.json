@@ -1,0 +1,56 @@
+{
+  "current_capillary_connectivity": 0.5,
+  "verified_fits": 16,
+  "recomputed_conductivity_models": [
+    {
+      "material_model": "fbf_pdi",
+      "capillary_connectivity": 0.5,
+      "recomputed_K_matches_saved": true
+    },
+    {
+      "material_model": "fbf_vg",
+      "capillary_connectivity": 0.5,
+      "recomputed_K_matches_saved": true
+    },
+    {
+      "material_model": "loam_pdi",
+      "capillary_connectivity": 0.5,
+      "recomputed_K_matches_saved": true
+    },
+    {
+      "material_model": "loam_vg",
+      "capillary_connectivity": 0.5,
+      "recomputed_K_matches_saved": true
+    },
+    {
+      "material_model": "sand_pdi",
+      "capillary_connectivity": 0.5,
+      "recomputed_K_matches_saved": true
+    },
+    {
+      "material_model": "sand_vg",
+      "capillary_connectivity": 0.5,
+      "recomputed_K_matches_saved": true
+    },
+    {
+      "material_model": "silt_pdi",
+      "capillary_connectivity": 0.5,
+      "recomputed_K_matches_saved": true
+    },
+    {
+      "material_model": "silt_vg",
+      "capillary_connectivity": 0.5,
+      "recomputed_K_matches_saved": true
+    }
+  ],
+  "source_fit_directory": "fits_v3",
+  "bound_directory": "bound_sensitivity_v2",
+  "model_integrated": false,
+  "code_sha256": "9351b7cde1c9ce199dd2ff8bc056ef13899de81f4d5f3432af6928c2348b6d82",
+  "superseded": [
+    "fits_v1",
+    "fits_v2",
+    "bound_sensitivity_v1"
+  ],
+  "meaning": "Every downstream table/plot in corrected_results derives only from0.5 conductivity. Earlier0.66 probes are preserved and explicitly superseded for this comparison. Production always used0.5."
+}

@@ -1,0 +1,85 @@
+{
+  "files": [
+    {
+      "path": "CHECKPOINT.json",
+      "bytes": 1282,
+      "sha256": "7eefa2695e7d527271fa83ce74d0d9f2481f61623a8b68afa9132db3a5110b82"
+    },
+    {
+      "path": "fixed600/journal/latest.json",
+      "bytes": 451,
+      "sha256": "15bcdc1d1eb05179efbcbd93ee1185205a62eb4c4ff76d011f779e11403d8de3"
+    },
+    {
+      "path": "fixed600/journal/t_648h_a1a171fb2c34/issue.npz",
+      "bytes": 128761,
+      "sha256": "c1d266c9b8d58aabcdf53d5662b146bf74b7386c9a3471f732f037632d144c11"
+    },
+    {
+      "path": "fixed600/journal/t_648h_a1a171fb2c34/prefix.csv",
+      "bytes": 2675036,
+      "sha256": "9427ce72ef6820a78b0311e29154112f47032d5afcbb8c8df0dd13890532a7e3"
+    },
+    {
+      "path": "fixed600/journal/t_648h_a1a171fb2c34/state.npz",
+      "bytes": 364161,
+      "sha256": "a1a171fb2c34c23e23a5915755bb95042ac8968d3a7d7b10f0a6e69348cfb416"
+    },
+    {
+      "path": "fixed600/REQUEST.json",
+      "bytes": 5084,
+      "sha256": "28e900b169b78ce37b17b6b945fb846d74b4e7a1e206d2da5e0ff9eb154b34d0"
+    },
+    {
+      "path": "integrated2400/journal/latest.json",
+      "bytes": 451,
+      "sha256": "5a0067bf9f7aa9ea81f4771fb3d3907e99962dc1e41b7e5a594acc48a451cc3d"
+    },
+    {
+      "path": "integrated2400/journal/t_480h_2f48a7313446/issue.npz",
+      "bytes": 128849,
+      "sha256": "61ee380d1c2f17fb9109228e878e4aaebc4257b20936942f765ca0e514800552"
+    },
+    {
+      "path": "integrated2400/journal/t_480h_2f48a7313446/prefix.csv",
+      "bytes": 1983587,
+      "sha256": "178174eae220a6c6b96f4d50e7f218f90b2cf2b708e07bec3fc88260ee9472eb"
+    },
+    {
+      "path": "integrated2400/journal/t_480h_2f48a7313446/state.npz",
+      "bytes": 362129,
+      "sha256": "2f48a73134468cc817fa708fa446d94c9c14dd2d62f07011153abcc2bbc3178c"
+    },
+    {
+      "path": "integrated2400/REQUEST.json",
+      "bytes": 5095,
+      "sha256": "06ab7a65d39af7631cef890ade4686f9dd23697228654f661465eccdf52624f9"
+    },
+    {
+      "path": "integrated600/journal/latest.json",
+      "bytes": 451,
+      "sha256": "50e9b61c336ac05133bce504f1b679f8528ceb02ecf1a0a7c39d470783aedd13"
+    },
+    {
+      "path": "integrated600/journal/t_504h_9fb93ad37f11/issue.npz",
+      "bytes": 128863,
+      "sha256": "5d26b9cf29569e24c4e185dffbdb75ed06393d67aac9ef74877252e6914b10fe"
+    },
+    {
+      "path": "integrated600/journal/t_504h_9fb93ad37f11/prefix.csv",
+      "bytes": 2083019,
+      "sha256": "b909e63e434454e83126480a7ffc325318ec2cd5209d9c69debfb2aa46ad58cf"
+    },
+    {
+      "path": "integrated600/journal/t_504h_9fb93ad37f11/state.npz",
+      "bytes": 362521,
+      "sha256": "9fb93ad37f11fc408e199fa18c72ca0a180dbdf727d984ae74068c47f386355c"
+    },
+    {
+      "path": "integrated600/REQUEST.json",
+      "bytes": 5093,
+      "sha256": "1c84066b4a2aeef99869f8f75a707b42aabe50b441cb6c0ca36532c49ee20296"
+    }
+  ],
+  "file_count": 16
+}

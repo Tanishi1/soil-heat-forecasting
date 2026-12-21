@@ -1,0 +1,920 @@
+{
+  "files": [
+    {
+      "path": "bound_sensitivity_script_v1.py",
+      "bytes": 3303,
+      "sha256": "912cf62c2d18caa0ba386446da742c8466bd87293b5179667a5e2db1055dde10"
+    },
+    {
+      "path": "bound_sensitivity_stdout.txt",
+      "bytes": 1031,
+      "sha256": "76cf02fb9cbb398ee3cf7d40700c097f527261deb8acd09efd1175c1590fb52c"
+    },
+    {
+      "path": "bound_sensitivity_v1/ALGEBRAIC_IDENTITY_CHECK.csv",
+      "bytes": 501,
+      "sha256": "4937d232a01f0b36b9c1fc557a60d63f3da56558e419981377c9559c892ae790"
+    },
+    {
+      "path": "bound_sensitivity_v1/LOAM_BOUND_SENSITIVITY.csv",
+      "bytes": 636,
+      "sha256": "ea29d72586bdd0eea13d31c8fa3c69c45b3198c0d78edb86924f0f864eeff795"
+    },
+    {
+      "path": "bound_sensitivity_v1/n_lower_1.0000001.json",
+      "bytes": 1348,
+      "sha256": "745aa3ee9b9a60f0feb7fdfd271756bb2cfcd92be6949e0d2408b154f5c34515"
+    },
+    {
+      "path": "bound_sensitivity_v1/n_lower_1.00001.json",
+      "bytes": 1343,
+      "sha256": "ef718d7e69037e791800f65dd1a87fa12b41e4f58b012f18a28efe7ce61df5a5"
+    },
+    {
+      "path": "bound_sensitivity_v1/n_lower_1.001.json",
+      "bytes": 1343,
+      "sha256": "4efe54e3ae5e1f634423c06de4b25da7f830cd31a6622c6b946f8365f55c463f"
+    },
+    {
+      "path": "bound_sensitivity_v1/SUMMARY.json",
+      "bytes": 828,
+      "sha256": "d258f26cdacca63d2436ca236a5a1a714512e4351b4ea142ee926c4e9b1c110b"
+    },
+    {
+      "path": "bound_sensitivity_v1/SUPERSEDED_COMPARISON_CONTEXT.md",
+      "bytes": 555,
+      "sha256": "e3755eb724f070d80d5d74792969003032fa96d02b4a0824339ec878de2c5e7a"
+    },
+    {
+      "path": "bound_sensitivity_v2/ALGEBRAIC_IDENTITY_CHECK.csv",
+      "bytes": 501,
+      "sha256": "4937d232a01f0b36b9c1fc557a60d63f3da56558e419981377c9559c892ae790"
+    },
+    {
+      "path": "bound_sensitivity_v2/LOAM_BOUND_SENSITIVITY.csv",
+      "bytes": 631,
+      "sha256": "b4f02cbe219876925ed7895372e91b5a08df7196052dc4a8aee64d2ead57b703"
+    },
+    {
+      "path": "bound_sensitivity_v2/n_lower_1.0000001.json",
+      "bytes": 1347,
+      "sha256": "6ca4ca83dda4ec7b6220ac6b73f401c43b8df94a7ce8900bf72c9d0df3157baf"
+    },
+    {
+      "path": "bound_sensitivity_v2/n_lower_1.00001.json",
+      "bytes": 1342,
+      "sha256": "11865f5bfd60b65c5cf53613520abb86eb30e0574220cc8566f4669f3a9859be"
+    },
+    {
+      "path": "bound_sensitivity_v2/n_lower_1.001.json",
+      "bytes": 1342,
+      "sha256": "92183f80422e28399dc19ca97a02f296cf41ef9790a5c2e1a6a2329eb9404f25"
+    },
+    {
+      "path": "bound_sensitivity_v2/SUMMARY.json",
+      "bytes": 828,
+      "sha256": "512ecad0ad3587924ad74e142f75d763311dac3ea90421d1f46515fade15125c"
+    },
+    {
+      "path": "bound_sensitivity_v2_stdout.txt",
+      "bytes": 1029,
+      "sha256": "0204a3841c41f18401758a601ee6737b44bb528d9be5639fac5810e0bd8fa50b"
+    },
+    {
+      "path": "CONNECTIVITY_CORRECTION.json",
+      "bytes": 680,
+      "sha256": "b47daaf96461b69bda4f65eabc708fbe6fc9ffc24df5daa12fffaceaa3614f6e"
+    },
+    {
+      "path": "corrected_consolidation.txt",
+      "bytes": 965,
+      "sha256": "7d3cb6d199ef4225a357d87c51cb648fd49bd557d969206318affd300bc7d638"
+    },
+    {
+      "path": "corrected_results/DOWNSTREAM_VERIFIED.json",
+      "bytes": 1658,
+      "sha256": "f1b13b3474d7dcca7347923476889940ef9fb32efc3952669f9d47ce897c97de"
+    },
+    {
+      "path": "corrected_results/HELDOUT_K_METRICS.csv",
+      "bytes": 1532,
+      "sha256": "c012ad4d336f542724a2dad73ce89398ce6bb49366873ca40397abe539dfb584"
+    },
+    {
+      "path": "corrected_results/LABORATORY_COMPARISON.csv",
+      "bytes": 533,
+      "sha256": "55ef992697a5ade86075afd9513d4b002d88b9295d076f3cc7ef7149e6818e01"
+    },
+    {
+      "path": "corrected_results/LOAM_BOUND_SENSITIVITY.csv",
+      "bytes": 601,
+      "sha256": "ead3a8c38e80b7fff23b0dfc419df3e6062eda22202fcb362b1910aa78ab2c5a"
+    },
+    {
+      "path": "corrected_results/Loam_Parameter_Identifiability.png",
+      "bytes": 100427,
+      "sha256": "0a31b6051e47ba6e8b8915fe66deb2b11bcde2e2fef3ae4c6ea74baa38514440"
+    },
+    {
+      "path": "corrected_results/Loam_Parameter_Identifiability.svg",
+      "bytes": 90503,
+      "sha256": "d6fd0ea35d8027de84dc09bcd53aa9d12c9858f2ee97cf5d4c411b8337ff685c"
+    },
+    {
+      "path": "corrected_results/PDI_Laboratory_Comparison.png",
+      "bytes": 302535,
+      "sha256": "57f9122b4242db33bef4f0cc3779b32ba44d47cca445d5379a071064ce18b35e"
+    },
+    {
+      "path": "corrected_results/PDI_Laboratory_Comparison.svg",
+      "bytes": 340583,
+      "sha256": "3ec710a5b7c05a4175ccdff5cfdc17241b59ff9704ea06353965c2f2d0d122aa"
+    },
+    {
+      "path": "corrected_results/RETENTION_METRICS.csv",
+      "bytes": 2987,
+      "sha256": "453d065de9c396e3dcfa708187e151af5254cc2c4e142714f43ec0102ce8d60d"
+    },
+    {
+      "path": "DESIGN_ADOPTION_REGISTER.csv",
+      "bytes": 683,
+      "sha256": "23767c6d348ba9cd0ef6447bd42e9466edca1c66d9a5e57deafca91b1c44f1d2"
+    },
+    {
+      "path": "final_verified_sources/soilsens/experiments/soil/pdi_constitutive_probe.py",
+      "bytes": 4106,
+      "sha256": "9887fc78a528fdc2db3a98641276e2a8629e6ccdfc2438732c5a246984f35176"
+    },
+    {
+      "path": "final_verified_sources/soilsens/scripts/consolidate_pdi_corrected.py",
+      "bytes": 4907,
+      "sha256": "9351b7cde1c9ce199dd2ff8bc056ef13899de81f4d5f3432af6928c2348b6d82"
+    },
+    {
+      "path": "final_verified_sources/soilsens/scripts/fit_pdi_laboratory.py",
+      "bytes": 11947,
+      "sha256": "ef2b4abd9db59a40d7342db8fdb558e01b2b260577dbc4778216de0c411c3c48"
+    },
+    {
+      "path": "final_verified_sources/soilsens/scripts/pdi_bound_sensitivity.py",
+      "bytes": 3803,
+      "sha256": "904c4346685c98fc3e1f3c12c396a51a2a23be7895cc4beb79ab73e21069cdcd"
+    },
+    {
+      "path": "final_verified_sources/soilsens/scripts/record_pdi_checkpoint.py",
+      "bytes": 17159,
+      "sha256": "b7b957fd2809905331a5fbac33e1e8a706e8314d487a599648a6ac8a53812b8a"
+    },
+    {
+      "path": "final_verified_sources/soilsens/tests/test_pdi_constitutive_probe.py",
+      "bytes": 2268,
+      "sha256": "00f95363f60fb3ba80eef1af41cc3fe779b453b7fcb8bdd4d79ea91bfc88c723"
+    },
+    {
+      "path": "fits_v1/COMPLETED.json",
+      "bytes": 275,
+      "sha256": "2a17454baa6c6802efdb734c732e094677957469d77aed6c8197f0046d51fbe5"
+    },
+    {
+      "path": "fits_v1/EXCLUDED_SOURCE_POINTS.csv",
+      "bytes": 18160,
+      "sha256": "81da27736d6cdeffde80be80af29ffd058646002b91531fec1114b9ed9dac872"
+    },
+    {
+      "path": "fits_v1/executed_sources/proposal/code/07_local_ground_model/local_moisture_transport.py",
+      "bytes": 23393,
+      "sha256": "f1fd7793f1aa604d7af0b3f079932b57301f7661888ba69736321dee110520f5"
+    },
+    {
+      "path": "fits_v1/executed_sources/soilsens/experiments/soil/pdi_constitutive_probe.py",
+      "bytes": 3991,
+      "sha256": "ef0ef9dee305c73d7476c77a162a0feedaf57c6612855858416036b4706ccdcf"
+    },
+    {
+      "path": "fits_v1/executed_sources/soilsens/scripts/fit_pdi_laboratory.py",
+      "bytes": 11877,
+      "sha256": "da6fba9645605b5610dd36ad6f3bcfcc8f81588a88e899ed43a749ed131f80e6"
+    },
+    {
+      "path": "fits_v1/executed_sources/soilsens/src/physics/hydro.py",
+      "bytes": 49539,
+      "sha256": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce"
+    },
+    {
+      "path": "fits_v1/fbf_pdi_all.json",
+      "bytes": 1351,
+      "sha256": "d026d11a72446e87ba04b3356c4789c2fbe0e9f0a7dea16b7050b50a34474414"
+    },
+    {
+      "path": "fits_v1/fbf_pdi_K_anchor.json",
+      "bytes": 510,
+      "sha256": "ce901e18eff30c134671be0fbe4a816274f92040cd3e6d8a9472768438c4b08e"
+    },
+    {
+      "path": "fits_v1/fbf_pdi_K_predictions.csv",
+      "bytes": 1907,
+      "sha256": "096ce2a641c3d3b8fb1dc6cd8921ef388cb206ed51f06050fd8c5f03506d89d9"
+    },
+    {
+      "path": "fits_v1/fbf_pdi_wet_only.json",
+      "bytes": 1347,
+      "sha256": "4d82e3d2e4f1c5a196ba65e7ea8f4397c248e446b572065a5efafe2d55e04b77"
+    },
+    {
+      "path": "fits_v1/fbf_vg_all.json",
+      "bytes": 1356,
+      "sha256": "7163688a4cef8c4a845bf51cb2059ad6d7feb45ff063294daf59799d9abc0d30"
+    },
+    {
+      "path": "fits_v1/fbf_vg_K_anchor.json",
+      "bytes": 491,
+      "sha256": "11b5b1c201ecca534fcfc127497f340da055d702542a21d27373ee1af5fba668"
+    },
+    {
+      "path": "fits_v1/fbf_vg_K_predictions.csv",
+      "bytes": 1723,
+      "sha256": "03b8e5e39b211edb87295815999b867970235ef12adbcab2cd2f5be108189cce"
+    },
+    {
+      "path": "fits_v1/fbf_vg_wet_only.json",
+      "bytes": 1349,
+      "sha256": "33bd845053e9f2787f9f314519c1d2214b1fae216dba428c56b3ba9636ff764e"
+    },
+    {
+      "path": "fits_v1/FITTED_RETENTION_CURVES.csv",
+      "bytes": 437213,
+      "sha256": "b6f2407a14f40123d29ec7c52e07d0dbfeea12d6d431647a88ea6dcef0b55600"
+    },
+    {
+      "path": "fits_v1/HELDOUT_K_METRICS.csv",
+      "bytes": 1559,
+      "sha256": "8adba8a316a0c27bb6f25a9447f152b73a3b5b6d53dad0d08a3e7395a7acd578"
+    },
+    {
+      "path": "fits_v1/loam_pdi_all.json",
+      "bytes": 1345,
+      "sha256": "ebef3f55a17b586899f38d1e97225cb1f656588bc2bfaffeaf7eed98c478729a"
+    },
+    {
+      "path": "fits_v1/loam_pdi_K_anchor.json",
+      "bytes": 496,
+      "sha256": "d103a069de8b73b18fbd6a74ffef8efd576f204bc5c423d9beb50ee467c8ba49"
+    },
+    {
+      "path": "fits_v1/loam_pdi_K_predictions.csv",
+      "bytes": 17263,
+      "sha256": "35488225f55b7f47897b4143dc1ad6ca972d28a925d0e09c11e7a04d90c03a7d"
+    },
+    {
+      "path": "fits_v1/loam_pdi_wet_only.json",
+      "bytes": 1347,
+      "sha256": "e4f9cd7de9ba277e3e1d06a1701e4de1fa2609e06b47d03ef9b082166c780a21"
+    },
+    {
+      "path": "fits_v1/loam_vg_all.json",
+      "bytes": 1324,
+      "sha256": "c99bc6eabf7b12cced6353bf31231fc58fdd55502e7503d4468898e523096303"
+    },
+    {
+      "path": "fits_v1/loam_vg_K_anchor.json",
+      "bytes": 478,
+      "sha256": "1c3d8bbdb54eecd8e4c2849edbe717c873e1ec4df0148b4a408ea5243fc3ef5a"
+    },
+    {
+      "path": "fits_v1/loam_vg_K_predictions.csv",
+      "bytes": 15417,
+      "sha256": "1c76284fabfc9084604f81307edbce1f19d0f91442ff1ba6154dadaca57f688b"
+    },
+    {
+      "path": "fits_v1/loam_vg_wet_only.json",
+      "bytes": 1328,
+      "sha256": "b8eddc594fb3ba1efe6ca30c929795ce909b5bf907ce272a9939646057442ef2"
+    },
+    {
+      "path": "fits_v1/PDI_Laboratory_Comparison.png",
+      "bytes": 308415,
+      "sha256": "3d400dcab57c829f96d5b5a4e66068c0b3cc5add23789db47937b9ed54ac511b"
+    },
+    {
+      "path": "fits_v1/PDI_Laboratory_Comparison.svg",
+      "bytes": 340994,
+      "sha256": "c69306eab4f97c22d0c2a18e8c619a02dfbd24bd68797e36ed05c757879bd323"
+    },
+    {
+      "path": "fits_v1/PROTOCOL.json",
+      "bytes": 2473,
+      "sha256": "748982a95690936f336b6b3bfedab9ef2b3c5a84ebb5d870fbe5c11628948ea1"
+    },
+    {
+      "path": "fits_v1/RETENTION_METRICS.csv",
+      "bytes": 3145,
+      "sha256": "3f4478f09fb70f5cf006a167af511972eea3f929a3dc670244c4f22feee759a7"
+    },
+    {
+      "path": "fits_v1/sand_pdi_all.json",
+      "bytes": 1302,
+      "sha256": "205c1aabf4c074cd9e9e7ae5f198ec01a66b79bcfa49f6684072f565f14aa17c"
+    },
+    {
+      "path": "fits_v1/sand_pdi_K_anchor.json",
+      "bytes": 499,
+      "sha256": "513278df2fb1760ed664b262a82a196a9d188454a4d7d0e1b9f69c623627056e"
+    },
+    {
+      "path": "fits_v1/sand_pdi_K_predictions.csv",
+      "bytes": 6252,
+      "sha256": "51032bcedef43a9c8b9542ee650541b222200f247163e3d52f3223d5eccf5ff3"
+    },
+    {
+      "path": "fits_v1/sand_pdi_wet_only.json",
+      "bytes": 1293,
+      "sha256": "9db9147b3f4195ef132e941bf680720d13290b61f1d9302c56e0be8b3f7be171"
+    },
+    {
+      "path": "fits_v1/sand_vg_all.json",
+      "bytes": 1297,
+      "sha256": "4b13ed4b415d7e8ce757810752b3780809a48a7dd8b9542ef4ecf2b39b2af98b"
+    },
+    {
+      "path": "fits_v1/sand_vg_K_anchor.json",
+      "bytes": 480,
+      "sha256": "c0547f907ee38000bba37808d714e38905ee8afd20f31c9d1e38a3a4acaa49d5"
+    },
+    {
+      "path": "fits_v1/sand_vg_K_predictions.csv",
+      "bytes": 5197,
+      "sha256": "d7d064268a21a3bbc3e920046199a5849c49e0f7a5717f61d529f5439517a8b1"
+    },
+    {
+      "path": "fits_v1/sand_vg_wet_only.json",
+      "bytes": 1295,
+      "sha256": "26db5739d06ae5c5228f4c051471388ce7cf47cd7fe80974e88c4ada40cb9316"
+    },
+    {
+      "path": "fits_v1/silt_pdi_all.json",
+      "bytes": 1363,
+      "sha256": "bf5d26fa9888cb4536eb9fb2b10c9ffdf667ba4bc3bec701c74bf035787bfe3a"
+    },
+    {
+      "path": "fits_v1/silt_pdi_K_anchor.json",
+      "bytes": 501,
+      "sha256": "32c9bd38a4d18b5c54e7b8d48b9ce24fd31e3a7319c04002ab3d50a17436ff0f"
+    },
+    {
+      "path": "fits_v1/silt_pdi_K_predictions.csv",
+      "bytes": 18606,
+      "sha256": "7de9cdbcf59f3a8f2a88f607d34b3c7c50f026538ae79c7ea088185d677edd6c"
+    },
+    {
+      "path": "fits_v1/silt_pdi_wet_only.json",
+      "bytes": 1367,
+      "sha256": "8960fb4ab73c199979b011132552320c27268ffe7d5c553b4dcd190f10d6f20c"
+    },
+    {
+      "path": "fits_v1/silt_vg_all.json",
+      "bytes": 1357,
+      "sha256": "143871de9647567e8e5580b881a64cfe58167214060cc1c61018d67ff2887f64"
+    },
+    {
+      "path": "fits_v1/silt_vg_K_anchor.json",
+      "bytes": 481,
+      "sha256": "a7119dfe43a65fdcaab8fbbf37c63591314bd52218d0dd969a109e98f725d18f"
+    },
+    {
+      "path": "fits_v1/silt_vg_K_predictions.csv",
+      "bytes": 16594,
+      "sha256": "81436aa81cd3c3f4aba416bdded291726fa9a27e123101f68cc466daf49728db"
+    },
+    {
+      "path": "fits_v1/silt_vg_wet_only.json",
+      "bytes": 1358,
+      "sha256": "875f888ba73beecbb431ea95383e518f5d8f79593f2a0b8268b57b58a071e597"
+    },
+    {
+      "path": "fits_v1/SOURCE_COUNTS.csv",
+      "bytes": 665,
+      "sha256": "d348c9e6d74089f976bffeeaf02708f76108797333a2f8a527114704b47c5ac7"
+    },
+    {
+      "path": "fits_v1/SUPERSEDED_COMPARISON_CONTEXT.md",
+      "bytes": 555,
+      "sha256": "e3755eb724f070d80d5d74792969003032fa96d02b4a0824339ec878de2c5e7a"
+    },
+    {
+      "path": "fits_v1_stdout.txt",
+      "bytes": 2870,
+      "sha256": "daf923681273922a1a6ee2c0892795886370f4fb99005d76168e51f6a9499123"
+    },
+    {
+      "path": "fits_v2/COMPLETED.json",
+      "bytes": 277,
+      "sha256": "0cae043bcc41bc67ccd2380e88fba160719db0134fc1b86f167ac086157d8d57"
+    },
+    {
+      "path": "fits_v2/EXCLUDED_SOURCE_POINTS.csv",
+      "bytes": 18160,
+      "sha256": "81da27736d6cdeffde80be80af29ffd058646002b91531fec1114b9ed9dac872"
+    },
+    {
+      "path": "fits_v2/executed_sources/proposal/code/07_local_ground_model/local_moisture_transport.py",
+      "bytes": 23393,
+      "sha256": "f1fd7793f1aa604d7af0b3f079932b57301f7661888ba69736321dee110520f5"
+    },
+    {
+      "path": "fits_v2/executed_sources/soilsens/experiments/soil/pdi_constitutive_probe.py",
+      "bytes": 4105,
+      "sha256": "9cd87fd8f5e00699bd0f5f4547366e5809c81da54ccbfce55faec9fe8661a6fe"
+    },
+    {
+      "path": "fits_v2/executed_sources/soilsens/scripts/fit_pdi_laboratory.py",
+      "bytes": 11895,
+      "sha256": "62728ac50558451ad57c93fd4d368e4713e1cda3edf89dc2f27dcd79aea246c4"
+    },
+    {
+      "path": "fits_v2/executed_sources/soilsens/src/physics/hydro.py",
+      "bytes": 49539,
+      "sha256": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce"
+    },
+    {
+      "path": "fits_v2/fbf_pdi_all.json",
+      "bytes": 1349,
+      "sha256": "13314603a15d3b654aca4af220e44094aeb0f9a2af67a16ca2d50cfb54078bf7"
+    },
+    {
+      "path": "fits_v2/fbf_pdi_K_anchor.json",
+      "bytes": 510,
+      "sha256": "4ef1219515aa43f2497cfbfe8351b16c2a45ae536d840c184993c62004a78479"
+    },
+    {
+      "path": "fits_v2/fbf_pdi_K_predictions.csv",
+      "bytes": 1916,
+      "sha256": "a9654df4b8351f718ede40639e8b7fa05d9b265ba7cf1042b1a9b8be426007ed"
+    },
+    {
+      "path": "fits_v2/fbf_pdi_wet_only.json",
+      "bytes": 1347,
+      "sha256": "73ed5df2312918e2ea0207a74567eff644c7261102ff86640a7a5c1628a2c5d6"
+    },
+    {
+      "path": "fits_v2/fbf_vg_all.json",
+      "bytes": 1356,
+      "sha256": "7163688a4cef8c4a845bf51cb2059ad6d7feb45ff063294daf59799d9abc0d30"
+    },
+    {
+      "path": "fits_v2/fbf_vg_K_anchor.json",
+      "bytes": 491,
+      "sha256": "3b9a591c92c9bf52ec2ec8d0a52aa99bcb73704c749b85918c705ca4d5ba55fa"
+    },
+    {
+      "path": "fits_v2/fbf_vg_K_predictions.csv",
+      "bytes": 1724,
+      "sha256": "204a31e4e4630c4330e60b26c8f93a0e84d6d8b381eea9323f5bc47f1aee81c9"
+    },
+    {
+      "path": "fits_v2/fbf_vg_wet_only.json",
+      "bytes": 1349,
+      "sha256": "33bd845053e9f2787f9f314519c1d2214b1fae216dba428c56b3ba9636ff764e"
+    },
+    {
+      "path": "fits_v2/FITTED_RETENTION_CURVES.csv",
+      "bytes": 437100,
+      "sha256": "1ed9a89751124a55edc2e2b41cd76d87e0e6f6457b46011a1598684a902cef97"
+    },
+    {
+      "path": "fits_v2/HELDOUT_K_METRICS.csv",
+      "bytes": 1556,
+      "sha256": "cd70b2384c2ee699d2bb108b669defadc6522fbb3f5ad19a68f476479bdef49c"
+    },
+    {
+      "path": "fits_v2/loam_pdi_all.json",
+      "bytes": 1343,
+      "sha256": "4efe54e3ae5e1f634423c06de4b25da7f830cd31a6622c6b946f8365f55c463f"
+    },
+    {
+      "path": "fits_v2/loam_pdi_K_anchor.json",
+      "bytes": 497,
+      "sha256": "1544759d4958d74a3ee13a5ff81f891eee4411dcdb140e3207dad656db268894"
+    },
+    {
+      "path": "fits_v2/loam_pdi_K_predictions.csv",
+      "bytes": 17239,
+      "sha256": "828817e6dc0e2d3209a3f213053e2af33bad9438c260b06b679922fbdcb1e396"
+    },
+    {
+      "path": "fits_v2/loam_pdi_wet_only.json",
+      "bytes": 1346,
+      "sha256": "cc16a9c94bdf27d97627fd8435a48360ec8889b8e54a98b203d0644043fb9283"
+    },
+    {
+      "path": "fits_v2/loam_vg_all.json",
+      "bytes": 1324,
+      "sha256": "c99bc6eabf7b12cced6353bf31231fc58fdd55502e7503d4468898e523096303"
+    },
+    {
+      "path": "fits_v2/loam_vg_K_anchor.json",
+      "bytes": 480,
+      "sha256": "ee269bfd7e26f1a1a8ad0441d63b141019bb4780dd782cc096672098345da7c8"
+    },
+    {
+      "path": "fits_v2/loam_vg_K_predictions.csv",
+      "bytes": 15422,
+      "sha256": "53366c289e59f7ee9dc01662ebecfcf229e5c7dba067ea4f7544eff968b37288"
+    },
+    {
+      "path": "fits_v2/loam_vg_wet_only.json",
+      "bytes": 1328,
+      "sha256": "b8eddc594fb3ba1efe6ca30c929795ce909b5bf907ce272a9939646057442ef2"
+    },
+    {
+      "path": "fits_v2/PDI_Laboratory_Comparison.png",
+      "bytes": 308414,
+      "sha256": "239a5223b706c6674e4fbc2b9ead0fd7f916555c554d942b070f10e30813f470"
+    },
+    {
+      "path": "fits_v2/PDI_Laboratory_Comparison.svg",
+      "bytes": 341001,
+      "sha256": "31dcba97ce8caadbbd2b230547ad0af6596db10e587277e0ca7831a1a86790b1"
+    },
+    {
+      "path": "fits_v2/PROTOCOL.json",
+      "bytes": 2473,
+      "sha256": "5a05dfc167d3dc5ed633e484bc58ffbcc8962415a478bfe5c2b8bedecc75a5e6"
+    },
+    {
+      "path": "fits_v2/RETENTION_METRICS.csv",
+      "bytes": 3133,
+      "sha256": "9486367c6c94007a37e75df6a9822b21c62e2a23123affd817bc44061d585391"
+    },
+    {
+      "path": "fits_v2/sand_pdi_all.json",
+      "bytes": 1299,
+      "sha256": "9b571b16f7cb77a45ea46f3bfd8e5e3094fb92e0ab11167f24b29818ddc87966"
+    },
+    {
+      "path": "fits_v2/sand_pdi_K_anchor.json",
+      "bytes": 497,
+      "sha256": "3bda5ef17e4f093fa9cef2f966dc122d5792a027d9b512a6bbc560e434859027"
+    },
+    {
+      "path": "fits_v2/sand_pdi_K_predictions.csv",
+      "bytes": 6249,
+      "sha256": "4eae82435ff58498493d5778a17e43878e5c56aaf413d41b9ce41fc7b59a6c09"
+    },
+    {
+      "path": "fits_v2/sand_pdi_wet_only.json",
+      "bytes": 1302,
+      "sha256": "4ddcb159f07c16ca024b07ddece1c192a1030a3a335e0675816a1212b492bb3e"
+    },
+    {
+      "path": "fits_v2/sand_vg_all.json",
+      "bytes": 1297,
+      "sha256": "4b13ed4b415d7e8ce757810752b3780809a48a7dd8b9542ef4ecf2b39b2af98b"
+    },
+    {
+      "path": "fits_v2/sand_vg_K_anchor.json",
+      "bytes": 480,
+      "sha256": "c0547f907ee38000bba37808d714e38905ee8afd20f31c9d1e38a3a4acaa49d5"
+    },
+    {
+      "path": "fits_v2/sand_vg_K_predictions.csv",
+      "bytes": 5197,
+      "sha256": "d7d064268a21a3bbc3e920046199a5849c49e0f7a5717f61d529f5439517a8b1"
+    },
+    {
+      "path": "fits_v2/sand_vg_wet_only.json",
+      "bytes": 1295,
+      "sha256": "26db5739d06ae5c5228f4c051471388ce7cf47cd7fe80974e88c4ada40cb9316"
+    },
+    {
+      "path": "fits_v2/silt_pdi_all.json",
+      "bytes": 1357,
+      "sha256": "a3b31532bafb3d24fc56b0abd776bff53d54358c970b2ae45af7a323858bf38b"
+    },
+    {
+      "path": "fits_v2/silt_pdi_K_anchor.json",
+      "bytes": 501,
+      "sha256": "32c7acee87dc4edbee5cb75dc7ce2aef37ca047330ad4b317e690cefde946e20"
+    },
+    {
+      "path": "fits_v2/silt_pdi_K_predictions.csv",
+      "bytes": 18574,
+      "sha256": "e8afb62e3ac1f390a4f95c57e855e2f1ceda5c709ae523d88988a16a79fa34a1"
+    },
+    {
+      "path": "fits_v2/silt_pdi_wet_only.json",
+      "bytes": 1365,
+      "sha256": "b547261ab9ee5934fdff3640277025664118a98a5d2f5bcd6ff7a3e59aeec664"
+    },
+    {
+      "path": "fits_v2/silt_vg_all.json",
+      "bytes": 1357,
+      "sha256": "143871de9647567e8e5580b881a64cfe58167214060cc1c61018d67ff2887f64"
+    },
+    {
+      "path": "fits_v2/silt_vg_K_anchor.json",
+      "bytes": 482,
+      "sha256": "fa7a9fb8837e2fd0bd010b0079b71320f78070316335099c9bb2550c62245977"
+    },
+    {
+      "path": "fits_v2/silt_vg_K_predictions.csv",
+      "bytes": 16613,
+      "sha256": "b9f8a90040a47dfcb47eb5a6f6068ded47ab7b994ff394876edd358be5e39d29"
+    },
+    {
+      "path": "fits_v2/silt_vg_wet_only.json",
+      "bytes": 1358,
+      "sha256": "875f888ba73beecbb431ea95383e518f5d8f79593f2a0b8268b57b58a071e597"
+    },
+    {
+      "path": "fits_v2/SOURCE_COUNTS.csv",
+      "bytes": 665,
+      "sha256": "d348c9e6d74089f976bffeeaf02708f76108797333a2f8a527114704b47c5ac7"
+    },
+    {
+      "path": "fits_v2/SUPERSEDED_COMPARISON_CONTEXT.md",
+      "bytes": 555,
+      "sha256": "e3755eb724f070d80d5d74792969003032fa96d02b4a0824339ec878de2c5e7a"
+    },
+    {
+      "path": "fits_v2_stdout.txt",
+      "bytes": 2871,
+      "sha256": "2a8acc81b26685ee334757880996fd533e4e6b7493e9ae49e141c788f79f3bd0"
+    },
+    {
+      "path": "fits_v3/COMPLETED.json",
+      "bytes": 277,
+      "sha256": "61b67a3cbf9fedb6a56ef08a0210e4faf7f196b848338611b09d86915141ae81"
+    },
+    {
+      "path": "fits_v3/EXCLUDED_SOURCE_POINTS.csv",
+      "bytes": 18160,
+      "sha256": "81da27736d6cdeffde80be80af29ffd058646002b91531fec1114b9ed9dac872"
+    },
+    {
+      "path": "fits_v3/executed_sources/proposal/code/07_local_ground_model/local_moisture_transport.py",
+      "bytes": 23393,
+      "sha256": "f1fd7793f1aa604d7af0b3f079932b57301f7661888ba69736321dee110520f5"
+    },
+    {
+      "path": "fits_v3/executed_sources/soilsens/experiments/soil/pdi_constitutive_probe.py",
+      "bytes": 4106,
+      "sha256": "9887fc78a528fdc2db3a98641276e2a8629e6ccdfc2438732c5a246984f35176"
+    },
+    {
+      "path": "fits_v3/executed_sources/soilsens/scripts/fit_pdi_laboratory.py",
+      "bytes": 11947,
+      "sha256": "ef2b4abd9db59a40d7342db8fdb558e01b2b260577dbc4778216de0c411c3c48"
+    },
+    {
+      "path": "fits_v3/executed_sources/soilsens/src/physics/hydro.py",
+      "bytes": 49539,
+      "sha256": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce"
+    },
+    {
+      "path": "fits_v3/fbf_pdi_all.json",
+      "bytes": 1348,
+      "sha256": "d67f9795acf33c6c52ecc044ce2a83d0fc19c81d80e07f46ecc13cb00ff25adb"
+    },
+    {
+      "path": "fits_v3/fbf_pdi_K_anchor.json",
+      "bytes": 509,
+      "sha256": "98e99b9697158963fd13bec45056eb43f9dc959bb47288c82664896146847a6b"
+    },
+    {
+      "path": "fits_v3/fbf_pdi_K_predictions.csv",
+      "bytes": 1917,
+      "sha256": "5cc6b39636bff3ab4e644898cc743eaee03f45da0b52e56a7e19950bc74fc732"
+    },
+    {
+      "path": "fits_v3/fbf_pdi_wet_only.json",
+      "bytes": 1346,
+      "sha256": "19fedc7d1092c154fd21adc28c70501fdbeebfadff2c8008554a30752d249169"
+    },
+    {
+      "path": "fits_v3/fbf_vg_all.json",
+      "bytes": 1355,
+      "sha256": "e72b9fe6c208c08454c7da69728bb5564f3abcc1a10c6086d1274ed8d9c6e457"
+    },
+    {
+      "path": "fits_v3/fbf_vg_K_anchor.json",
+      "bytes": 491,
+      "sha256": "5470a3383552ea97a2e83e728912f0e4d28adea85077c423612058159026415d"
+    },
+    {
+      "path": "fits_v3/fbf_vg_K_predictions.csv",
+      "bytes": 1727,
+      "sha256": "9511731cc054e074cdddb9599918ddcc76c1c004414095ee8f0080a8a5423da0"
+    },
+    {
+      "path": "fits_v3/fbf_vg_wet_only.json",
+      "bytes": 1348,
+      "sha256": "36d2e0faf882d312815e8a075ab40fd9360c0542810bd8ab440bd350e861bcf8"
+    },
+    {
+      "path": "fits_v3/FITTED_RETENTION_CURVES.csv",
+      "bytes": 437100,
+      "sha256": "1ed9a89751124a55edc2e2b41cd76d87e0e6f6457b46011a1598684a902cef97"
+    },
+    {
+      "path": "fits_v3/HELDOUT_K_METRICS.csv",
+      "bytes": 1565,
+      "sha256": "55b349193edaf626850dca1cf97769cb93feb3a3461ac4ec2a0aef79e250e5d9"
+    },
+    {
+      "path": "fits_v3/loam_pdi_all.json",
+      "bytes": 1342,
+      "sha256": "92183f80422e28399dc19ca97a02f296cf41ef9790a5c2e1a6a2329eb9404f25"
+    },
+    {
+      "path": "fits_v3/loam_pdi_K_anchor.json",
+      "bytes": 495,
+      "sha256": "d75d4f3ec7a22dd4a596bd3efe68d9e0e29e4269099cbf515fd1db24fb2954dc"
+    },
+    {
+      "path": "fits_v3/loam_pdi_K_predictions.csv",
+      "bytes": 17256,
+      "sha256": "5f2f1727e142d2d9d2f74083f722b58a3f7b767b326b4c9cf0c9a9cc991673a4"
+    },
+    {
+      "path": "fits_v3/loam_pdi_wet_only.json",
+      "bytes": 1345,
+      "sha256": "14bf00e974ff9874a60757f4fd20712787a8e21957a6ea09eacbbc0096d3f10c"
+    },
+    {
+      "path": "fits_v3/loam_vg_all.json",
+      "bytes": 1323,
+      "sha256": "1006575db1e16e8d5ad8a8579606b93cf26d4659a8abae1276b926352d2c4bfb"
+    },
+    {
+      "path": "fits_v3/loam_vg_K_anchor.json",
+      "bytes": 480,
+      "sha256": "a6d32b5b28d38aff495f1ed55d475c9641037e29eebedfb93a1dac98edd9d652"
+    },
+    {
+      "path": "fits_v3/loam_vg_K_predictions.csv",
+      "bytes": 15400,
+      "sha256": "d9fc35705dbf4e8310c7d66b9e6e2ca332d97fc433b14c3185f60657ee84eaeb"
+    },
+    {
+      "path": "fits_v3/loam_vg_wet_only.json",
+      "bytes": 1327,
+      "sha256": "755902e19b15d6d3b226a4be246be8edfe62f343c135635f0a7afb70e9b6688b"
+    },
+    {
+      "path": "fits_v3/PDI_Laboratory_Comparison.png",
+      "bytes": 302535,
+      "sha256": "57f9122b4242db33bef4f0cc3779b32ba44d47cca445d5379a071064ce18b35e"
+    },
+    {
+      "path": "fits_v3/PDI_Laboratory_Comparison.svg",
+      "bytes": 340583,
+      "sha256": "3ec710a5b7c05a4175ccdff5cfdc17241b59ff9704ea06353965c2f2d0d122aa"
+    },
+    {
+      "path": "fits_v3/PROTOCOL.json",
+      "bytes": 2472,
+      "sha256": "d140153800869732d1ef52087edb17798f6aea5b93547b5003f78af0a453fa09"
+    },
+    {
+      "path": "fits_v3/RETENTION_METRICS.csv",
+      "bytes": 3133,
+      "sha256": "9486367c6c94007a37e75df6a9822b21c62e2a23123affd817bc44061d585391"
+    },
+    {
+      "path": "fits_v3/REUSED_RETENTION_FITS.json",
+      "bytes": 6895,
+      "sha256": "1f50a1e7ed3e19f914066a06affd132e245b55479d8483290084ef39a54a3721"
+    },
+    {
+      "path": "fits_v3/sand_pdi_all.json",
+      "bytes": 1298,
+      "sha256": "1d4504650569c1ec36a580b7a24088d0bec8f350654d5523e27b31619e20c693"
+    },
+    {
+      "path": "fits_v3/sand_pdi_K_anchor.json",
+      "bytes": 498,
+      "sha256": "5e851668e4c8bafe944cb16cead5522c5cc5d70cb43fc622e3beb9762d6cbdda"
+    },
+    {
+      "path": "fits_v3/sand_pdi_K_predictions.csv",
+      "bytes": 6251,
+      "sha256": "3af6f0739d0b7ac19f3eb9791030c604d4441b7081f80d464fa5a4b3c9cc7ca5"
+    },
+    {
+      "path": "fits_v3/sand_pdi_wet_only.json",
+      "bytes": 1301,
+      "sha256": "afc64bc567174560a24b8b14d8aca199fd309ebe621098e4ed05781f44f6e917"
+    },
+    {
+      "path": "fits_v3/sand_vg_all.json",
+      "bytes": 1296,
+      "sha256": "44b589ff06dd998a994fef22c7c9858ded3097c9113ee8a69c1f25185106e892"
+    },
+    {
+      "path": "fits_v3/sand_vg_K_anchor.json",
+      "bytes": 480,
+      "sha256": "2ff0bc2b7544fd3e1f34e3c9be35e973f3a0ad2b787cb4e8eab434fb4454ce7b"
+    },
+    {
+      "path": "fits_v3/sand_vg_K_predictions.csv",
+      "bytes": 5200,
+      "sha256": "54bcd1e12fe1b116687431f0e206e671ae624a6e36c6946ad6a3d5fe6b16bda2"
+    },
+    {
+      "path": "fits_v3/sand_vg_wet_only.json",
+      "bytes": 1294,
+      "sha256": "3ac8944db477e26182de65b47e90b639c74f8c6608575669a9879a32acee5610"
+    },
+    {
+      "path": "fits_v3/silt_pdi_all.json",
+      "bytes": 1356,
+      "sha256": "1d6fe1a8c24e825910eb64051c79cf72756cd6fd8f11dbac6aa1319d8e5d0422"
+    },
+    {
+      "path": "fits_v3/silt_pdi_K_anchor.json",
+      "bytes": 501,
+      "sha256": "2e47524a97d6eb45d669690f3e81eb75145f6d405f0d6cd4c5783c444098698a"
+    },
+    {
+      "path": "fits_v3/silt_pdi_K_predictions.csv",
+      "bytes": 18591,
+      "sha256": "685eb807906c1aeae0558ca1d37e501e13159d275adfefa04a790cbf21e09c70"
+    },
+    {
+      "path": "fits_v3/silt_pdi_wet_only.json",
+      "bytes": 1364,
+      "sha256": "9fa0410bd3880b84bc9ecf5f7ed211c7005f67a63fca390d22a9eeb448910f81"
+    },
+    {
+      "path": "fits_v3/silt_vg_all.json",
+      "bytes": 1356,
+      "sha256": "804fc83a7e02ce3c0a1a590b2b23a88b9c0f193f6986307e52f5177be9c92919"
+    },
+    {
+      "path": "fits_v3/silt_vg_K_anchor.json",
+      "bytes": 482,
+      "sha256": "faa49a7e9dd2de89e3589d84f611c58c9f5feb1c24364eb690891a9dd26fb30c"
+    },
+    {
+      "path": "fits_v3/silt_vg_K_predictions.csv",
+      "bytes": 16603,
+      "sha256": "f3517f9c9815bb63b1a40a30e02ec77c0536b39e8078f933bd50cef68ee6d7eb"
+    },
+    {
+      "path": "fits_v3/silt_vg_wet_only.json",
+      "bytes": 1357,
+      "sha256": "62bb2147af50660036d4d59931a44e1f737703598450354388a373d6be9651e4"
+    },
+    {
+      "path": "fits_v3/SOURCE_COUNTS.csv",
+      "bytes": 665,
+      "sha256": "d348c9e6d74089f976bffeeaf02708f76108797333a2f8a527114704b47c5ac7"
+    },
+    {
+      "path": "fits_v3_stdout.txt",
+      "bytes": 2871,
+      "sha256": "4d6c0c10ee0be422ce5729fd7d5789ae8e76735e6c081a542ea779ad0b2c8094"
+    },
+    {
+      "path": "full_suite_v1.txt",
+      "bytes": 438,
+      "sha256": "600ecc1017748d07c1a80c83fff84ca6a3c3f13eac732e379110c5535a084586"
+    },
+    {
+      "path": "full_suite_v2.txt",
+      "bytes": 438,
+      "sha256": "c21ea5990f20a1174c820c97384c2d7f8d1e7caadb2be530a81d99a63b3b98bf"
+    },
+    {
+      "path": "LABORATORY_RESULTS.md",
+      "bytes": 5750,
+      "sha256": "8056e0056d7000deff1a989e6190465d86652360dd8cb61be2cc09360818313d"
+    },
+    {
+      "path": "model_before_cancellation_fix.py",
+      "bytes": 3991,
+      "sha256": "ef0ef9dee305c73d7476c77a162a0feedaf57c6612855858416036b4706ccdcf"
+    },
+    {
+      "path": "PRODUCTION_PARAMETER_CONTEXT.json",
+      "bytes": 969,
+      "sha256": "0c6dbdcebbee786e34cc5af5ec4d4f7954d1961a1de3ee00428fa2648e2f55cb"
+    },
+    {
+      "path": "reuse_retention_source.py",
+      "bytes": 2264,
+      "sha256": "3fa98e63ba362b93341597976c823354461a2dd0843752a8f9b030b7a0b04f4b"
+    },
+    {
+      "path": "targeted_v1.txt",
+      "bytes": 100,
+      "sha256": "49a0ba74b14fec5aeeeaa912f77ead6924a4061df7f5a2aea595aa1243cc812c"
+    },
+    {
+      "path": "targeted_v2.txt",
+      "bytes": 100,
+      "sha256": "9adc7d8619e064a5952d35de1a1aa5ea42aa895cdcdbd5e98ed5903a29d30ad2"
+    }
+  ],
+  "file_count": 183
+}

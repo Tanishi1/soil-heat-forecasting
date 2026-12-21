@@ -1,0 +1,24 @@
+{
+  "source_sha256": {
+    "soilsens\\scripts\\fit_pdi_laboratory.py": "62728ac50558451ad57c93fd4d368e4713e1cda3edf89dc2f27dcd79aea246c4",
+    "soilsens\\experiments\\soil\\pdi_constitutive_probe.py": "9cd87fd8f5e00699bd0f5f4547366e5809c81da54ccbfce55faec9fe8661a6fe",
+    "soilsens\\src\\physics\\hydro.py": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce",
+    "proposal\\code\\07_local_ground_model\\local_moisture_transport.py": "f1fd7793f1aa604d7af0b3f079932b57301f7661888ba69736321dee110520f5"
+  },
+  "input_sha256": {
+    "SoilSens_Ampacity_Dataset\\03_Installation_and_Materials\\Material_Curves.csv": "6af4c054fba2ff546c3e766d4f472a256d3b9dfcdec9fa3da8bf66cd66f2b326",
+    "SoilSens_Ampacity_Dataset\\03_Installation_and_Materials\\Material_Properties.csv": "e86e50c40c6b22df037cfbb831f2ce4b04c46706ea20552b322d3f94b2bff9d8"
+  },
+  "primary": "https://doi.org/10.5194/hess-27-1565-2023",
+  "equations": "AppendixA1-A12;constrained vanGenuchten m=1-1/n;Peters2021 noncapillary coefficient1.35e-8",
+  "fixed": {
+    "oven_dry_head_m": 63095.7344480193,
+    "film_coefficient": 1.35e-08,
+    "capillary_quantile": 0.75,
+    "connectivity": 0.66
+  },
+  "protocol": "ComparePDI with fitted capillary-onlyVG,both conditional on published bulk porosity. Fit complete admissible retention and separately fit only wet80%of log-head span;evaluate withheld dry20%. Largest admissible K-theta point alone anchors capillary scale;all other K values are held out from scaling. Report liquid and separately added20C isothermal-vapour diagnostic. No model chosen by evaluation errors.",
+  "source_exclusion": "Expose same phi-1e-4 retention cutoff as current constructor;do not inflate phi or clip any data. Positive admissible K points used;all excluded points saved.",
+  "limitations": "Curves may be fitted/digitized rather than independent raw samples;not independent material/field validation. Published bulk-versus-sample packing mismatch remains. h0,c,quantile and connectivity are fixed literature/current assumptions;optimizer boxes are numerical exploration limits,not physical confidence intervals.20C vapour diagnostic is not established measurement temperature. PDI finite-oven-dry convention leaves a tiny nonzero filmK at zero modeled water;prototype only.",
+  "resources": "At most384 small deterministic least-squares fits;minutes,one BLAS thread;each completed fit checkpointed;no coupled simulation or GRU training."
+}

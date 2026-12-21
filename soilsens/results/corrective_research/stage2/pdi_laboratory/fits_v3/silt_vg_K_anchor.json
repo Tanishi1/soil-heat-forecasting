@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "K_capillary_scale_m_s": 1.3578964487921126e-08,
+  "anchor_theta": 0.3555,
+  "anchor_K_m_s": 8.193816948890485e-09,
+  "anchor_film_K_m_s": 0.0,
+  "anchor_vapour20C_K_m_s": 2.4163186009289338e-24,
+  "supported_points": 105,
+  "heldout_points": 104,
+  "interpretation": "Only wettest admissible conductivity point anchors scale. All other conductivity values do not influence retention fit or scale;source curves are not independent field samples."
+}
