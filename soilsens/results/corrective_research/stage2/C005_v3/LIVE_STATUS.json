@@ -1,1 +1,1 @@
-{"requested": 9, "scope": "Only status=ok full-horizon rows carry predictive metrics. Refused/failed prefixes have no full-window score. No Tref chosen from these outcomes.", "successful": 0, "terminal": 0}
+{"requested": 9, "scope": "Only status=ok full-horizon rows carry predictive metrics. Refused/failed prefixes have no full-window score. No Tref chosen from these outcomes.", "successful": 1, "terminal": 1}

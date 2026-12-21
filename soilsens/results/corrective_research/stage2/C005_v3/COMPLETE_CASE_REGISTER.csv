@@ -1,0 +1,2 @@
+job_id,case,fidelity,reference_C,completed_h,cpu_s,final_near_theta,max_abs_energy_J_m,max_water_relative,near_drying_drop,peak_C,restored_segments,status,wall_s
+C18_s_T10,18_AL_Fairhope_3_NE_20201126,screening,10.0,72.0,66.359375,0.09888941108370985,2.0691222744062543e-06,7.060171460250662e-11,0.02627031515425854,87.19048722195956,0,ok,66.91973304748535
