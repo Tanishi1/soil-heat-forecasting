@@ -22,6 +22,7 @@ def positive(value,label):
     return value
 
 def configure(cfg,*,conductor_capacity_basis='envelope',cable_layer_model='legacy_polymer'):
+    """Apply once to a pristine configuration;the default is identity,not reset."""
     if conductor_capacity_basis not in STORAGE_BASES:raise ValueError('Unknown conductor_capacity_basis')
     if cable_layer_model not in LAYER_MODELS:raise ValueError('Unknown cable_layer_model')
     if conductor_capacity_basis=='envelope' and cable_layer_model=='legacy_polymer':return cfg
@@ -30,6 +31,8 @@ def configure(cfg,*,conductor_capacity_basis='envelope',cable_layer_model='legac
         ct=result['cable_types'][name]
         if ct.get('construction')!='single_core_MV' or ct.get('n_conductors')!=1:raise ValueError('Cable inventory alternative requires an explicit single-core construction')
         conductor=ct['conductor'];original_ref=conductor['material_ref'];material=result['materials'][original_ref]
+        if '_nominal_capacity_' in original_ref or any(x['name']=='screen_copper_tape' for x in ct['layers']):
+            raise ValueError('Construction alternative already applied;start from a pristine configuration')
         radius=positive(ct['layers'][0]['r_inner_m'],'conductor radius');envelope=math.pi*radius**2
         nominal=positive(conductor['area_m2'],'nominal conductor area')
         if nominal>envelope:raise ValueError('Nominal metal area exceeds conductor envelope; reconcile geometry, never clip the fill fraction')
@@ -61,7 +64,9 @@ def inventory(cfg):
     """Configured per-metre inventories, not independently measured capacity."""
     result={}
     for name in sorted({c['cable_type'] for c in cfg['cables']}):
-        ct=cfg['cable_types'][name];conductor=ct['conductor'];radius=val(ct['layers'][0]['r_inner_m']);area=math.pi*radius**2
+        ct=cfg['cable_types'][name]
+        if ct.get('construction')!='single_core_MV' or ct.get('n_conductors')!=1:raise ValueError('Single-core thermal inventory required;never silently reduce a multicore cable')
+        conductor=ct['conductor'];radius=val(ct['layers'][0]['r_inner_m']);area=math.pi*radius**2
         cm=cfg['materials'][conductor['material_ref']]
         if cm['heat_capacity']['type']!='constant_volumetric':raise ValueError('Inventory needs configured constant cable capacity')
         C=val(cm['heat_capacity']['Cv_J_per_m3K'])*area;layers=[]

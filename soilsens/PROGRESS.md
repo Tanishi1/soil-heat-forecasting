@@ -354,3 +354,8 @@ Optional integrated porous enthalpy is verified and propagated through the asses
 ## Corrective Stage2 continuation:306 tests,terminal controls
 
 [Latest implementation,matched results,exact configurations and next work](results/corrective_research/stage2/continuation_checkpoint/README.md) consolidate C029 enthalpy,C016 missing-K refusal,C014 table refinement and raw source/porosity accounting.16 full numerical controls completed;historical defaults and97 frozen inputs remain unchanged. This does not expand the n=4 matched rating sample or resolve silt/loam experimental validation. Stage2 and the overall corrective program remain open.
+
+
+## Corrective Stage2 cable-inventory verified checkpoint
+
+[Implementation,exact configurations,complete matched tables and numerical checks](results/corrective_research/stage2/cable_inventory/CABLE_INVENTORY_RESULTS.md):325 tests,11 full construction controls,12 short controls andAPI propagation. Fine1mm/64sector combined peak change-0.911643C;this is not an experimental accuracy improvement. Historical defaults and97 frozen inputs remain unchanged. Stage2 is open;these controls do not expand n=4 forecast-rating evidence or resolve silt/loam.

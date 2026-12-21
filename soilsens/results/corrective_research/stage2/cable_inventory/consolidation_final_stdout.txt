@@ -1,0 +1,13 @@
+    load variant  peak_temperature_difference_C  max_abs_temperature_difference_C  final_near_theta_difference
+constant nominal                       0.008761                          0.382052                -4.944946e-06
+constant    tape                      -1.029217                          1.062699                 8.629715e-05
+constant    both                      -1.019084                          1.053596                 8.144812e-05
+  cyclic nominal                       0.014720                          0.391098                -5.383380e-08
+  cyclic    tape                      -0.903292                          0.903292                 2.376821e-05
+  cyclic    both                      -0.890885                          1.052227                 2.374621e-05
+ dt_s variant  max_abs_temperature_difference_C  final_temperature_difference_C
+ 60.0 nominal                          0.484143                        0.052410
+ 60.0    tape                          0.689625                       -0.689625
+ 60.0    both                          0.639001                       -0.639001
+ 30.0 nominal                          0.490425                        0.052043
+ 15.0 nominal                          0.493682                        0.051862

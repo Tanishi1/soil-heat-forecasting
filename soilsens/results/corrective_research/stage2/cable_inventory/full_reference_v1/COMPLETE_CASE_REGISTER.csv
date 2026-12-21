@@ -1,0 +1,2 @@
+id,load,variant,accepted_records,completed_h,cpu_s,final_C,final_near_theta,max_abs_energy_J_m,max_energy_relative,max_local_energy_J_m,max_water_relative,minimum_future_accepted_dt_h,near_drying_drop,peak_C,restored_segments,status,wall_s
+constant_both,constant,both,673,72.0,166.046875,88.17466383651798,0.09815886200912577,8.994429663289338e-06,2.3953739367616695e-14,1.7040950908153718e-06,7.10185426896275e-11,0.25,0.02675006920725692,88.17466383651798,0,ok,176.78197193145752

@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "conductor_capacity_basis": "envelope",
+      "cable_layer_model": "legacy_polymer",
+      "single_pass_config_identical": true,
+      "reported_inventory_identical": true
+    },
+    {
+      "conductor_capacity_basis": "envelope",
+      "cable_layer_model": "catalogue_copper_tape",
+      "single_pass_config_identical": true,
+      "reported_inventory_identical": true
+    },
+    {
+      "conductor_capacity_basis": "nominal_metal",
+      "cable_layer_model": "legacy_polymer",
+      "single_pass_config_identical": true,
+      "reported_inventory_identical": true
+    },
+    {
+      "conductor_capacity_basis": "nominal_metal",
+      "cable_layer_model": "catalogue_copper_tape",
+      "single_pass_config_identical": true,
+      "reported_inventory_identical": true
+    }
+  ],
+  "before_sha256": "da1f6d2aaf631258bf9d98647892300bf9062a03b00376ac41ce73cc1fe14dc9",
+  "after_sha256": "5516f57198f2c3c0f6e33d37eea254c6f281dbabeff21edc1c764d1174e81ed9",
+  "meaning": "Accepted runs use fresh configurations;single-pass outputs are exactly identical. Repeated transformations now explicitly refuse. Default remains identity rather than a reset."
+}

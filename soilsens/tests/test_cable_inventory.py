@@ -94,3 +94,18 @@ def test_unknown_construction_alternatives_refuse():
     _,cfg,_=case()
     with pytest.raises(ValueError,match='conductor_capacity_basis'):CC.configure(cfg,conductor_capacity_basis='fit_to_data')
     with pytest.raises(ValueError,match='cable_layer_model'):CC.configure(cfg,cable_layer_model='fit_to_data')
+
+
+def test_multicore_inventory_cannot_be_silently_reduced():
+    cfg=S.INS.MX.darmstadt_lv()
+    with pytest.raises(ValueError,match='never silently reduce'):CC.inventory(cfg)
+    with pytest.raises(ValueError,match='single-core'):CC.configure(cfg,conductor_capacity_basis='nominal_metal')
+
+
+def test_configuration_alternatives_refuse_reapplication():
+    _,cfg,_=case()
+    for options in [dict(conductor_capacity_basis='nominal_metal'),dict(cable_layer_model='catalogue_copper_tape'),
+        dict(conductor_capacity_basis='nominal_metal',cable_layer_model='catalogue_copper_tape')]:
+        once=CC.configure(cfg,**options)
+        assert CC.configure(once) is once
+        with pytest.raises(ValueError,match='already applied'):CC.configure(once,**options)

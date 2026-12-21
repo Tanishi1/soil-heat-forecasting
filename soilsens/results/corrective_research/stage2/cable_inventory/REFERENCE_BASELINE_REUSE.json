@@ -1,0 +1,16 @@
+{
+  "old_request": "soilsens/results/corrective_research/stage2/integrated_reference_v1/REQUEST.json",
+  "old_request_sha256": "dc84a4be60dda58291f6b9c0f5825b645612896337c9bb0a71dcf3db9230024c",
+  "old_result": "soilsens/results/corrective_research/stage2/integrated_reference_v1/COMPLETED.json",
+  "configuration_identical": true,
+  "environment_identical": true,
+  "unchanged_numerical_sources": [
+    "coupled.py",
+    "enthalpy_storage.py",
+    "hydro.py",
+    "cross_section_thermal_solver.py",
+    "radial_thermal_solver.py",
+    "angular_cable.py"
+  ],
+  "rationale": "Default configure is a no-op;its complete screening replay is exact. Reuse verified full fine-grid baseline instead of rerunning it;new combined variant executes independently."
+}

@@ -1,0 +1,582 @@
+{
+  "inputs": [
+    {
+      "path": "soilsens/models/cache/scaler.pkl",
+      "bytes": 781,
+      "sha256": "1728398ca30adbaf9b3d4c2dba81db6af2c2fa667a1410f0c1ef7ac5d8da0e9c"
+    },
+    {
+      "path": "soilsens/models/cache_purged/scaler.pkl",
+      "bytes": 781,
+      "sha256": "1728398ca30adbaf9b3d4c2dba81db6af2c2fa667a1410f0c1ef7ac5d8da0e9c"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260001/latest.pt",
+      "bytes": 1058106,
+      "sha256": "86ff9b0c70764a83a6de12c3fc57f022127aa7e92e294a5c156e8cbcd54475f6"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260001/model.pt",
+      "bytes": 262348,
+      "sha256": "cd0979d06997d626301ccbbf8d49b2599c0fa56863d5b8928a3556e2570c0cbc"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260001/pred_eval_all.npz",
+      "bytes": 46092533,
+      "sha256": "cf87354cebaaa637db17c2a0514afb9432f120ffb488205acdc0d33abb867a9c"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260001/pred_eval_spell.npz",
+      "bytes": 2018094,
+      "sha256": "2fc4390dd6b4c30de55644114226a2c68070d5908b38af5fbe1a8561bedd9a0e"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260001/pred_val.npz",
+      "bytes": 17086662,
+      "sha256": "01139badfb824cfa48c022ca42c2c306b2e982ca8c4d3fd03dfce3022fe46efb"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260002/latest.pt",
+      "bytes": 1058106,
+      "sha256": "936ae4dcf7739d997aec255592daf4b3a8cc48c89664a6b3fa7d1b80397355db"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260002/model.pt",
+      "bytes": 262348,
+      "sha256": "3d9e398efc2ce33adc30120ce07715ab0691ac3e7449f9b55efda87005a9f312"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260002/pred_eval_all.npz",
+      "bytes": 46128655,
+      "sha256": "0283fa3f46a0e74fc0797efa0e6bbfe96ecbf430754ab009e50d702926317166"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260002/pred_eval_spell.npz",
+      "bytes": 2019471,
+      "sha256": "19087949b2f9c155e2d83ab15591d3f6a2d65c0316bec941314b5c2b57c6ecd3"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260002/pred_val.npz",
+      "bytes": 17103351,
+      "sha256": "1f4cbfdc7166d8f83381364c70aef4c3db2a9537bb750c8b4325497cb16061d6"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260003/latest.pt",
+      "bytes": 1058234,
+      "sha256": "47507106dede2c8d562139097d171576fe23a080d2cbfc3939774fc669b6c0fa"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260003/model.pt",
+      "bytes": 262348,
+      "sha256": "bf4d94658f42d3bd6995842e5331654569db357f0db0ff1ea31eabe1cdf4c665"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260003/pred_eval_all.npz",
+      "bytes": 46057621,
+      "sha256": "151540578d675bb3e0db397b99735c6babfb08bbcb51c3ab1140d9ae3ee70094"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260003/pred_eval_spell.npz",
+      "bytes": 2018764,
+      "sha256": "9da5d9e514ecd67fe18d5289960eef4b4b41978300f8aa69459e6edd762569c7"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V1_s20260003/pred_val.npz",
+      "bytes": 17081371,
+      "sha256": "05b98996ed5650e358d7c71894fff1f855bc0050bc0ce8c2fd6a72e5d166b946"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260001/latest.pt",
+      "bytes": 1064250,
+      "sha256": "a52fcb5cebf0e4a8a1c1bad466d6c0552bf129d98c276dc266f81ebb3653af4c"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260001/model.pt",
+      "bytes": 263884,
+      "sha256": "3d8e08edbafd8886393577ef34db434b477b9992eb1f36ad10dbf6967913b76d"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260001/pred_eval_all.npz",
+      "bytes": 46165495,
+      "sha256": "1150b44b61f654fd6aff9716b55cd3b2d1c9d13bf46665e69dfe91006581db69"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260001/pred_eval_spell.npz",
+      "bytes": 2021377,
+      "sha256": "718ec711aff5a2199d48dd3ef73596d3fa0b99f630ce9435433df4be84a73470"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260001/pred_val.npz",
+      "bytes": 17118577,
+      "sha256": "a8827231869b8994382b37b861d8acccd1fbf52c22369621ee2a1894000532ac"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260002/latest.pt",
+      "bytes": 1064122,
+      "sha256": "bc15c2906d20c3474784bb47715c972df8cfd0f5a99dd24e7ac80b4906100153"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260002/model.pt",
+      "bytes": 263884,
+      "sha256": "9418bf01852798a216296cecb56a7801530012c3dd7529394521ae0961d6dcc3"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260002/pred_eval_all.npz",
+      "bytes": 46025193,
+      "sha256": "a7f2e4a8f52b3b07bb6858e6e3c015b25f4d73a05d5613828c3e919672311209"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260002/pred_eval_spell.npz",
+      "bytes": 2014296,
+      "sha256": "e3d8e159b536c3d930dd7047a6e3acba9e14d416b0cc8c599a048f89252c8581"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260002/pred_val.npz",
+      "bytes": 17074429,
+      "sha256": "472b6e8ae6ed1f2af7aa1e21baaa2659ebcc786dcf538ff1550218c702ff89bc"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260003/latest.pt",
+      "bytes": 1064378,
+      "sha256": "94c4a3861aac76a2391a97b969c60532e39b733cddc128ad1cdadcaa68b3ff9b"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260003/model.pt",
+      "bytes": 263884,
+      "sha256": "93200d24bc3b61d0eb3847fbced134707157a6ba1248f289f19656b169c841e4"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260003/pred_eval_all.npz",
+      "bytes": 46126257,
+      "sha256": "e5e66f276a4e2fa4256e760e41c6adeb8d26b6895602a65f275ab45fc8549945"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260003/pred_eval_spell.npz",
+      "bytes": 2018122,
+      "sha256": "c89ad2a22f9f87902bc5a9a8e8607081f6e0b71cad43c7148af8104b83ef0d17"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V2_s20260003/pred_val.npz",
+      "bytes": 17105133,
+      "sha256": "553467ab39e6e249503a031b1e372959ecfe2b0e5e6ed30e315168af2482a301"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260001/latest.pt",
+      "bytes": 1092922,
+      "sha256": "c7b7ade2645e0088c4a28fadfe705bd2c3af9540f2e7758c45656143fcfab304"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260001/model.pt",
+      "bytes": 271884,
+      "sha256": "f82622acb1da3913955e4f64c20cf7110d96ec9982d5a7ca045898395e829eef"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260001/pred_eval_all.npz",
+      "bytes": 46023073,
+      "sha256": "f2b63139f89fb41eed70d2f1a6016a7a078e9a10ed6b1a39cd4c131ad88267eb"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260001/pred_eval_spell.npz",
+      "bytes": 2022332,
+      "sha256": "e4034183e0e9b67e3897b41b89ddf8f939e188b9108a191cf9a34450e81ddc07"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260001/pred_val.npz",
+      "bytes": 17085801,
+      "sha256": "68966950221d3cf3057e17455a7f33adefe7175cdb04d177e5efe530bcfd4ded"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260002/latest.pt",
+      "bytes": 1093626,
+      "sha256": "dbb3c2a2dae1866a1d73caaa450659828a4ce76d3142f090fabf5bf8a11b11c1"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260002/model.pt",
+      "bytes": 271884,
+      "sha256": "20a0ba1fa626e9109612de364d1d0337517d16d1ad728ed1ae20ba9511fba143"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260002/pred_eval_all.npz",
+      "bytes": 46042041,
+      "sha256": "214920cf0942485e9d9703c9bbf6da6e55909521dce4ca7177745c298c520bf2"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260002/pred_eval_spell.npz",
+      "bytes": 2023455,
+      "sha256": "821c1afe9e61b09524ca04d1f94b9b1ce7c2a07610c5367dc4c2c7bf57610327"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260002/pred_val.npz",
+      "bytes": 17092730,
+      "sha256": "40346f2169ea25ee6405e23651a95a7c5698d4c98ebc0c2dc43498323031c2f6"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260003/latest.pt",
+      "bytes": 1093882,
+      "sha256": "38733fc65dcf6bd8c3c629a1314e0c12ee648a59130671759535c157cb823e7a"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260003/model.pt",
+      "bytes": 271884,
+      "sha256": "397e638deca7416c4aa662785e703f0061ebf7a27e36740197b9d157446a7fe1"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260003/pred_eval_all.npz",
+      "bytes": 46038124,
+      "sha256": "403c7cd2193dc28096757cbf991ec9120a16e290f05294d9406504e33b3c05ba"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260003/pred_eval_spell.npz",
+      "bytes": 2022535,
+      "sha256": "675832492de75aa7617a20926a71929595fb733634221cbc2e07c4dccebdae7a"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V3_s20260003/pred_val.npz",
+      "bytes": 17088839,
+      "sha256": "beba39b09c71adcef61435708e24ecee1e27bbe0ea92ceae630fec9a39e8a31a"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260001/latest.pt",
+      "bytes": 1123706,
+      "sha256": "5429f47af6f6006bc1d9faeb6a5e788f61c40479df08cbd32f36fe33eec543eb"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260001/model.pt",
+      "bytes": 279820,
+      "sha256": "95b22f09f4a466cf295e8ef6104f07024f9a7892cfebd4928df698978d98ed2b"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260001/pred_eval_all.npz",
+      "bytes": 46041923,
+      "sha256": "61da84b45442e8aec84cc0058f876913e284541b506c0df47842a044ee44b6fe"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260001/pred_eval_spell.npz",
+      "bytes": 2023088,
+      "sha256": "c1a1440825d6d541f760d997bb96fd0041844815cfd5253d811b5482da9024f0"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260001/pred_val.npz",
+      "bytes": 17090031,
+      "sha256": "ffcc3f2531d7c9882abd94bc75c005a56f2d7ee9c81a41e229075db26ae110e6"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260002/latest.pt",
+      "bytes": 1124090,
+      "sha256": "00cc88da6d140ab99a68ef730c6d58df623c99e824fec5f6fc0628bc76766176"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260002/model.pt",
+      "bytes": 279820,
+      "sha256": "034950ef80a6f38e5f8245f5c0694d30957a8900ffb73234a9d8b730e08bfd8d"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260002/pred_eval_all.npz",
+      "bytes": 46049413,
+      "sha256": "6a071d3bd534fdb5e9ad8e80fe5089fde114f226f93d3708283d0842526ea353"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260002/pred_eval_spell.npz",
+      "bytes": 2022825,
+      "sha256": "6a9575459e86f6c880ab402768327ddcc5498431e0bc089d54b28d69a300bbbe"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260002/pred_val.npz",
+      "bytes": 17096713,
+      "sha256": "5c9ed5338ca4a5f20b6ea1cb461130bcb02d47e3becbc8fce8d26f45ef8c9c2f"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260003/latest.pt",
+      "bytes": 1123770,
+      "sha256": "6981d808bf6a764ab2c21159fa5857b5c8b674a0923d2c65fdedfaf87148cb92"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260003/model.pt",
+      "bytes": 279820,
+      "sha256": "b6ceb4533ccbda3c74ef6ce8fc5b3f7a3f6b2867c5fd8afb50e9aad9f2135e1a"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260003/pred_eval_all.npz",
+      "bytes": 46021660,
+      "sha256": "973ebfb5fc275758becde68957c3cd3db51850e4464830eb21a4aa8c6edd8faf"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260003/pred_eval_spell.npz",
+      "bytes": 2022459,
+      "sha256": "39e28435224ad72bc834bf5dbd8303d9073b3b77133af52eecd22461eb180f31"
+    },
+    {
+      "path": "soilsens/results/framework_20261217/training/V4_s20260003/pred_val.npz",
+      "bytes": 17086831,
+      "sha256": "1bec642c523256edb7e8d9d70179faca386735e5c9fba3384312eb3b41d33ac3"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/Darmstadt_Experiment_Weather.csv",
+      "bytes": 3069934,
+      "sha256": "7632b4d2be0f03e74c7eb64b9fe21bd4224390bf6eabdc3ce943f97669823eb2"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/Darmstadt_Site_Weather.csv",
+      "bytes": 3019315,
+      "sha256": "50e158f56f7548cf025b96599c3f954c035c44ab052e8ef9e5f6ecfc175a421a"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/Darmstadt_Soil_Moisture.csv",
+      "bytes": 4086108,
+      "sha256": "c294a9b61255e32bd4bed15946b6bf8ca93fecf7411053dc1493d91d31a8584b"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/Soil_Properties.csv",
+      "bytes": 333891,
+      "sha256": "0031151b28e1aa660d9fec598c0b894cb895e5ed29e96e5eecd97412e166e85d"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/Stations.csv",
+      "bytes": 2598,
+      "sha256": "c56ed2c9f1eb7c2af6c7daa4fd7fdd4d80c4d03be74dc08aa3bc44395433b653"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/AL_Fairhope_3_NE.csv",
+      "bytes": 2432765,
+      "sha256": "77606d2189cf59ef7c2d010f0448da4b1c317d8c930619c34bcb009d130b783b"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/CA_Bodega_6_WSW.csv",
+      "bytes": 2481234,
+      "sha256": "21edcdbdcdd58f28eece1d517cd4b97c6c2ed50bf6d5627b0bd5cebc7b1688a3"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/CA_Santa_Barbara_11_W.csv",
+      "bytes": 2627505,
+      "sha256": "03c9a71a92a012936342314fddf4b7ab5a72bf88fb3485449d47db3a9f5066d6"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/MI_Chatham_1_SE.csv",
+      "bytes": 2406642,
+      "sha256": "182a0bd1019cfa2571188487072bdb89a5daad5090af941588a3b81757b0f70f"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/NC_Asheville_13_S.csv",
+      "bytes": 2498757,
+      "sha256": "6a6ba25df807f229577067e55810e03da98beee1a10efde9bfb7d8013afd0722"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/NE_Lincoln_8_ENE.csv",
+      "bytes": 2380778,
+      "sha256": "22df730dc55e488512d062badd10c18252d6ac804d0cb3f9c3bce8cee1e87077"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/NM_Las_Cruces_20_N.csv",
+      "bytes": 2539187,
+      "sha256": "28b477df27bdf63f29c0c5876de6d1d9b535d5f2f6962b1c334ef976733b7651"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/NM_Socorro_20_N.csv",
+      "bytes": 2446140,
+      "sha256": "f9a9c8c83dd83a85053bca531215b2ced68e2487d96a67b5f1cbfe40062141f6"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/NV_Mercury_3_SSW.csv",
+      "bytes": 2490953,
+      "sha256": "bdd6d4a44ebc5491651d2dce06df4cf674ee7f7b4537ba719d3d0756768aed2a"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/OK_Stillwater_2_W.csv",
+      "bytes": 2502859,
+      "sha256": "2fa9577efde487a79068c88d9644d21ff6da82b1f2c5f550cc4bdf1c12b56b30"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/OR_Riley_10_WSW.csv",
+      "bytes": 2381499,
+      "sha256": "40ab0aa6ff84b828710d26273f1439e30cd7dec694310781f9f085fc35c37baa"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/TX_Monahans_6_ENE.csv",
+      "bytes": 2526952,
+      "sha256": "e63d6a2608c0d26d6d9416908a720f9805e958aca56ff7cf32588f0401221497"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/USCRN_Hourly/WY_Sundance_8_NNW.csv",
+      "bytes": 2314808,
+      "sha256": "53296ca8899e164ee2b3bd333eb88684024277e5eba279e9a2592c076fc3423c"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/02_Electricity_and_Cables/Cable_Catalogue.csv",
+      "bytes": 7617,
+      "sha256": "dc0e394c6781571d5a866467fdf958adccf31c3691cdb306f3862157a082f2d6"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/02_Electricity_and_Cables/Experimental_Loading.csv",
+      "bytes": 8281153,
+      "sha256": "76b62ef92fa2648bf9647d223d7ba50b94b5f9d3eafa287734b14d7b810a882d"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/02_Electricity_and_Cables/Experimental_Temperatures.csv",
+      "bytes": 26264797,
+      "sha256": "1d8937a127b32d9411634425e9dc9c692684584d74fa79efd119ccbb0dde459c"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/02_Electricity_and_Cables/Load_Profile_Catalogue.csv",
+      "bytes": 1545,
+      "sha256": "0be6a47269a1181153946b1f0c768d1d254e6332321b576320d9b6dfdf73d3dc"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/02_Electricity_and_Cables/Load_Profiles.csv",
+      "bytes": 16902,
+      "sha256": "abeeba1bf96d16adc14e14f73f7d810b28ec7d25d89bbf9a0568363884c37061"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Backfill_Specifications.csv",
+      "bytes": 5949,
+      "sha256": "8299d0cd5369a89ceaf2ec5d318d26f2d05046ec2ba71e4fc8a405b0f8abc91a"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Experimental_Installations.csv",
+      "bytes": 5207,
+      "sha256": "866b2f0cd61c5320d77c146a7867357356a27333ca59b4213f13f516fe3d3649"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Material_Curves.csv",
+      "bytes": 731198,
+      "sha256": "6af4c054fba2ff546c3e766d4f472a256d3b9dfcdec9fa3da8bf66cd66f2b326"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Material_Properties.csv",
+      "bytes": 13677,
+      "sha256": "e86e50c40c6b22df037cfbb831f2ce4b04c46706ea20552b322d3f94b2bff9d8"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Reference_Installations.csv",
+      "bytes": 4899,
+      "sha256": "e88b6755b08e6bba7bf89acf3cf8ce3b24b294ef32013629647fe64178d4013f"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Sensor_Metadata.csv",
+      "bytes": 16357,
+      "sha256": "e4367c5aa43b2c09a8329de550b07056f3148316a0fab4db1556747056f0f5dd"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/04_Assessment_Cases/Experimental_Cases.csv",
+      "bytes": 4804,
+      "sha256": "16f0d33b9a573b40e82d852a604874343c4c77b14244d28a8f98b2a8853c1257"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/04_Assessment_Cases/Reference_Cases.csv",
+      "bytes": 43686,
+      "sha256": "8d6d7a9295577ad5294a8794ae12881552f787001be7f54fd6a430ff1019531b"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/05_Documentation/Data_Dictionary.csv",
+      "bytes": 54402,
+      "sha256": "e2c15a88c63aff702c1507ebc6089eee5c2d0ff3531dff65e6672daf75db456a"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/05_Documentation/Quality_Flags.csv",
+      "bytes": 4670,
+      "sha256": "e709ea1fe73a9586e3db20e1955e3b2e16df4d311b0d521b8dc3080ec6fda627"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/05_Documentation/Quality_Summary.csv",
+      "bytes": 4595,
+      "sha256": "bc12f30a0d7d9e5f03fe535d96e57188a7ce313129f7278ca0491c42f072e5e0"
+    },
+    {
+      "path": "SoilSens_Ampacity_Dataset/Source_Manifest.csv",
+      "bytes": 3300,
+      "sha256": "ab9e6651a29e9510b03ccd130efbe8e19dbb6c1164f658aac8701c99f63d1ea0"
+    }
+  ],
+  "input_count": 97,
+  "all_match_prior_freeze": true,
+  "prior_binding_sha256": "9ac4d30846beb4e4d1c1c8d2845e16de12a5f08347f5bb926c59ff14c88f37ef",
+  "current_source_sha256": {
+    "proposal/code/07_local_ground_model/cross_section_thermal_solver.py": "c9af8727563c8d7d4e79e47bd348317dc9a9591a8348133d3087139f6b13ae38",
+    "proposal/code/07_local_ground_model/make_examples.py": "566943470c062fe1d6021935778ee1661a7340fcc01f4b945dc50ade63ebe089",
+    "proposal/code/07_local_ground_model/radial_thermal_solver.py": "71a40468a0b36c24d37c6d2bd1a60a26b56584474af2e9721e8aba688b011489",
+    "soilsens/scripts/cable_inventory_api_final.py": "12211763e05ef4031e971598a8618785d818176fd9ab50de71a4e7779f9fcfb1",
+    "soilsens/scripts/cable_inventory_api_postguard.py": "9f8c42b3765022cb59b281f1e8149513d4299d67ed6bdbac5f5806d4551f1452",
+    "soilsens/scripts/cable_inventory_api_replay.py": "f45085d5121ce20078c83d33bcacd716daac816dce0b54cac14609ea3d6c6142",
+    "soilsens/scripts/cable_inventory_campaign.py": "95393da9d9ed5b5f96b4e6c38ed5e8f058051644649b21251ed33edee179eaf1",
+    "soilsens/scripts/cable_inventory_diagnostic.py": "76926e18573efca1d40344377643845f91d39b30c25e43cab342d70fa93e0a5f",
+    "soilsens/scripts/cable_source_followup.py": "b17e713b2a39c489574aa0b43c5f5c561f5b04f4bbb1694ed63ce9d869953b70",
+    "soilsens/scripts/consolidate_cable_inventory.py": "e35c3f9bbd94a65e4a4a977d96ea264f9c2a4297ec641b296496cf77056c327e",
+    "soilsens/scripts/consolidate_cable_inventory_final.py": "98ed47b41830e10b4d6b0137c183e6c5dabd2c48e68db46089dc51ae0f27205f",
+    "soilsens/scripts/finalize_cable_inventory.py": "7edf4bc355f0645fe6b441733f4339967659e962da421d5142def98d8a5a03db",
+    "soilsens/src/assessment/__init__.py": "13e7d173df186beb2c1d7eac5ee0837ab42e0dad7b4a9cb9d18ccc2d0cd002ce",
+    "soilsens/src/assessment/coupled_service.py": "0424198b6bda2622ddfc9c217ee3ff028f80e224678b93a7a926ce434cf6f9f8",
+    "soilsens/src/assessment/final_design.py": "4bf6f45d3c1ded78e60aa4102f0aaaa5d3c71360977413f8a8abe17bb6e40466",
+    "soilsens/src/assessment/physics_profiles.py": "f31e22d3947b8a6598d92e0f32306fecaa0849bde8656e3e523492e82bcf7354",
+    "soilsens/src/assessment/search_checkpoint.py": "8bf9efda8e159d9343b647a2be3717613a054bff68869e7148bb1ac4898731f3",
+    "soilsens/src/assessment/service.py": "2617e09f643931f167a089f5cb116e11ee4f9dcf04186a4019eb93ccf70c16dc",
+    "soilsens/src/physics/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soilsens/src/physics/adapter.py": "172b22c87a20e474fa361bad88c00c96ad88ddee33f441eb614f991ead0d9448",
+    "soilsens/src/physics/angular_cable.py": "c886da942640b89c33912994f1418cbac7e10e75a9a18e9d65599c25b76b427e",
+    "soilsens/src/physics/cable_construction.py": "5516f57198f2c3c0f6e33d37eea254c6f281dbabeff21edc1c764d1174e81ed9",
+    "soilsens/src/physics/coupled.py": "8a2e1332e5dfc945cc1567ee7905c692ffd3d77135229381d0743584b8505a8e",
+    "soilsens/src/physics/enthalpy_storage.py": "10e2e43d04843f5cdbf056cf85f232dea9de8821cbb3600b0b8a6d41460e23ff",
+    "soilsens/src/physics/environment.py": "56f741d521afdb92d14030499fe6a41e0ad756988d74b796305357e8a73f9704",
+    "soilsens/src/physics/hydro.py": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce",
+    "soilsens/src/physics/initialization.py": "095df2b309eda0c458085b3b5ee64612fe4c3f61ee884e26ea85f26ad26f7375",
+    "soilsens/src/physics/installation.py": "9edecb1de8e2ab897b4d162bf70ff6a5976f461443dcf9d79889b5c9532b5505",
+    "soilsens/src/physics/integral_conductivity.py": "e91a36ebe2e2e51e81923eab8f4fc0cf7309aa89d2d904001c6fa2bd7f2fb652",
+    "soilsens/src/physics/loading.py": "e79c37245435c74ee6b7ffe049ef69ab968c0aa5db489d10f3dca26149290b59",
+    "soilsens/src/physics/surface.py": "43c3a05c4b8ab544e47a98af29171a0cb49cd0a2676ee8c91ff3feb4dd4ce0e3",
+    "soilsens/tests/test_cable_inventory.py": "b33fa3e3f5b8627a1eed3cbae148ec5ed1e2eae116e3d45498aee23e0a9c30e2"
+  },
+  "terminal_campaigns": {
+    "full_screening_v1": {
+      "requested": 8,
+      "successful": 8,
+      "terminal": 8
+    },
+    "full_reference_v1": {
+      "requested": 1,
+      "successful": 1,
+      "terminal": 1
+    },
+    "finer1mm64_base_v1": {
+      "requested": 1,
+      "successful": 1,
+      "terminal": 1
+    },
+    "finer1mm64_both_v1": {
+      "requested": 1,
+      "successful": 1,
+      "terminal": 1
+    },
+    "pilot_v1": {
+      "requested": 4,
+      "successful": 4,
+      "terminal": 4
+    },
+    "transient_1min_v1": {
+      "requested": 4,
+      "successful": 4,
+      "terminal": 4
+    },
+    "transient_30s_v1": {
+      "requested": 2,
+      "successful": 2,
+      "terminal": 2
+    },
+    "transient_15s_v1": {
+      "requested": 2,
+      "successful": 2,
+      "terminal": 2
+    }
+  },
+  "tests": {
+    "repository": 325,
+    "backend_directory": 273
+  },
+  "api_peak_C": 66.24029155508464,
+  "python": "3.12.10",
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.2",
+    "pytest": "9.0.3"
+  },
+  "parent_checkpoint": "7aeae464a9e908a41a3757219fd1db87b44797e3",
+  "scope": "Current verification source archive supplements original immutable worker source archives. Final guards do not change any accepted single-pass configuration. No old request rewritten."
+}

@@ -16,7 +16,7 @@
       "verified_search_table": "soilsens/results/corrective_research/stage1/COPPER_SEARCH_VERIFIED.csv"
     },
     "2": {
-      "status": "C033_C034_implemented_323_tests_full_loading_controls_active",
+      "status": "C033_C034_verified_325_tests_11_full_controls_stage2_open",
       "path": "soilsens/results/corrective_research/stage2",
       "endpoint_report_sha256": "aec9b6f1215d08d6b46c1970de2704912dfe5bd65d2a888475c7ecd8b11d5a06",
       "conductivity_campaign": "soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json",
@@ -50,7 +50,12 @@
         "files": 1104
       },
       "prior_artifact_manifest_scope": "Earlier frozen endpoint/C005/reference substage;not overwritten by continuation",
-      "cable_inventory": "soilsens/results/corrective_research/stage2/cable_inventory/IMPLEMENTATION_CHECKPOINT.md"
+      "cable_inventory": "soilsens/results/corrective_research/stage2/cable_inventory/CABLE_INVENTORY_RESULTS.md",
+      "cable_inventory_manifest": {
+        "path": "soilsens/results/corrective_research/stage2/cable_inventory/ARTIFACT_MANIFEST.json",
+        "sha256": "480dea3b13a4ba8a07f88836b4763c78467103774c8ee9c2a447d7b5867bd6b6",
+        "files": 1015
+      }
     }
   },
   "historical_evidence": "Preserved in original paths and reference Git index; not overwritten or silently relabelled as corrected results."

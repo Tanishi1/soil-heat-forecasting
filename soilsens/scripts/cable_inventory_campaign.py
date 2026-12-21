@@ -34,7 +34,7 @@ def main(a):
     assert all(j['variant'] in VARIANTS and j['load'] in ['constant','cyclic'] for j in jobs)
     cyclic=dict(t_h=[0.,12.,24.,36.,48.,60.,72.],values_A=[750.,250.,750.,250.,750.,250.,250.],interpolation='hold')
     manifest=dict(jobs=jobs,input_sha256=inputs,environment=envfile.relative_to(ROOT).as_posix(),environment_sha256=sha(envfile),source_sha256=sources(),
-        pre_h=a.pre_h,horizon_h=a.horizon_h,warm_dt_h=.25,future_dt_h=a.dt_h,prior_A=250.,constant_A=750.,cyclic=cyclic,fidelity=a.fidelity,
+        pre_h=a.pre_h,horizon_h=a.horizon_h,warm_dt_h=.25,future_dt_h=a.dt_h,prior_A=250.,constant_A=750.,cyclic=cyclic,fidelity=a.fidelity,h_fine_override_m=a.h_fine_m,angular_override=a.angular_sectors,
         protocol='C033/C034 fixed inputs/windows within each loading: baseline, nominal-metal capacity, explicit tape, both. Unchanged electrical sources and physical/numerical guards.',
         scope='Hypothetical Southwire sand installation under retrospective environmental boundaries. No observed cable score, parameter calibration or measured ampacity claim.',
         assumptions='Nominal capacity neglects void heat and lay length. Tape is a continuous annulus t/(1-overlap); semiconducting regions retain representative polymer properties. Frozen catalogue retained despite differing online copies.',
@@ -54,6 +54,12 @@ def main(a):
         options=final_profile_options()[f'sand_closed_{a.fidelity}_v2']
         options.update(heat_storage='integrated_capacity',hydraulic_table_nodes=2400,
             conductor_capacity_basis=VARIANTS[job['variant']][0],cable_layer_model=VARIANTS[job['variant']][1])
+        if a.h_fine_m is not None:
+            if not 0.<a.h_fine_m<=options['h_fine_m']:raise ValueError('Explicit mesh override must refine the selected fidelity')
+            options['h_fine_m']=a.h_fine_m
+        if a.angular_sectors is not None:
+            if a.angular_sectors<options['angular_sectors']:raise ValueError('Explicit sector override must refine the selected fidelity')
+            options['angular_sectors']=a.angular_sectors
         keys={'backfill_material','native_proxy','h_fine_m','conductor_capacity_basis','cable_layer_model'}
         case={k:options[k] for k in keys};physics={k:v for k,v in options.items() if k not in keys};physics['native_proxy']=options['native_proxy']
         cfg,hmap=S.build_case(env,arrangement='single_direct',prior_A=250.,future_A=750.,initial_time_h=-a.pre_h,horizon_h=a.horizon_h,**case)
@@ -99,5 +105,6 @@ if __name__=='__main__':
     p.add_argument('--variants',default='base,nominal,tape,both');p.add_argument('--loads',default='constant,cyclic')
     p.add_argument('--environment',default='18_AL_Fairhope_3_NE_20201126')
     p.add_argument('--fidelity',default='screening',choices=['screening','reference'])
+    p.add_argument('--h-fine-m',type=float);p.add_argument('--angular-sectors',type=int)
     p.add_argument('--pre-h',type=float,default=96.);p.add_argument('--horizon-h',type=float,default=72.)
     p.add_argument('--dt-h',type=float,default=.25);main(p.parse_args())

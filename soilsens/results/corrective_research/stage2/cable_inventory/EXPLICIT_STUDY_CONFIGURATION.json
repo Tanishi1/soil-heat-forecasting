@@ -1,0 +1,47 @@
+{
+  "options": {
+    "angular_sectors": 32,
+    "backfill_init": "equilibrium",
+    "backfill_material": "sand_bed",
+    "balanced": false,
+    "cable_layer_model": "catalogue_copper_tape",
+    "clay_fraction": 0.01,
+    "conductivity_convention": "conductive_reference",
+    "conductor_capacity_basis": "nominal_metal",
+    "dry_endpoint_head_m": -100000.0,
+    "footprint_correction": true,
+    "gravity": true,
+    "h_fine_m": 0.002,
+    "heat_storage": "integrated_capacity",
+    "hydraulic_table_nodes": 2400,
+    "liquid_face": "integral",
+    "liquid_viscosity": false,
+    "measured_gap_policy": "interpolate_labelled",
+    "moisture_policy": "strict",
+    "native_init": "background",
+    "native_proxy": "sand",
+    "property_reference_C": 20.0,
+    "stefan": false,
+    "thermal_liquid": false,
+    "thermal_liquid_gain": 7.0,
+    "transport": true,
+    "use_surface": false,
+    "vapour": true,
+    "vapour_model": "cass_saito",
+    "vapour_storage": true
+  },
+  "case": {
+    "arrangement": "single_direct",
+    "prior_A": 250.0,
+    "future_A": 750.0,
+    "pre_h": 96.0,
+    "horizon_h": 72.0,
+    "dt_h": 0.25
+  },
+  "API": "Pass options with physics_profile=None;not a promoted release profile.",
+  "applicability": "Frozen Southwire single-core template;hypothetical characterized-proxy installation;not generic Darmstadt or station validation.",
+  "fine1mm64_override": {
+    "h_fine_m": 0.001,
+    "angular_sectors": 64
+  }
+}

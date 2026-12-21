@@ -6,7 +6,7 @@ The governing request is preserved in `soilsens/results/corrective_research/stag
 |---|---|---|
 |0|Freeze reference, reconcile branches, inventory all 86 findings|Complete: reference frozen,233 baseline tests, pre-correction commit/tag|
 |1|Copper reference, exact thermal support, accepted-state metadata, genuine ensemble scoring|Complete:259 tests and matched thermal/current revalidation; no retraining|
-|2|Material characterization,Pierre,conductivity convention,hydraulic/thermal support|In progress:C029/C016 implemented;9 full C014 controls and joint reference;306 tests;source pairing/dry laws/cable properties remain open|
+|2|Material characterization,Pierre,conductivity convention,hydraulic/thermal support|In progress:C029/C016/C014 andC033/C034 explicit controls verified;325 tests;source pairing,dry laws,severe-drying/rainfall and exact cable properties remain open|
 |3|Boundary, initialization and installation physics|Pending; historical sensitivities retained|
 |4|Constitutive, numerical and guarded-search verification|Existing scope preserved; targeted extensions pending|
 |5|Darmstadt and independent experimental evidence|Historical reconstruction preserved; loam/silt unresolved|
@@ -37,3 +37,8 @@ Expose600/1200/2400-node numerical controls and compare complete96h+72h hypothet
 ## Active cable-inventory substage
 
 C033/C034 configuration alternatives are verified by323 tests and short/API controls. Complete constant/cyclic and numerical-fidelity comparisons before reference adoption. Exact polymer/semiconducting and strand-lay properties remain open.
+
+
+## Cable-inventory substage terminal
+
+C033/C034:325 tests,11 full matched controls,12 short controls,API and fine refinement complete. Explicit usable alternatives retained;unmeasured product properties remain bounded rather than established. No active workers. Next Stage2:material-source pairing/site characterization,original thermal measurement convention,dry-range constitutive applicability and severe-drying/rainfall exposure. OverallStage2 stays open.

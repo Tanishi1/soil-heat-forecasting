@@ -1,0 +1,25 @@
+{
+  "primary_thesis": {
+    "url": "https://tuprints.ulb.tu-darmstadt.de/server/api/core/bitstreams/50b93ba7-f856-42f6-b7e3-c57e3358dd1d/content",
+    "sha256": "fa66f3123aecd000f411f268e982b1c5d44d69aae070be3eb3b82f440622a41b",
+    "bytes": 7239381,
+    "TLS_verification": true
+  },
+  "primary_title": "Constantin Balzer(2020),Calculation of ampacity ratings of power cable systems by the use of thermal quadrupoles under consideration of soil properties",
+  "reviewed_pages": {
+    "reference_temperature": "printed75,PDF95,section6.4.6",
+    "evaporation_method": "printed80,PDF100,section7.1"
+  },
+  "outcome": "20C here is an undisturbed rating reference,not an identification of the field workbook thermal measurement temperature. C005 remains unresolved;no measurement temperature was inferred from this passage.",
+  "polymer_lead": {
+    "url": "https://www.cableizer.com/documentation/sigma_i/",
+    "reported_reference": "IEC60853-2 Ed1.0",
+    "secondary_values_J_m3K": {
+      "EPR": 2000000.0,
+      "PVC": 1700000.0,
+      "XLPE": 2400000.0
+    },
+    "disposition": "Secondary documentation only;not a measurement of Southwire polymers or independently checked primary table. Current representative values remain unchanged;verify primary standard/product evidence before adoption."
+  },
+  "full_method": "GTJ20160027 original method full text not obtained in this follow-up. No new constitutive formulation adopted."
+}

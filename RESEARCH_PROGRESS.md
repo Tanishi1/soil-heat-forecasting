@@ -1,8 +1,16 @@
 # Corrective research progress
 
+## Latest verified cable-construction continuation
+
+325 repository-wide tests pass. C033/C034 alternatives and API propagation are verified;11 complete96h+72h controls and12 complete short controls are terminal with all journals preserved. Read `soilsens/results/corrective_research/stage2/cable_inventory/CABLE_INVENTORY_RESULTS.md` for exact matched results and configuration. No active numerical worker remains in this substage. Stage2 is OPEN.
+
+Combined construction lowers the constant-load peak by0.915502C at2mm/32sectors and0.911643C at1mm/64sectors. Fine refinement changes trajectories by at most0.124928C;the construction-effect change is0.053815C. Nominal-only capacity affects fast transients by up to0.493682C,but full-window peaks by only0.009-0.015C. This does not explain systematic underprediction. These are model controls,not additional independent validation or matched forecast-rating cases.
+
+Default full traces and final-state arrays reproduce the earlier control exactly.97 frozen inputs remain unchanged. Historical profiles retain envelope/polymer defaults;the source-supported nominal/tape approximations are explicit,not silently promoted. Material characterization,dry-range/rainfall convergence,loam/silt and later integrated rating work remain open. No GRU retraining,UI change,main merge or research freeze. The active sections below describe historical checkpoints superseded by this terminal summary.
+
 ## Active continuation: cable inventory and construction
 
-323 full-suite tests pass. C033/C034 configuration alternatives, analytical checks, four short pilots, four complete one-minute transients and the API replay are verified. Full constant/cyclic construction comparisons are ACTIVE with source-bound12h journals. Read `soilsens/results/corrective_research/stage2/cable_inventory/IMPLEMENTATION_CHECKPOINT.md` and `full_screening_v1/LIVE_STATUS.json`; resume accepted journals and skip completed cases. Historical defaults remain unchanged. Stage2 is OPEN.
+324 full-suite tests pass. C033/C034 configuration alternatives, analytical checks, four short pilots, four complete one-minute transients and the API replay are verified. Nine full constant/cyclic/reference controls are terminal. An additional1mm/64sector baseline/combined pair is ACTIVE with source-bound12h journals. Read `soilsens/results/corrective_research/stage2/cable_inventory/IMPLEMENTATION_CHECKPOINT.md` and `full_screening_v1/LIVE_STATUS.json`; resume accepted journals and skip completed cases. Historical defaults remain unchanged. Stage2 is OPEN.
 
 ## Prior verified continuation checkpoint (7ecb6837)
 

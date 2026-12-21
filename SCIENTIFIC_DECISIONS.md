@@ -60,3 +60,8 @@ Nine full table refinements and the combined fine-grid reference pass unchanged 
 ## CR-D014 — Separate core inventory from source-supported screen construction
 
 Use explicit nominal-metal and continuous-annulus copper-tape alternatives,not a heat-generation multiplier. Keep existing electrical law and all guards. Frozen source provenance takes precedence over differing online dimensions. Source-weight consistency does not identify conductor-only mass.323 tests and short/API controls pass;full loading transfer is active. No automatic application to Darmstadt or silent redefinition of legacy profiles.
+
+
+## CR-D015 — Construction inventory is bounded;cooling is retained as a negative finding
+
+Eleven full controls and325 tests verify explicit source-based construction options without changing electrical heating. Fine combined effects(-0.915502/-0.911643C) survive refinement and lower temperature;do not tune resistance or reject physics to repair underprediction. Nominal-metal storage neglects void heat/strand lay;uniform tape replaces part of the original jacket. Keep source/material scope,defensive refusals and default compatibility explicit. No release promotion or generic Al/multicore transfer. Full results and97-input preservation:stage2/cable_inventory/CABLE_INVENTORY_RESULTS.md.
