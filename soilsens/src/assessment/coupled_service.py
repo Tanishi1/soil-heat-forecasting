@@ -105,14 +105,16 @@ def build_case(env: E.Environment, *, arrangement="single_ducted", cable_id=None
 def make_model(env, cfg, hmap, *, transport=True, vapour=True, vapour_storage=True, thermal_liquid=False, use_surface=False, backfill_init="equilibrium",
                native_proxy="sand", gravity=True, balanced=True, refine=1.0, native_init="background", e_pot_mm_h=0.0, k_scale=1.0, K_scale=1.0, footprint_correction=True,
                vapour_model="constant", clay_fraction=None, conductivity_convention="as_measured", property_reference_C=20.,
-               liquid_viscosity=False, stefan=False, thermal_liquid_gain=None, dry_endpoint_head_m=None, measured_gap_policy="error", liquid_face="harmonic", angular_sectors=None, moisture_policy="strict", initial_time_h=None, heat_storage="fixed_reference"):
+               liquid_viscosity=False, stefan=False, thermal_liquid_gain=None, dry_endpoint_head_m=None, measured_gap_policy="error", liquid_face="harmonic", angular_sectors=None, moisture_policy="strict", initial_time_h=None, heat_storage="fixed_reference", hydraulic_table_nodes=600):
     initial_time_h=float(env.t_h[0] if initial_time_h is None else initial_time_h)
     if not np.isfinite(initial_time_h) or not env.t_h[0]<=initial_time_h<=env.t_h[-1]:
         raise ValueError("Native moisture initialization time is outside supplied environment")
+    if isinstance(hydraulic_table_nodes,(bool,np.bool_)) or not isinstance(hydraulic_table_nodes,(int,np.integer)) or hydraulic_table_nodes<2:
+        raise ValueError("hydraulic_table_nodes must be an integer >=2")
     names = set(hmap.values())
     mats = {n: hyd(n, K_scale=K_scale, vapour_model=vapour_model,
                    clay_fraction=clay_fraction.get(n) if isinstance(clay_fraction,dict) else clay_fraction,
-                   liquid_viscosity=liquid_viscosity,stefan=stefan,dry_endpoint_head_m=dry_endpoint_head_m) for n in names}
+                   liquid_viscosity=liquid_viscosity,stefan=stefan,dry_endpoint_head_m=dry_endpoint_head_m,n_tab=int(hydraulic_table_nodes)) for n in names}
     if measured_gap_policy not in ("error","interpolate_labelled"):raise ValueError("Unknown measured-property gap policy")
     cfg=copy.deepcopy(cfg)
     for name in hmap:
@@ -166,7 +168,7 @@ def assess_coupled(station, issue, mode, model="GRU_V3", *, T_limit_C=90.0, prio
     model_kw = {k: kw.pop(k) for k in list(kw) if k in ("transport", "vapour", "vapour_storage", "thermal_liquid", "use_surface", "backfill_init", "gravity",
                                                       "balanced", "refine", "native_init", "e_pot_mm_h", "k_scale", "K_scale", "footprint_correction",
                                                       "vapour_model", "clay_fraction", "conductivity_convention", "property_reference_C",
-                                                      "liquid_viscosity", "stefan", "thermal_liquid_gain", "dry_endpoint_head_m", "measured_gap_policy", "liquid_face", "angular_sectors", "moisture_policy", "heat_storage")}
+                                                      "liquid_viscosity", "stefan", "thermal_liquid_gain", "dry_endpoint_head_m", "measured_gap_policy", "liquid_face", "angular_sectors", "moisture_policy", "heat_storage", "hydraulic_table_nodes")}
     scen = kw.pop("scenario", None)
     if kw:
         raise ValueError(f"Unsupported assessment options: {sorted(kw)}")
@@ -209,6 +211,7 @@ def assess_coupled(station, issue, mode, model="GRU_V3", *, T_limit_C=90.0, prio
         out["environment"]["hydraulic_boundary_flags"] = flags
         active_hydraulic_names=sorted(set(mdl.hy.mat_names[mdl.hy.active].tolist()))
         out["active_hydraulic_materials"]=active_hydraulic_names
+        out["hydraulic_tables"]={n:dict(requested_nodes=m.table_nodes,total_nodes=len(m.th_tab)) for n,m in mdl.hmat.items()}
         out["unused_hydraulic_descriptors"]=sorted(set(mdl.hmat)-set(active_hydraulic_names))
         if profile_metadata is not None and active_hydraulic_names!=["sand"]:raise ValueError("Sand profile has a non-sand active hydraulic material")
         out["hydraulic_assumptions"] = {n: m.assumptions for n, m in mdl.hmat.items()}

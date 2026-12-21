@@ -16,7 +16,7 @@
       "verified_search_table": "soilsens/results/corrective_research/stage1/COPPER_SEARCH_VERIFIED.csv"
     },
     "2": {
-      "status": "C029_six_runs_C016_refusal_verified_C014_probe_material_stage_open",
+      "status": "C014_controls_verified_300_tests_nine_full_cases_active_material_stage_open",
       "path": "soilsens/results/corrective_research/stage2",
       "endpoint_report_sha256": "aec9b6f1215d08d6b46c1970de2704912dfe5bd65d2a888475c7ecd8b11d5a06",
       "conductivity_campaign": "soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json",
@@ -38,7 +38,8 @@
         "tests": 291,
         "exact_arrays": 40
       },
-      "constitutive_probe": "soilsens/results/corrective_research/stage2/constitutive_resolution/probe_v2"
+      "constitutive_probe": "soilsens/results/corrective_research/stage2/constitutive_resolution/probe_v2",
+      "constitutive_campaign": "soilsens/results/corrective_research/stage2/constitutive_resolution/full_v1/REQUESTED_CAMPAIGN.json"
     }
   },
   "historical_evidence": "Preserved in original paths and reference Git index; not overwritten or silently relabelled as corrected results."

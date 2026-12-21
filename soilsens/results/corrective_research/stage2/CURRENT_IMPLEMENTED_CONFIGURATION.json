@@ -27,7 +27,8 @@
       "native_init": "background",
       "footprint_correction": true,
       "use_surface": false,
-      "heat_storage": "fixed_reference"
+      "heat_storage": "fixed_reference",
+      "hydraulic_table_nodes": 600
     },
     "sand_closed_reference_v2": {
       "backfill_material": "sand_bed",
@@ -55,7 +56,8 @@
       "native_init": "background",
       "footprint_correction": true,
       "use_surface": false,
-      "heat_storage": "fixed_reference"
+      "heat_storage": "fixed_reference",
+      "hydraulic_table_nodes": 600
     },
     "sand_surface_screening_v2": {
       "backfill_material": "sand_bed",
@@ -84,7 +86,8 @@
       "footprint_correction": true,
       "use_surface": true,
       "h_max_y_m": 0.02,
-      "heat_storage": "fixed_reference"
+      "heat_storage": "fixed_reference",
+      "hydraulic_table_nodes": 600
     },
     "sand_surface_reference_v2": {
       "backfill_material": "sand_bed",
@@ -113,7 +116,8 @@
       "footprint_correction": true,
       "use_surface": true,
       "h_max_y_m": 0.01,
-      "heat_storage": "fixed_reference"
+      "heat_storage": "fixed_reference",
+      "hydraulic_table_nodes": 600
     }
   },
   "material_profiles": [
@@ -143,7 +147,7 @@
     "C016 explicit conductivity/provenance or refusal for missing-K materials"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "291-test complete suite;40 exact measured-material array identities;C029 six full matched runs preserved",
+  "verification": "300-test complete suite; explicit table refinement available;full material-resolution comparisons active",
   "available_verified_alternatives": {
     "integrated_capacity": {
       "version": "porous_integrated_cs20_70_v1",

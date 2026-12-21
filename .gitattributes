@@ -69,3 +69,6 @@ soilsens/tests/test_hydraulic_characterization.py -text whitespace=cr-at-eol
 soilsens/scripts/hydraulic_fallback_revalidation.py -text whitespace=cr-at-eol
 soilsens/scripts/constitutive_resolution_probe.py -text whitespace=cr-at-eol
 soilsens/scripts/record_hydraulic_checkpoint.py -text whitespace=cr-at-eol
+soilsens/scripts/table_resolution_campaign.py -text whitespace=cr-at-eol
+soilsens/tests/test_constitutive_resolution.py -text whitespace=cr-at-eol
+soilsens/scripts/record_table_control.py -text whitespace=cr-at-eol

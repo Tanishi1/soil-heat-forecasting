@@ -27,3 +27,8 @@ Stage-0 SHA256/reference capture and baseline tests are read-only, estimated min
 ## Stage2 characterization continuation
 
 C016 missing-data fallback is corrected and verified; existing measured-material results are unchanged. C014 four-material constitutive screening is complete; exposed table resolution and complete trajectory refinements are the next bounded campaign. C004/native characterization, conductivity convention, dry laws and cable properties remain open.
+
+
+## Active C014 full-trajectory campaign
+
+Expose600/1200/2400-node numerical controls and compare complete96h+72h hypothetical sand/silt/loam cases.300 tests pass. Numerical reference selection and interpretation await terminal matched results; no physical calibration or final-stage completion is implied.

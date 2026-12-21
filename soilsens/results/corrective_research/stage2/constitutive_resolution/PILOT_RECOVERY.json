@@ -1,0 +1,55 @@
+{
+  "jobs": [
+    {
+      "job": "loam_N2400",
+      "status": "postprocessing_recovered_full_short_pilot",
+      "peak_C": 67.09004350861547,
+      "max_water_relative": 6.790188126290133e-12,
+      "max_energy_relative": 4.959137113362952e-15,
+      "cpu_s": 7.046875
+    },
+    {
+      "job": "loam_N600",
+      "status": "postprocessing_recovered_full_short_pilot",
+      "peak_C": 67.09003394575342,
+      "max_water_relative": 7.848797233311839e-13,
+      "max_energy_relative": 4.651652390867864e-15,
+      "cpu_s": 6.796875
+    },
+    {
+      "job": "sand_N2400",
+      "status": "postprocessing_recovered_full_short_pilot",
+      "peak_C": 66.95239759531547,
+      "max_water_relative": 7.886409855078706e-12,
+      "max_energy_relative": 4.918618896371537e-15,
+      "cpu_s": 5.34375
+    },
+    {
+      "job": "sand_N600",
+      "status": "postprocessing_recovered_full_short_pilot",
+      "peak_C": 66.95239737558019,
+      "max_water_relative": 9.62276598569923e-13,
+      "max_energy_relative": 5.085340586880024e-15,
+      "cpu_s": 5.609375
+    },
+    {
+      "job": "silt_N2400",
+      "status": "postprocessing_recovered_full_short_pilot",
+      "peak_C": 63.77332640173562,
+      "max_water_relative": 6.680182426284395e-12,
+      "max_energy_relative": 5.174188374444267e-15,
+      "cpu_s": 7.71875
+    },
+    {
+      "job": "silt_N600",
+      "status": "postprocessing_recovered_full_short_pilot",
+      "peak_C": 63.77358660060918,
+      "max_water_relative": 7.416964052865608e-13,
+      "max_energy_relative": 4.823422894526472e-15,
+      "cpu_s": 5.515625
+    }
+  ],
+  "requested": 6,
+  "recovered": 6,
+  "diagnosis": "Simulation and CSV/journal completed; attempted integer conversion of all-NaN aggregate-only column failed during summary. Raw failed labels preserved. No simulation rerun and no guard change."
+}

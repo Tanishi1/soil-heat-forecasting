@@ -93,6 +93,9 @@ class HydraulicMaterial:
     def __init__(self, name, dataset_id, theta_s, theta_r=0.001, K_s=None, tortuosity=0.66, beta_thermal=4.0, n_tab=600,
                  psi_sat_m=-0.01, specific_storage=1e-4, psi_max_pos=20.0, K_scale=1.0, dry_endpoint_head_m=None, liquid_viscosity=False, stefan=False, pressure_Pa=101325., mobility_reference_C=20., K_s_source=None):
         from scipy.optimize import least_squares
+        if isinstance(n_tab,(bool,np.bool_)) or not isinstance(n_tab,(int,np.integer)) or n_tab<2:
+            raise ValueError("Hydraulic table needs an integer n_tab >=2")
+        self.table_nodes=int(n_tab)
         self.liquid_viscosity=bool(liquid_viscosity);self.stefan=bool(stefan)
         self.pressure_Pa=float(pressure_Pa);self.mobility_reference_C=float(mobility_reference_C)
         if not np.isfinite(self.pressure_Pa) or self.pressure_Pa<=0.:raise ValueError("Positive gas pressure required")

@@ -1,0 +1,7 @@
+COMPLETED sand_N600 {"status": "failed_or_refused", "error": "ValueError('cannot convert float NaN to integer')", "completed_h": 6.0, "cpu_s": 5.609375, "wall_s": 5.819676637649536, "full_horizon_metrics": null}
+COMPLETED sand_N2400 {"status": "failed_or_refused", "error": "ValueError('cannot convert float NaN to integer')", "completed_h": 6.0, "cpu_s": 5.34375, "wall_s": 5.509178161621094, "full_horizon_metrics": null}
+COMPLETED silt_N600 {"status": "failed_or_refused", "error": "ValueError('cannot convert float NaN to integer')", "completed_h": 6.0, "cpu_s": 5.515625, "wall_s": 5.6512534618377686, "full_horizon_metrics": null}
+COMPLETED silt_N2400 {"status": "failed_or_refused", "error": "ValueError('cannot convert float NaN to integer')", "completed_h": 6.0, "cpu_s": 7.71875, "wall_s": 7.902578830718994, "full_horizon_metrics": null}
+COMPLETED loam_N600 {"status": "failed_or_refused", "error": "ValueError('cannot convert float NaN to integer')", "completed_h": 6.0, "cpu_s": 6.796875, "wall_s": 6.941861629486084, "full_horizon_metrics": null}
+COMPLETED loam_N2400 {"status": "failed_or_refused", "error": "ValueError('cannot convert float NaN to integer')", "completed_h": 6.0, "cpu_s": 7.046875, "wall_s": 7.210149049758911, "full_horizon_metrics": null}
+CAMPAIGN_TERMINAL

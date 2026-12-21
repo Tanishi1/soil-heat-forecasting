@@ -1,0 +1,13 @@
+{
+  "before": {
+    "soilsens/src/physics/hydro.py": "e3475dd67a30db4f68b5891a5dde2d7a6ec003f4d1c514e5d713a3a57d421ecd",
+    "soilsens/src/assessment/coupled_service.py": "594f713081cf4eb4b1d95770cbc85ac50899568f7e7bdba9975590977e5bd99c",
+    "soilsens/src/assessment/physics_profiles.py": "573cd65f928ea935ea94ca5069e74f46afc8571968f436961a91ad0c57a2ed52"
+  },
+  "after": {
+    "soilsens/src/physics/hydro.py": "6bea73aff9e72b096dfba52fa9ed7e765315b35c12b286ff758e285d3a5912e8",
+    "soilsens/src/assessment/coupled_service.py": "7545afa7e54cb9af6b88df113f9a430fcd055e3f3d44b0dade98af6a8a997552",
+    "soilsens/src/assessment/physics_profiles.py": "3dd85165028c8cd7bd45d1c93d833f5ce1b259fc4931d2f1e5979b152423b136"
+  },
+  "change": "Expose n_tab through assessment; validate node count; report table sizes. Default600 and numerical formulas unchanged."
+}

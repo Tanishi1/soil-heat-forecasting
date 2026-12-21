@@ -5,7 +5,7 @@ import hashlib
 PROFILE_NAME='sand_study_angular_integral_v1'
 _SOURCE_SHA256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 _OPTIONS=dict(backfill_material='sand_bed',native_proxy='sand',h_fine_m=.004,
-              transport=True,balanced=False,heat_storage='fixed_reference',moisture_policy="strict",vapour_model='cass_saito',clay_fraction=.01,
+              transport=True,balanced=False,heat_storage='fixed_reference',hydraulic_table_nodes=600,moisture_policy="strict",vapour_model='cass_saito',clay_fraction=.01,
               conductivity_convention='conductive_reference',property_reference_C=20.,
               thermal_liquid_gain=7.,dry_endpoint_head_m=-1e5,
               measured_gap_policy='interpolate_labelled',liquid_face='integral',angular_sectors=8)
@@ -37,6 +37,8 @@ def resolve_physics_profile(name,overrides):
     for key,value in overrides.items():
         if key=='h_fine_m':
             if not 0<float(value)<=base['h_fine_m']:raise ValueError(f'Profile mesh must be {base["h_fine_m"]} m or finer; geometry guards still apply')
+        elif key=='hydraulic_table_nodes':
+            if isinstance(value,bool) or not isinstance(value,int) or value<base['hydraulic_table_nodes']:raise ValueError('Profile hydraulic table may only be refined; use explicit options for coarser diagnostics')
         elif key=='angular_sectors':
             if not isinstance(value,int) or value<base['angular_sectors']:raise ValueError(f'Profile requires at least {base["angular_sectors"]} cable sectors')
         elif key=='h_max_y_m' and key in base:

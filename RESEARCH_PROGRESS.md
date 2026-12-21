@@ -49,3 +49,8 @@ This supersedes the earlier unimplemented-storage status. Stage2 remains open: n
 ## C016 verified continuation checkpoint
 
 Missing measured K now requires explicit finite positive K_s and provenance or refusal.13 targeted tests,291 full-suite tests and40 exact table identities pass. No existing four-material prediction changes. See `stage2/hydraulic_characterization/CHARACTERIZATION_RESULTS.md`. The new four-material C014 constitutive probe finds non-negligible pointwise table-resolution effects; complete trajectory refinements are next. All computational workers are terminal at this checkpoint. Stage2 remains open.
+
+
+## C014 active continuation checkpoint
+
+Numerical table resolution is explicit through the assessment service;300 tests pass and default identity is verified. Nine full material/resolution comparisons are running with12h journals. See stage2/constitutive_resolution/TABLE_CONTROL_CHECKPOINT.md and full_v1/LIVE_STATUS.json. Preserve all completed cases and resume identical-source partial journals; do not restart the campaign. C029 and C016 are pushed; Stage2 remains open.

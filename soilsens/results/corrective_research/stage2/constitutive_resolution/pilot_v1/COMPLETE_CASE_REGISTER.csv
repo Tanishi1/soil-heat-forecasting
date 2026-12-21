@@ -1,0 +1,7 @@
+id,material,nodes,completed_h,cpu_s,error,full_horizon_metrics,status,wall_s
+sand_N600,sand,600,6.0,5.609375,ValueError('cannot convert float NaN to integer'),,failed_or_refused,5.819676637649536
+sand_N2400,sand,2400,6.0,5.34375,ValueError('cannot convert float NaN to integer'),,failed_or_refused,5.509178161621094
+silt_N600,silt,600,6.0,5.515625,ValueError('cannot convert float NaN to integer'),,failed_or_refused,5.6512534618377686
+silt_N2400,silt,2400,6.0,7.71875,ValueError('cannot convert float NaN to integer'),,failed_or_refused,7.902578830718994
+loam_N600,loam,600,6.0,6.796875,ValueError('cannot convert float NaN to integer'),,failed_or_refused,6.941861629486084
+loam_N2400,loam,2400,6.0,7.046875,ValueError('cannot convert float NaN to integer'),,failed_or_refused,7.210149049758911

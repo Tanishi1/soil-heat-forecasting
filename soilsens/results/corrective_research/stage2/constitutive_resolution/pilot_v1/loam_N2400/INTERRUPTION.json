@@ -1,0 +1,1 @@
+{"completed_h": 6.0, "cpu_s": 7.046875, "error": "ValueError('cannot convert float NaN to integer')", "full_horizon_metrics": null, "status": "failed_or_refused", "wall_s": 7.210149049758911}

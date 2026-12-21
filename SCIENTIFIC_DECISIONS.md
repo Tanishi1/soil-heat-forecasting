@@ -45,3 +45,8 @@ Implement C029 explicitly with the integral of existing cs20/cs70, preserving ph
 ## CR-D011 — Refuse missing conductivity; distinguish table resolution
 
 Remove only the hidden C0161e-6m/s fallback. Require explicit positive K_s and provenance when measured K is absent.40 active-material tables remain exact and291 tests pass. C014 probing finds material-dependent constitutive resolution effects; do not confuse pointwise synthetic flux changes with experimental or complete cable errors. Continue controlled full trajectories before changing numerical defaults.
+
+
+## CR-D012 — Expose numerical resolution before selecting a reference
+
+Keep the600-node algorithm/default and expose hydraulic_table_nodes end-to-end.300 tests pass. Preserve pointwise constitutive discrepancies and recovered bookkeeping failures. Compare full trajectories across sand/silt/loam before interpreting effects or changing a reference; do not choose physical parameters by cable error.
