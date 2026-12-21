@@ -1,0 +1,13 @@
+cable_id,size,copper_weight_lb_kft,copper_weight_kg_m,conductor_od_mm,scope
+SW_2AWG_CU_15KV_EPR,2,275.0,0.4092450844816273,6.81,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_1AWG_CU_15KV_EPR,1,328.0,0.48811777349081364,7.59,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_1_0AWG_CU_15KV_EPR,1/0,401.0,0.596753741371391,8.53,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_2_0AWG_CU_15KV_EPR,2/0,486.0,0.7232476765748032,9.55,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_3_0AWG_CU_15KV_EPR,3/0,597.0,0.8884338743110237,10.74,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_4_0AWG_CU_15KV_EPR,4/0,739.0,1.0997531542979002,12.06,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_250KCMIL_CU_15KV_EPR,250,860.0,1.2798209914698162,13.21,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_350KCMIL_CU_15KV_EPR,350,1178.0,1.7530571255249343,15.65,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_500KCMIL_CU_15KV_EPR,500,1653.0,2.4599349987204726,18.69,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_600KCMIL_CU_15KV_EPR,600,1963.0,2.9212658212270344,20.65,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_750KCMIL_CU_15KV_EPR,750,2441.0,3.6326081862532806,23.06,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."
+SW_1000KCMIL_CU_15KV_EPR,1000,3219.0,4.790399734350394,26.92,"Manufacturer total Copper Weight header, not a separately measured conductor mass. Nominal dimensions/tolerances."

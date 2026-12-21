@@ -1,0 +1,8 @@
+{
+  "runner_sha256": "76926e18573efca1d40344377643845f91d39b30c25e43cab342d70fa93e0a5f",
+  "catalogue_sha256": "dc0e394c6781571d5a866467fdf958adccf31c3691cdb306f3862157a082f2d6",
+  "construction_source_sha256": "ed554c31121c7ec2e2759ff71c536843ad5022780c73654eff0aded61025f1a6",
+  "source_pdf_binding": "FROZEN_SOURCE.json",
+  "evaluated_configurations": 52,
+  "interpretation": "Area ratio is a geometric inventory comparison, not a measured fill fraction or strand-lay correction. Copper Weight consistency does not identify each component or validate thermal capacity."
+}

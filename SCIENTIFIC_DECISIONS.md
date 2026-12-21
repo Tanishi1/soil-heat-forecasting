@@ -55,3 +55,8 @@ Keep the600-node algorithm/default and expose hydraulic_table_nodes end-to-end.3
 ## CR-D013 — Source mismatch is visible; numerical controls do not establish material validation
 
 Nine full table refinements and the combined fine-grid reference pass unchanged guards. Retain600 with scoped evidence and expose refinement;do not infer long-drying/rainfall convergence from these cases. Published bulk porosities remain unchanged despite source curves extending above them. Expose actual omitted points and correct generic-versus-published provenance.80 arrays remain exact and306 tests pass;no curve repair or arbitrary porosity increase. The new joint study configuration is explicit,not a silently promoted production profile.97 original material/model/scaler inputs remain unchanged.
+
+
+## CR-D014 — Separate core inventory from source-supported screen construction
+
+Use explicit nominal-metal and continuous-annulus copper-tape alternatives,not a heat-generation multiplier. Keep existing electrical law and all guards. Frozen source provenance takes precedence over differing online dimensions. Source-weight consistency does not identify conductor-only mass.323 tests and short/API controls pass;full loading transfer is active. No automatic application to Darmstadt or silent redefinition of legacy profiles.

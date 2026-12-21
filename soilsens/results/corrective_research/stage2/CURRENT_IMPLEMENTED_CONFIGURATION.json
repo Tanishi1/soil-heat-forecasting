@@ -28,7 +28,9 @@
       "footprint_correction": true,
       "use_surface": false,
       "heat_storage": "fixed_reference",
-      "hydraulic_table_nodes": 600
+      "hydraulic_table_nodes": 600,
+      "conductor_capacity_basis": "envelope",
+      "cable_layer_model": "legacy_polymer"
     },
     "sand_closed_reference_v2": {
       "backfill_material": "sand_bed",
@@ -57,7 +59,9 @@
       "footprint_correction": true,
       "use_surface": false,
       "heat_storage": "fixed_reference",
-      "hydraulic_table_nodes": 600
+      "hydraulic_table_nodes": 600,
+      "conductor_capacity_basis": "envelope",
+      "cable_layer_model": "legacy_polymer"
     },
     "sand_surface_screening_v2": {
       "backfill_material": "sand_bed",
@@ -87,7 +91,9 @@
       "use_surface": true,
       "h_max_y_m": 0.02,
       "heat_storage": "fixed_reference",
-      "hydraulic_table_nodes": 600
+      "hydraulic_table_nodes": 600,
+      "conductor_capacity_basis": "envelope",
+      "cable_layer_model": "legacy_polymer"
     },
     "sand_surface_reference_v2": {
       "backfill_material": "sand_bed",
@@ -117,7 +123,9 @@
       "use_surface": true,
       "h_max_y_m": 0.01,
       "heat_storage": "fixed_reference",
-      "hydraulic_table_nodes": 600
+      "hydraulic_table_nodes": 600,
+      "conductor_capacity_basis": "envelope",
+      "cable_layer_model": "legacy_polymer"
     }
   },
   "material_profiles": [
@@ -147,7 +155,7 @@
     "C016 explicit conductivity/provenance or refusal for missing-K materials"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "306 final complete-suite tests;16 terminal full controls;API propagation;80 exact arrays;97 unchanged frozen inputs",
+  "verification": "323 complete-suite tests plus short and API controls;construction full-window comparisons active",
   "available_verified_alternatives": {
     "integrated_capacity": {
       "version": "porous_integrated_cs20_70_v1",
@@ -155,7 +163,8 @@
       "promotion": "Explicit study mode; historical v2 defaults preserved; broader material/integrated revalidation pending.",
       "evidence": "enthalpy_capacity/CAPACITY_RESULTS.md"
     },
-    "joint_reference_control": "continuation_checkpoint/REFERENCE_STUDY_CONFIGURATION.json"
+    "joint_reference_control": "continuation_checkpoint/REFERENCE_STUDY_CONFIGURATION.json",
+    "cable_inventory": "Explicit nominal_metal and catalogue_copper_tape options;full loading transfer active,not a promoted release"
   },
   "source_accounting": "Raw retention-versus-porosity counts and generic/published assignment provenance are exposed;no physical data or filter change"
 }

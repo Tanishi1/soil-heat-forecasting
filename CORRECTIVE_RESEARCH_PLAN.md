@@ -32,3 +32,8 @@ C016 missing-data fallback is corrected and verified; existing measured-material
 ## Active C014 full-trajectory campaign
 
 Expose600/1200/2400-node numerical controls and compare complete96h+72h hypothetical sand/silt/loam cases.300 tests pass. Numerical reference selection and interpretation await terminal matched results; no physical calibration or final-stage completion is implied.
+
+
+## Active cable-inventory substage
+
+C033/C034 configuration alternatives are verified by323 tests and short/API controls. Complete constant/cyclic and numerical-fidelity comparisons before reference adoption. Exact polymer/semiconducting and strand-lay properties remain open.

@@ -1,0 +1,96 @@
+....FFF..........                                                        [100%]
+================================== FAILURES ===================================
+_____ test_nominal_conductor_inventory_and_identical_steady_operators[32] _____
+
+sectors = 32
+
+    @pytest.mark.parametrize('sectors',[None,1,8,32])
+    def test_nominal_conductor_inventory_and_identical_steady_operators(sectors):
+        _,base,_=case();_,changed,_=case('nominal_metal')
+>       a=X.build_model(base,angular_sectors=sectors);b=X.build_model(changed,angular_sectors=sectors)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_cable_inventory.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:513: in build_model
+    activate(mdl,angular_sectors)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+model = <cross_section_thermal_solver.Model object at 0x000001F19EAE5D00>
+sectors = 32
+
+    def activate(model,sectors):
+        if not isinstance(sectors,(int,np.integer)) or sectors<1:raise ValueError('Positive integer cable sector count required')
+        if hasattr(model,'T'):raise ValueError('Select angular cable geometry before initialization')
+        model.angular_sectors=int(sectors);ns=int(sectors);g=model.g
+        owner=np.full(g.N,-1,int);sector=np.full(g.N,-1,int);off=g.N
+        for ci,ch in enumerate(model.chains):
+            foot=np.flatnonzero(ch['foot'].ravel());cx=float(ch['cable']['position']['x_m']['value']);cy=float(ch['cable']['position']['depth_m']['value'])
+            angle=np.mod(np.arctan2(g.Y.ravel()[foot]-cy,g.X.ravel()[foot]-cx)+math.pi/ns,2*math.pi)
+            owner[foot]=ci;sector[foot]=np.floor(angle*ns/(2*math.pi)).astype(int)
+            nr=ch['n'];ch['radial_n']=nr;ch['radial_G']=ch['G'].copy();ch['idx']=np.arange(off,off+ns*nr);off+=ns*nr
+            ch['C']=np.tile(ch['C']/ns,ns);ch['area']=np.tile(ch['area']/ns,ns);ch['is_cond']=np.tile(ch['is_cond'],ns);ch['n']=ns*nr
+        model.Ntot=off;model.angular_owner=owner;model.angular_sector=sector
+        model.fixed=model.fixed|model.cable_footprint_mask
+        model.Cv[model.cable_footprint_mask]=0. # removed ghost capacity, never physical storage
+        ID=g.idx();faces=[];perimeter=np.zeros((len(model.chains),ns))
+        for aa,bb,area,da,db in [(ID[:,:-1].ravel(),ID[:,1:].ravel(),g.DY[:,:-1].ravel(),g.DX[:,:-1].ravel(),g.DX[:,1:].ravel()),(ID[:-1,:].ravel(),ID[1:,:].ravel(),g.DX[:-1,:].ravel(),g.DY[:-1,:].ravel(),g.DY[1:,:].ravel())]:
+            mask=(owner[aa]!=owner[bb])&((owner[aa]>=0)|(owner[bb]>=0))
+            for a,b,A,d1,d2 in zip(aa[mask],bb[mask],area[mask],da[mask],db[mask]):
+                faces.append((int(a),int(b),float(A),float(d1),float(d2)))
+                for cell in [a,b]:
+                    if owner[cell]>=0:perimeter[owner[cell],sector[cell]]+=A
+>       if np.any(perimeter==0):raise ValueError('Cable angular boundary is unresolved; refine Cartesian geometry or reduce sector count')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: Cable angular boundary is unresolved; refine Cartesian geometry or reduce sector count
+
+soilsens\src\physics\angular_cable.py:33: ValueError
+_________ test_adiabatic_manufactured_heating_uses_nominal_mass[None] _________
+
+sectors = None
+
+    @pytest.mark.parametrize('sectors',[None,8])
+    def test_adiabatic_manufactured_heating_uses_nominal_mass(sectors):
+        _,cfg,_=case('nominal_metal');cfg['cable_types']['SW350']['conductor']['alpha_per_K']['value']=0.
+        m=X.build_model(cfg,angular_sectors=sectors);m.initialise(0.)
+        m.K=sp.csr_matrix((m.Ntot,m.Ntot));m.K_FF=sp.csr_matrix((len(m.free),len(m.free)));m.K_FD=None
+        before=m.T.copy();q=750.**2*.10171e-3*(1.+.0074);dt=60.
+        m.thermal_step(750.,0.,dt/3600.,dt,picard=40)
+        ch=m.chains[0];ids=ch['idx'][ch['is_cond']]
+        expected=20.+q*dt/(3.45e6*177.3e-6)
+        np.testing.assert_allclose(m.T[ids],expected,rtol=0.,atol=2e-11)
+>       assert float((m.C*(m.T-before))[m.free].sum())==pytest.approx(q*dt,abs=1e-7)
+E       assert 264226.9535013477 == 3458.1145725 ± 1.0e-07
+E         
+E         comparison failed
+E         Obtained: 264226.9535013477
+E         Expected: 3458.1145725 ± 1.0e-07
+
+soilsens\tests\test_cable_inventory.py:45: AssertionError
+__________ test_adiabatic_manufactured_heating_uses_nominal_mass[8] ___________
+
+sectors = 8
+
+    @pytest.mark.parametrize('sectors',[None,8])
+    def test_adiabatic_manufactured_heating_uses_nominal_mass(sectors):
+        _,cfg,_=case('nominal_metal');cfg['cable_types']['SW350']['conductor']['alpha_per_K']['value']=0.
+        m=X.build_model(cfg,angular_sectors=sectors);m.initialise(0.)
+        m.K=sp.csr_matrix((m.Ntot,m.Ntot));m.K_FF=sp.csr_matrix((len(m.free),len(m.free)));m.K_FD=None
+        before=m.T.copy();q=750.**2*.10171e-3*(1.+.0074);dt=60.
+        m.thermal_step(750.,0.,dt/3600.,dt,picard=40)
+        ch=m.chains[0];ids=ch['idx'][ch['is_cond']]
+        expected=20.+q*dt/(3.45e6*177.3e-6)
+        np.testing.assert_allclose(m.T[ids],expected,rtol=0.,atol=2e-11)
+>       assert float((m.C*(m.T-before))[m.free].sum())==pytest.approx(q*dt,abs=1e-7)
+E       assert 264226.9535013477 == 3458.1145725 ± 1.0e-07
+E         
+E         comparison failed
+E         Obtained: 264226.9535013477
+E         Expected: 3458.1145725 ± 1.0e-07
+
+soilsens\tests\test_cable_inventory.py:45: AssertionError
+=========================== short test summary info ===========================
+FAILED soilsens/tests/test_cable_inventory.py::test_nominal_conductor_inventory_and_identical_steady_operators[32]
+FAILED soilsens/tests/test_cable_inventory.py::test_adiabatic_manufactured_heating_uses_nominal_mass[None]
+FAILED soilsens/tests/test_cable_inventory.py::test_adiabatic_manufactured_heating_uses_nominal_mass[8]
+3 failed, 14 passed in 11.83s

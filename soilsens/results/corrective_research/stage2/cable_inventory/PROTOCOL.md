@@ -1,0 +1,5 @@
+# C033/C034 construction protocol
+
+Compare the frozen envelope/polymer model, nominal-metal conductor capacity, explicit catalogue copper tape, and their combination. No electrical loss/source change or calibration to cable scores. Nominal capacity neglects void heat and strand-lay extra length; tape is the continuous-annulus equivalent t/(1-overlap), while unresolved semiconducting regions retain representative polymer properties. Never treat this as a uniquely measured full cable construction.
+
+Verify intrinsic/total heat inventory, independent adiabatic heating, unchanged electrical sources, steady-state capacity invariance, analytical shell-resistance difference, angular conservation and incompatible restart refusal. Then short pilot and complete matched96h+72h runs under constant and cyclic loading; add reference fidelity for consequential differences. Same windows/masks/initialization. Retain negative results. Estimate screening full cost1-3minutes/case, reference2-5minutes; storage<1GB. Preserve sources/checkpoints and historical defaults. No GRU retraining or UI changes.

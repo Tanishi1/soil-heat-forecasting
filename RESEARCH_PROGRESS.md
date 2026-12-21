@@ -1,6 +1,10 @@
 # Corrective research progress
 
-## Latest verified continuation checkpoint
+## Active continuation: cable inventory and construction
+
+323 full-suite tests pass. C033/C034 configuration alternatives, analytical checks, four short pilots, four complete one-minute transients and the API replay are verified. Full constant/cyclic construction comparisons are ACTIVE with source-bound12h journals. Read `soilsens/results/corrective_research/stage2/cable_inventory/IMPLEMENTATION_CHECKPOINT.md` and `full_screening_v1/LIVE_STATUS.json`; resume accepted journals and skip completed cases. Historical defaults remain unchanged. Stage2 is OPEN.
+
+## Prior verified continuation checkpoint (7ecb6837)
 
 Stage2 is OPEN; this continuation is terminal with no active workers.306 final tests pass. C029 integrated enthalpy,C016 missing-K refusal,C014 explicit table refinement and raw material-source accounting are implemented.16 full controls completed,with exact source/journal preservation; these are not16 independent validation cases or an expanded rating sample. Read `soilsens/results/corrective_research/stage2/continuation_checkpoint/README.md` and its exact reference-study configuration first.
 
@@ -62,3 +66,8 @@ Missing measured K now requires explicit finite positive K_s and provenance or r
 ## C014 active continuation checkpoint
 
 Numerical table resolution is explicit through the assessment service;300 tests pass and default identity is verified. Nine full material/resolution comparisons are running with12h journals. See stage2/constitutive_resolution/TABLE_CONTROL_CHECKPOINT.md and full_v1/LIVE_STATUS.json. Preserve all completed cases and resume identical-source partial journals; do not restart the campaign. C029 and C016 are pushed; Stage2 remains open.
+
+
+## Active C033/C034 continuation
+
+323 tests pass. Explicit nominal-metal storage and catalogue-tape alternatives are implemented and API-verified;defaults remain unchanged. Four pilots and four one-minute transients are terminal. Full constant/cyclic comparisons are active;read stage2/cable_inventory/IMPLEMENTATION_CHECKPOINT.md and full_screening_v1/LIVE_STATUS.json. Preserve accepted12h journals and completed cases. No physical fitting or broader validation claim.

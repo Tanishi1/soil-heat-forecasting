@@ -20,6 +20,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from . import cable_construction as CC
 
 PHYS = Path(__file__).resolve().parents[3] / "proposal" / "code" / "07_local_ground_model"
 if str(PHYS) not in sys.path:
@@ -84,7 +85,7 @@ def cable_type_from_catalogue(cable_id: str, base_type: dict) -> dict:
 def build_cfg2d(t_h, T_prof, depths_m, *, prior_A=250.0, future_A=250.0, arrangement="single_ducted", cable_id=None,
                 burial_m=None, backfill_width_m=0.60, backfill_height_m=None, theta_backfill=None, theta_native=None,
                 circuit_spacing_m=0.30, pre_h=96, horizon_h=72, h_fine_m=0.008, h_max_m=0.35, x_half_m=None, depth_m=None,
-                backfill_material="backfill_FBF", T_limit_C=None):
+                backfill_material="backfill_FBF", T_limit_C=None, conductor_capacity_basis="envelope", cable_layer_model="legacy_polymer"):
     """Build a validated 2D case. T_prof: (n_depths, n_times) background temperature (total, not excess)."""
     if arrangement not in ARRANGEMENTS:
         raise UnsupportedInstallation(f"arrangement {arrangement!r} not supported; choose from {ARRANGEMENTS}")
@@ -176,5 +177,6 @@ def build_cfg2d(t_h, T_prof, depths_m, *, prior_A=250.0, future_A=250.0, arrange
     cfg["background"].pop("moisture", None)
     if T_limit_C is not None:
         cfg["cable_types"]["SW350"]["T_max_C"] = MX.sn(float(T_limit_C), "C", "scenario", "declared limit")
+    cfg=CC.configure(cfg,conductor_capacity_basis=conductor_capacity_basis,cable_layer_model=cable_layer_model)
     R.validate_config(cfg)
     return cfg

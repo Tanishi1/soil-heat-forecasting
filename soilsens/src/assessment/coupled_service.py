@@ -27,7 +27,7 @@ from ..physics import coupled as C, environment as E, hydro as H, installation a
 from ..physics import integral_conductivity as _integral,angular_cable as _angular
 from ..physics import enthalpy_storage as _enthalpy
 _LOADED_PHYSICS_SOURCE_SHA256={Path(p).name:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in
-    (C.__file__,H.__file__,E.__file__,INS.__file__,SF.__file__,C.X2D.__file__,C.R.__file__,_integral.__file__,_angular.__file__,_enthalpy.__file__)}
+    (C.__file__,H.__file__,E.__file__,INS.__file__,SF.__file__,C.X2D.__file__,C.R.__file__,_integral.__file__,_angular.__file__,_enthalpy.__file__,INS.CC.__file__)}
 _LOADED_ASSESSMENT_SOURCE_SHA256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 
 RUNS = Path(__file__).resolve().parents[2] / "results" / "coupled_runs"
@@ -70,7 +70,7 @@ def add_bedding(cfg, key):
 
 def build_case(env: E.Environment, *, arrangement="single_ducted", cable_id=None, burial_m=None, backfill_material="backfill_FBF",
                backfill_width_m=0.60, prior_A=250.0, future_A=250.0, h_fine_m=0.010, h_max_m=0.40, T_limit_C=None, native_proxy="sand",
-               x_half_m=None, depth_m=None, circuit_spacing_m=0.30, h_max_y_m=None, initial_time_h=None, horizon_h=None):
+               x_half_m=None, depth_m=None, circuit_spacing_m=0.30, h_max_y_m=None, initial_time_h=None, horizon_h=None, conductor_capacity_basis="envelope", cable_layer_model="legacy_polymer"):
     initial_time_h=float(env.t_h[0] if initial_time_h is None else initial_time_h)
     horizon_h=float(env.t_h[-1] if horizon_h is None else horizon_h)
     if not env.t_h[0]<=initial_time_h<=0. or not 0.<horizon_h<=env.t_h[-1]:
@@ -79,7 +79,7 @@ def build_case(env: E.Environment, *, arrangement="single_ducted", cable_id=None
     cfg = INS.build_cfg2d(env.t_h, Tp, depths, prior_A=prior_A, future_A=future_A, arrangement=arrangement, cable_id=cable_id, burial_m=burial_m,
                           backfill_material=backfill_material if backfill_material in ("backfill_FBF", "native_sand") else "backfill_FBF",
                           backfill_width_m=backfill_width_m, h_fine_m=h_fine_m, h_max_m=h_max_m, T_limit_C=T_limit_C,
-                          x_half_m=x_half_m, depth_m=depth_m, circuit_spacing_m=circuit_spacing_m, pre_h=-initial_time_h, horizon_h=horizon_h)
+                          x_half_m=x_half_m, depth_m=depth_m, circuit_spacing_m=circuit_spacing_m, pre_h=-initial_time_h, horizon_h=horizon_h,conductor_capacity_basis=conductor_capacity_basis,cable_layer_model=cable_layer_model)
     # The builder's generic state uses its first profile column. A supplied
     # environment can contain an older unused buffer, so pin both local thermal
     # references to the actual declared warm-up start before model creation.
@@ -165,7 +165,7 @@ def assess_coupled(station, issue, mode, model="GRU_V3", *, T_limit_C=90.0, prio
         from .physics_profiles import resolve_physics_profile
         kw,profile_metadata=resolve_physics_profile(physics_profile,kw)
     case_kw = {k: kw.pop(k) for k in list(kw) if k in ("arrangement", "cable_id", "burial_m", "backfill_material", "backfill_width_m", "h_fine_m", "h_max_m",
-                                                      "native_proxy", "x_half_m", "depth_m", "circuit_spacing_m", "h_max_y_m")}
+                                                      "native_proxy", "x_half_m", "depth_m", "circuit_spacing_m", "h_max_y_m", "conductor_capacity_basis", "cable_layer_model")}
     model_kw = {k: kw.pop(k) for k in list(kw) if k in ("transport", "vapour", "vapour_storage", "thermal_liquid", "use_surface", "backfill_init", "gravity",
                                                       "balanced", "refine", "native_init", "e_pot_mm_h", "k_scale", "K_scale", "footprint_correction",
                                                       "vapour_model", "clay_fraction", "conductivity_convention", "property_reference_C",
@@ -209,6 +209,7 @@ def assess_coupled(station, issue, mode, model="GRU_V3", *, T_limit_C=90.0, prio
         mdl, flags, sf = make_model(env, cfg, hmap, native_proxy=native_proxy, initial_time_h=-float(pre_h), **model_kw)
         out["initialization"]=dict(native_moisture_time_h=-float(pre_h) if model_kw.get("native_init","background")=="background" else None,thermal_start_h=-float(pre_h),thermal_reference_time_h=-float(pre_h),native_mode=model_kw.get("native_init","background"),scope="Declared warm-up start for background initialization; scenario water retains its configured state")
         cfg=mdl.cfg
+        out["cable_construction_inventory"]=INS.CC.inventory(cfg)
         out["environment"]["hydraulic_boundary_flags"] = flags
         active_hydraulic_names=sorted(set(mdl.hy.mat_names[mdl.hy.active].tolist()))
         out["active_hydraulic_materials"]=active_hydraulic_names

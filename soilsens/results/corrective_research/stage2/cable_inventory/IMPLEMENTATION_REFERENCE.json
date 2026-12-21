@@ -1,0 +1,9 @@
+{
+  "parent_checkpoint": "7ecb6837",
+  "before": {
+    "soilsens/src/physics/installation.py": "cdb87f7289b58b6878e90f199c5b04b12f022c9613dc84ea38b96876e40a7250",
+    "soilsens/src/assessment/coupled_service.py": "606f2455c491b1db43ed6c45e6afe43e5147e050a3a507e682613116989efdc8",
+    "soilsens/src/assessment/physics_profiles.py": "3dd85165028c8cd7bd45d1c93d833f5ce1b259fc4931d2f1e5979b152423b136"
+  },
+  "scope": "Configuration alternatives only; intrinsic electrical law and numerical solver/conservation guards unchanged."
+}
