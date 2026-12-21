@@ -1,9 +1,6 @@
 {
-  "saved_utc": "2026-12-21T02:46:31.339541+00:00",
-  "paused_worker_pids": [
-    8296,
-    21716
-  ],
+  "saved_utc": "2026-12-21T03:07:49.619380+00:00",
+  "paused_worker_pids": [],
   "action": "Consistent Git checkpoint of completed results and atomic partial journals; workers resume in finally block",
   "current_search_status": "See each latest.json and COMPLETED.json; partial prefixes are never full-window scores"
 }

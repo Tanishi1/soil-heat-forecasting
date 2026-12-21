@@ -1,0 +1,47 @@
+{
+  "station": "SD_Pierre_24_S",
+  "issue": "2020-08-23 08:00:00",
+  "n_readings": 845,
+  "n_above_assigned_sand_porosity": 377,
+  "n_changed_by_historical_clip": 387,
+  "above_by_depth": [
+    55,
+    39,
+    114,
+    0,
+    169
+  ],
+  "raw_min_by_depth": [
+    0.335,
+    0.371,
+    0.379,
+    0.35,
+    0.512
+  ],
+  "raw_max_by_depth": [
+    0.421,
+    0.401,
+    0.428,
+    0.369,
+    0.521
+  ],
+  "strict_refusal": "377 environmental water values incompatible with sand: theta=0.414, supported [1e-08,0.391], depth=5cm, relative time=-96h. No observation was clipped; station-specific material/calibration evidence is required.",
+  "maximum_historical_removed_m3_m3": 0.13030000000000003,
+  "actual_observations_changed": false,
+  "disposition": "Unsupported as site-specific coupled assessment; no porosity fit, substitute Darmstadt loam or calibration correction invented.",
+  "source_sha256": {
+    "soilsens\\src\\data\\loader.py": "60d0904e73674736ccf1fdb67eafd4d698b9e59b2b9335ead7cfbd7688fa5de5",
+    "soilsens\\src\\physics\\environment.py": "56f741d521afdb92d14030499fe6a41e0ad756988d74b796305357e8a73f9704",
+    "soilsens\\src\\assessment\\coupled_service.py": "c5f9bf29c23f364211fe5a7d68aba3fa13ad523ac5f7f81b6b688cefbc9be4a6",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2012.npy": "c95b11fe88c048868edbc0bce823c4444d93d5b78a8abbbc14e3723c8b405058",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2013.npy": "718ba16db8b60fcab2338cfb04e0996f3ebf89da2722dfa181eb47dd85ce9af6",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2014.npy": "b5d009f40417a036071e24e4875c9b361d7bdad063ac39a2480518e5bd1b531b",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2015.npy": "09d9cf4e96480f4fad4e732644fed1a9bf84276ebeceade042de28b95075c52c",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2016.npy": "8d51556f07fe206c3f7911101f4c19f1197b342d25dd1fc485bfb565cc7f2c3e",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2017.npy": "d2e4b30d2b9fef4bebb80f23fa98a584931334c9be709874b189584748bf9745",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2018.npy": "5ee54876e9475a25069e4666f1fe8ca5956123be6ecd3ba84bff1e1a8a0ed08f",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2019.npy": "c8a255645ebd54a1ee4c4531dde6537499d1b192c45015cff426308575336b20",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2020.npy": "8f5ca6a97d7181a5c8a04feda6a6b10588acf88bd29d67052328cc4b45ba7771",
+    "data\\phase3_processed_hourly\\SD_Pierre_24_S_2021.npy": "4bb6573ad5105144b5261e9459dccad51f8cb9d9f8869e832ecf5066e5e318da"
+  }
+}

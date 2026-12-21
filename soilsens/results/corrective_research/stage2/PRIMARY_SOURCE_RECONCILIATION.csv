@@ -1,0 +1,6 @@
+id,doi,location,establishes,does_not_establish
+C005-FIELD,10.3390/en14217189,2.1.1; reference38,Field material properties measured by modified evaporation test; method DOI10.1520/GTJ20160027,Explicit conductivity measurement temperature for the field workbook
+C005-WORKBOOK,10.48328/tudatalib-665,TH Bedding Characteristic headers; Basic Bedding Properties rows10-17,Moisture and conductivity units; heat capacity at20/70C; original and committed workbook hashes identical,Heat-capacity reference temperatures are not evidence for conductivity measurement temperature
+C005-TANK,10.1002/vzj2.20173,2.2.3; Table1; Eq31,Distinct tank study uses KD2 Pro apparent conductivity at20C and separates conductive/latent contributions,Not a direct identification of the field-workbook measurement temperature or the SoilSens Cass closure
+C005-METHOD,10.1520/GTJ20160027,Field method reference; ASTM metadata found,Primary method identified,Full text not retrieved; no unobserved procedure or temperature claimed
+C001-WILSON,10.2136/vzj2016.05.0047,"Site-specific supplement, Pierre row",Clay-dominated station; shallow bulk density missing; bulk density at1m available,No complete site retention/K curves or sensor-era calibration; no universal soil porosity

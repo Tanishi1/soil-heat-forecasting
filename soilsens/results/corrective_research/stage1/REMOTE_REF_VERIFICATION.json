@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-12-21T03:00:30.727186+00:00",
+  "refs": [
+    "7828eeb64ac8a5a7014271769d7dc9954b94efc6\trefs/heads/UI",
+    "6594051322335be2ad6036a0cfff54108fd65560\trefs/heads/codex/corrective-research",
+    "eeb0c6fe2c2ce4fc715d5bc26915974e51866f6b\trefs/heads/codex/physics-audit-corrections",
+    "b6e31bc7dfba6a46e7b47704497cd4ce39f650f2\trefs/heads/main"
+  ],
+  "scope": "Read-only remote ref check; no main, UI or prior correction branch modified"
+}
