@@ -91,7 +91,7 @@ class HydraulicMaterial:
     """
 
     def __init__(self, name, dataset_id, theta_s, theta_r=0.001, K_s=None, tortuosity=0.66, beta_thermal=4.0, n_tab=600,
-                 psi_sat_m=-0.01, specific_storage=1e-4, psi_max_pos=20.0, K_scale=1.0, dry_endpoint_head_m=None, liquid_viscosity=False, stefan=False, pressure_Pa=101325., mobility_reference_C=20.):
+                 psi_sat_m=-0.01, specific_storage=1e-4, psi_max_pos=20.0, K_scale=1.0, dry_endpoint_head_m=None, liquid_viscosity=False, stefan=False, pressure_Pa=101325., mobility_reference_C=20., K_s_source=None):
         from scipy.optimize import least_squares
         self.liquid_viscosity=bool(liquid_viscosity);self.stefan=bool(stefan)
         self.pressure_Pa=float(pressure_Pa);self.mobility_reference_C=float(mobility_reference_C)
@@ -102,6 +102,16 @@ class HydraulicMaterial:
         self.phi = self.theta_s
         self.tortuosity, self.beta = float(tortuosity), float(beta_thermal)
         curves = LMT._load_curves(dataset_id)
+        has_measured_K = "K_theta" in curves and len(curves["K_theta"]) > 0
+        if not has_measured_K:
+            try:
+                valid_Ks = K_s is not None and not isinstance(K_s,(bool,np.bool_)) and np.isfinite(float(K_s)) and float(K_s)>0.
+            except (TypeError,ValueError):
+                valid_Ks = False
+            if not valid_Ks:
+                raise ValueError("Missing measured hydraulic conductivity: provide a finite positive K_s [m/s] and K_s_source; no generic fallback")
+            if not isinstance(K_s_source,str) or not K_s_source.strip():
+                raise ValueError("Missing measured hydraulic conductivity: explicit K_s_source provenance required")
         r_th, r_psi = curves["retention_theta"], curves["retention_psi_m"]
         # ---- retention: the MEASURED curve is used directly (monotone envelope in log suction), not a fit
         sel = (r_psi < 0) & (r_th < self.theta_s - 1e-4)
@@ -156,7 +166,7 @@ class HydraulicMaterial:
         def K_vg(thv):
             Se = np.clip((thv - self.theta_r) / (self.theta_s - self.theta_r), 1e-9, 1 - 1e-9)
             return Se ** 0.5 * (1 - (1 - Se ** (1 / m)) ** m) ** 2
-        if "K_theta" in curves and len(curves["K_theta"]):
+        if has_measured_K:
             kx, ky = curves["K_theta"], curves["K_m_s"]
             o = np.argsort(kx); kx, ky = kx[o], ky[o]
             lo, hi = kx[0], kx[-1]
@@ -165,7 +175,7 @@ class HydraulicMaterial:
             logK = np.where(th < lo, np.log10(np.maximum(K_vg(th),1e-300)) + anchor_lo, np.where(th > hi, np.log10(np.maximum(K_vg(th),1e-300)) + anchor_hi, inside))
             self.measured_K_range = (float(lo), float(hi))
         else:
-            Ks = K_s or 1e-6
+            Ks = float(K_s)
             logK = np.log10(Ks * K_vg(th)); self.measured_K_range = None
         self.K_tab = 10.0 ** np.maximum(logK, -22) * float(K_scale)     # K_scale: sensitivity multiplier on unsaturated hydraulic conductivity
         self.K_scale = float(K_scale)
@@ -197,6 +207,9 @@ class HydraulicMaterial:
             "tortuosity": "assumed 0.66 (De Vries)", "beta_thermal": "assumed 4 (thermal vapour enhancement), not fitted",
             "pore_connectivity": "0.5 (Mualem), assumed"}
 
+        if not has_measured_K:
+            self.assumptions["K_range"] = (f"No measured K: explicit K_s={float(K_s)} m/s; source={K_s_source.strip()}; "
+                "retention-derived Mualem-van Genuchten relation; not measured conductivity or identified dry-film transport")
         if self.liquid_viscosity:self.assumptions["liquid_viscosity"]="Incompressible viscosity-only K(T)/K(Tref), mu=2.414e-5*10**(247.8/(T_C+133.15)); reference="+str(self.mobility_reference_C)+" C"
         if self.stefan:self.assumptions["stefan"]="Stagnant noncondensable air correction p/(p-pv), gas pressure="+str(self.pressure_Pa)+" Pa"
         if self.dry_endpoint_head_m is not None:

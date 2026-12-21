@@ -22,3 +22,8 @@ Every correction needs a failing/analytical case, controlled implementation, num
 ## Immediate bounded campaign
 
 Stage-0 SHA256/reference capture and baseline tests are read-only, estimated minutes and <20 MB new artifacts. Stage-1 unit tests and stored-prediction rescoring require minutes and no retraining; checkpoint identity scans require sequential I/O, not optimization. Matched 72 h screening copper replays cost about 1–4 minutes each from prior audit timings. Current-search cost must be measured/estimated from candidate cost before launch; use independent directories and source-bound accepted-state journals.
+
+
+## Stage2 characterization continuation
+
+C016 missing-data fallback is corrected and verified; existing measured-material results are unchanged. C014 four-material constitutive screening is complete; exposed table resolution and complete trajectory refinements are the next bounded campaign. C004/native characterization, conductivity convention, dry laws and cable properties remain open.

@@ -1,0 +1,10 @@
+{
+  "protocol": "C013/C014 fixed-data300/600/1200/2400 nodes; compare consecutive refinements, fit bounds and inverse consistency. Synthetic prescribed head-pair fluxes are numerical diagnostics, not observed flux validation.",
+  "runner_sha256": "fff08c835a0481942cbc66c1faa9fe5455454da4943c143813aed9187f9d4dda",
+  "source_sha256": {
+    "hydro.py": "e3475dd67a30db4f68b5891a5dde2d7a6ec003f4d1c514e5d713a3a57d421ecd",
+    "integral_conductivity.py": "e91a36ebe2e2e51e81923eab8f4fc0cf7309aa89d2d904001c6fa2bd7f2fb652",
+    "local_moisture_transport.py": "f1fd7793f1aa604d7af0b3f079932b57301f7661888ba69736321dee110520f5"
+  },
+  "material_curves_sha256": "6af4c054fba2ff546c3e766d4f472a256d3b9dfcdec9fa3da8bf66cd66f2b326"
+}

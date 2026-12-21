@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "path": "ACTIVE_MATERIAL_IDENTITY.json",
+      "sha256": "b61513aa4863ca72d1f9ff4c17973565d8cb299cdfa7dce5457ff4057a9748ba",
+      "bytes": 3787
+    },
+    {
+      "path": "AFTER_SOURCE.py",
+      "sha256": "e3475dd67a30db4f68b5891a5dde2d7a6ec003f4d1c514e5d713a3a57d421ecd",
+      "bytes": 48027
+    },
+    {
+      "path": "BEFORE_METADATA.json",
+      "sha256": "8eb5b3d09dfa9f42d81b3938f7bb67cdab9ba8e99371270f57d49db0eae83d51",
+      "bytes": 1872
+    },
+    {
+      "path": "BEFORE_SOURCE.py",
+      "sha256": "89f2eff87367fa4ccf8d57f8508960052bf1dedccfa16a2740d175a389843161",
+      "bytes": 47053
+    },
+    {
+      "path": "BEFORE_TABLES.npz",
+      "sha256": "4ef37bc4e3d907ac1e2788961a9dbd07258eccf8e2c9545ecdb5541bb28ab6af",
+      "bytes": 206203
+    },
+    {
+      "path": "CHARACTERIZATION_RESULTS.md",
+      "sha256": "ad3339553ba0cd4e62e56e5d3460e4eab9915ed490014fd7d9f41bb571b90913",
+      "bytes": 2866
+    },
+    {
+      "path": "full_suite_v1.txt",
+      "sha256": "0e113d16a8195091cbb0bf847c2bee4328e55330ad55afba1650f6034cb70f7d",
+      "bytes": 438
+    },
+    {
+      "path": "full_suite_v1_stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "targeted_v1.txt",
+      "sha256": "10ac5c56558132f6b8509455f1e7a8e19988292dc2510c5755ba939511c070fc",
+      "bytes": 101
+    },
+    {
+      "path": "targeted_v1_stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "verification_sources/soilsens/scripts/hydraulic_fallback_revalidation.py",
+      "sha256": "c25240a26642476dda9c42b7c5e4b8ad5bd4d08dd7028cdb0a1407ed68e5b9b5",
+      "bytes": 2626
+    },
+    {
+      "path": "verification_sources/soilsens/tests/test_hydraulic_characterization.py",
+      "sha256": "492d9de6e8b6e0c076aac295d0e2d5c427acb1bed03939224ad351e2ee43155d",
+      "bytes": 2070
+    }
+  ]
+}

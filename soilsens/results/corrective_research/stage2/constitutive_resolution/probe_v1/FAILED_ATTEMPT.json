@@ -1,0 +1,6 @@
+{
+  "status": "failed_diagnostic",
+  "error": "Integral mobility head outside material support",
+  "cause": "Synthetic -1e5 endpoint differs from constructed endpoint by floating-point roundoff; retain exact support guard and choose common actual interval.",
+  "full_coupled_runs": 0
+}

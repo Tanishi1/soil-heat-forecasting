@@ -139,10 +139,11 @@
     "C057 exact configured property support",
     "C067 accepted-state metadata",
     "historical ensemble attribution",
-    "C055 source wet endpoint preservation"
+    "C055 source wet endpoint preservation",
+    "C016 explicit conductivity/provenance or refusal for missing-K materials"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "276 full-suite tests;14 final targeted;6 full matched runs;API control;3 exact default replays",
+  "verification": "291-test complete suite;40 exact measured-material array identities;C029 six full matched runs preserved",
   "available_verified_alternatives": {
     "integrated_capacity": {
       "version": "porous_integrated_cs20_70_v1",

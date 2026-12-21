@@ -44,3 +44,8 @@ The original source reconciliation is pre-correction evidence; do not overwrite 
 Temperature-dependent porous enthalpy is explicitly available through the coupled solver and assessment service. Historical v2 profiles/defaults remain fixed-reference.276 full-suite tests and14 final targeted checks pass. Six complete96h+72h matched runs and an API control completed. Fine-grid Fairhope peak89.069017→89.093259C; largest tested trajectory effect0.079933C. Three fixed-reference controls exactly reproduce archived C005T20 traces. Conservation guards are unchanged. See `stage2/enthalpy_capacity/CAPACITY_RESULTS.md` for tables, figures, sources and commands.
 
 This supersedes the earlier unimplemented-storage status. Stage2 remains open: native characterization, dry-range constitutive properties and cable properties are not resolved here. The next bounded task is C016 missing-K fallback refusal. The capacity campaign is terminal, with all journals preserved. No model weights, main or UI changed.
+
+
+## C016 verified continuation checkpoint
+
+Missing measured K now requires explicit finite positive K_s and provenance or refusal.13 targeted tests,291 full-suite tests and40 exact table identities pass. No existing four-material prediction changes. See `stage2/hydraulic_characterization/CHARACTERIZATION_RESULTS.md`. The new four-material C014 constitutive probe finds non-negligible pointwise table-resolution effects; complete trajectory refinements are next. All computational workers are terminal at this checkpoint. Stage2 remains open.

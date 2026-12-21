@@ -40,3 +40,8 @@ Reference saturation-property checks quantify C020/C021 without changing product
 ## CR-D010 — Integrate measured capacity as enthalpy
 
 Implement C029 explicitly with the integral of existing cs20/cs70, preserving phase references, conservative transport and all guards.276 suite tests,14 final targeted checks, six complete electrical runs and a service replay pass. Effects below0.080C do not explain the large Darmstadt discrepancy. Keep historical v2 profiles/default evidence fixed; enable integrated studies and defer new reference-profile promotion to material/integrated revalidation. No fitting or forecasting retraining.
+
+
+## CR-D011 — Refuse missing conductivity; distinguish table resolution
+
+Remove only the hidden C0161e-6m/s fallback. Require explicit positive K_s and provenance when measured K is absent.40 active-material tables remain exact and291 tests pass. C014 probing finds material-dependent constitutive resolution effects; do not confuse pointwise synthetic flux changes with experimental or complete cable errors. Continue controlled full trajectories before changing numerical defaults.
