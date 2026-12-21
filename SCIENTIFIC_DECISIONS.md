@@ -50,3 +50,8 @@ Remove only the hidden C0161e-6m/s fallback. Require explicit positive K_s and p
 ## CR-D012 — Expose numerical resolution before selecting a reference
 
 Keep the600-node algorithm/default and expose hydraulic_table_nodes end-to-end.300 tests pass. Preserve pointwise constitutive discrepancies and recovered bookkeeping failures. Compare full trajectories across sand/silt/loam before interpreting effects or changing a reference; do not choose physical parameters by cable error.
+
+
+## CR-D013 — Source mismatch is visible; numerical controls do not establish material validation
+
+Nine full table refinements and the combined fine-grid reference pass unchanged guards. Retain600 with scoped evidence and expose refinement;do not infer long-drying/rainfall convergence from these cases. Published bulk porosities remain unchanged despite source curves extending above them. Expose actual omitted points and correct generic-versus-published provenance.80 arrays remain exact and306 tests pass;no curve repair or arbitrary porosity increase. The new joint study configuration is explicit,not a silently promoted production profile.97 original material/model/scaler inputs remain unchanged.

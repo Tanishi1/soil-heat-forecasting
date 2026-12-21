@@ -118,6 +118,14 @@ class HydraulicMaterial:
         r_th, r_psi = curves["retention_theta"], curves["retention_psi_m"]
         # ---- retention: the MEASURED curve is used directly (monotone envelope in log suction), not a fit
         sel = (r_psi < 0) & (r_th < self.theta_s - 1e-4)
+        # Accounting only: never alter raw observations or infer porosity from
+        # a laboratory maximum. Published bulk and curve supports can differ.
+        self.characterization = dict(version="raw_curve_porosity_accounting_v1",dataset_id=dataset_id,
+            assigned_porosity=self.theta_s,raw_retention_points=int(len(r_th)),
+            raw_retention_theta_max=float(np.max(r_th)),raw_retention_above_porosity=int(np.sum(r_th>self.theta_s)),
+            retained_by_porosity_filter=int(np.sum(sel)),excluded_by_porosity_filter=int(np.sum(~sel)),
+            retention_filter_upper_theta=self.theta_s-1e-4,
+            measured_K_above_porosity=int(np.sum(np.asarray(curves.get("K_theta",[]))>self.theta_s)))
         order = np.argsort(r_th[sel])
         x, ls = r_th[sel][order], np.log10(-r_psi[sel][order])
         ls = np.minimum.accumulate(ls)                      # suction must not increase with wetness
@@ -202,7 +210,7 @@ class HydraulicMaterial:
             self.C_tab=np.gradient(self.th_tab,self.psi_tab)
             self.dK_tab=np.gradient(self.K_tab,self.th_tab)
         self.assumptions = {
-            "theta_s": "published Darmstadt porosity (V4 section 16.7)", "theta_r": "assumed 0.001 (explicit default)",
+            "theta_s": f"Assigned porosity={self.theta_s}; caller must establish measured or scenario provenance", "theta_r": "assumed 0.001 (explicit default)",
             "retention": "measured Darmstadt curve used directly (monotone envelope); log-linear to psi_sat in any unsampled wet interval "
                          f"(psi_sat={psi_sat_m} m, assumed)",
             "K_range": "measured K interpolated in log units inside the measured range; Mualem-van Genuchten continuation anchored "
@@ -210,6 +218,10 @@ class HydraulicMaterial:
             "tortuosity": "assumed 0.66 (De Vries)", "beta_thermal": "assumed 4 (thermal vapour enhancement), not fitted",
             "pore_connectivity": "0.5 (Mualem), assumed"}
 
+        self.assumptions["retention_source_filter"] = (f"Uses {int(np.sum(sel))}/{len(r_th)} raw retention points before duplicate/envelope/smoothing steps; "
+            f"retains head<0 and theta<{self.theta_s-1e-4}; raw source points are preserved, not repaired")
+        if self.characterization["raw_retention_above_porosity"]:
+            self.assumptions["porosity_curve_mismatch"] = "Raw laboratory retention exceeds assigned bulk porosity; sample density/calibration provenance unresolved; no porosity inflation"
         if not has_measured_K:
             self.assumptions["K_range"] = (f"No measured K: explicit K_s={float(K_s)} m/s; source={K_s_source.strip()}; "
                 "retention-derived Mualem-van Genuchten relation; not measured conductivity or identified dry-film transport")

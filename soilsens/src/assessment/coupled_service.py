@@ -52,6 +52,7 @@ def hyd(name, *, vapour_model="constant", clay_fraction=None, **kw):
         factory=H.CassSaitoMaterial if vapour_model=="cass_saito" else H.HydraulicMaterial
         if vapour_model=="cass_saito":kw["clay_fraction"]=clay_fraction
         _HCACHE[key] = factory(name, ds, ths, **kw)
+        _HCACHE[key].assumptions["theta_s"] = f"Darmstadt Table2/workbook bulk porosity={ths} for {ds}; not a universal station-soil bound"
     return _HCACHE[key]
 
 
@@ -215,6 +216,7 @@ def assess_coupled(station, issue, mode, model="GRU_V3", *, T_limit_C=90.0, prio
         out["unused_hydraulic_descriptors"]=sorted(set(mdl.hmat)-set(active_hydraulic_names))
         if profile_metadata is not None and active_hydraulic_names!=["sand"]:raise ValueError("Sand profile has a non-sand active hydraulic material")
         out["hydraulic_assumptions"] = {n: m.assumptions for n, m in mdl.hmat.items()}
+        out["hydraulic_characterization"] = {n:dict(m.characterization) for n,m in mdl.hmat.items()}
         out["active_physical_options"]=mdl.physical_options
         out["limit_observable"]="maximum physical conductor-node temperature" if hasattr(mdl.th,"angular_sectors") else "maximum of per-cable conductor-volume-average temperatures (radial baseline)"
         out["measured_property_policy"]={name:material["conductivity"] for name,material in mdl.cfg["materials"].items() if material.get("conductivity",{}).get("type")=="measured_curve"}

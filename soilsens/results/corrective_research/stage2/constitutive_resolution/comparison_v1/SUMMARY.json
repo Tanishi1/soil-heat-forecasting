@@ -1,0 +1,126 @@
+{
+  "requested": 9,
+  "full_successes": 9,
+  "differences": [
+    {
+      "material": "loam",
+      "coarse_nodes": 600,
+      "fine_nodes": 1200,
+      "peak_temperature_difference_C": -0.00019511049264053781,
+      "max_abs_temperature_difference_C": 0.00023676858025112324,
+      "rms_temperature_difference_C": 0.00015381056676262755,
+      "max_abs_near_theta_difference": 1.3034075083684371e-05,
+      "final_near_theta_difference": 1.3019725874197086e-05,
+      "initial_warmup_near_theta_difference": 1.994651708192574e-06,
+      "comparison": "Same complete72h forecast window, identical times; numerical differences, not errors versus measurements."
+    },
+    {
+      "material": "loam",
+      "coarse_nodes": 600,
+      "fine_nodes": 2400,
+      "peak_temperature_difference_C": -0.0002535228730948802,
+      "max_abs_temperature_difference_C": 0.00028139583248787403,
+      "rms_temperature_difference_C": 0.00017622854433220692,
+      "max_abs_near_theta_difference": 1.6290817312747397e-05,
+      "final_near_theta_difference": 1.628422090110826e-05,
+      "initial_warmup_near_theta_difference": 1.964542515997536e-06,
+      "comparison": "Same complete72h forecast window, identical times; numerical differences, not errors versus measurements."
+    },
+    {
+      "material": "loam",
+      "coarse_nodes": 1200,
+      "fine_nodes": 2400,
+      "peak_temperature_difference_C": -5.841238045434238e-05,
+      "max_abs_temperature_difference_C": 5.887141514904215e-05,
+      "rms_temperature_difference_C": 3.2402923344860646e-05,
+      "max_abs_near_theta_difference": 3.264495026911174e-06,
+      "final_near_theta_difference": 3.264495026911174e-06,
+      "initial_warmup_near_theta_difference": -3.010919219503805e-08,
+      "comparison": "Same complete72h forecast window, identical times; numerical differences, not errors versus measurements."
+    },
+    {
+      "material": "sand",
+      "coarse_nodes": 600,
+      "fine_nodes": 1200,
+      "peak_temperature_difference_C": -0.0021099510939848187,
+      "max_abs_temperature_difference_C": 0.0021099510939848187,
+      "rms_temperature_difference_C": 0.0009540079628000467,
+      "max_abs_near_theta_difference": 2.2061435250853023e-07,
+      "final_near_theta_difference": -2.1038901269754273e-07,
+      "initial_warmup_near_theta_difference": 0.0,
+      "comparison": "Same complete72h forecast window, identical times; numerical differences, not errors versus measurements."
+    },
+    {
+      "material": "sand",
+      "coarse_nodes": 600,
+      "fine_nodes": 2400,
+      "peak_temperature_difference_C": -0.003067068315814936,
+      "max_abs_temperature_difference_C": 0.003067068315814936,
+      "rms_temperature_difference_C": 0.0015414939175210285,
+      "max_abs_near_theta_difference": 2.1538139539922785e-07,
+      "final_near_theta_difference": -9.91054459331675e-09,
+      "initial_warmup_near_theta_difference": 0.0,
+      "comparison": "Same complete72h forecast window, identical times; numerical differences, not errors versus measurements."
+    },
+    {
+      "material": "sand",
+      "coarse_nodes": 1200,
+      "fine_nodes": 2400,
+      "peak_temperature_difference_C": -0.0009571172218301172,
+      "max_abs_temperature_difference_C": 0.0012206011926139126,
+      "rms_temperature_difference_C": 0.0007020361970019322,
+      "max_abs_near_theta_difference": 2.2619293810199892e-07,
+      "final_near_theta_difference": 2.0047846810422598e-07,
+      "initial_warmup_near_theta_difference": 0.0,
+      "comparison": "Same complete72h forecast window, identical times; numerical differences, not errors versus measurements."
+    },
+    {
+      "material": "silt",
+      "coarse_nodes": 600,
+      "fine_nodes": 1200,
+      "peak_temperature_difference_C": -5.9117426005173e-05,
+      "max_abs_temperature_difference_C": 6.222382441478658e-05,
+      "rms_temperature_difference_C": 5.245843409131071e-05,
+      "max_abs_near_theta_difference": 3.6818676860117527e-06,
+      "final_near_theta_difference": 9.032743896186801e-07,
+      "initial_warmup_near_theta_difference": 7.915450260831403e-05,
+      "comparison": "Same complete72h forecast window, identical times; numerical differences, not errors versus measurements."
+    },
+    {
+      "material": "silt",
+      "coarse_nodes": 600,
+      "fine_nodes": 2400,
+      "peak_temperature_difference_C": -6.058829147548295e-05,
+      "max_abs_temperature_difference_C": 6.48470028608017e-05,
+      "rms_temperature_difference_C": 5.457634292565739e-05,
+      "max_abs_near_theta_difference": 3.5282732500085956e-06,
+      "final_near_theta_difference": -5.3280271194999784e-08,
+      "initial_warmup_near_theta_difference": 9.14628037484988e-05,
+      "comparison": "Same complete72h forecast window, identical times; numerical differences, not errors versus measurements."
+    },
+    {
+      "material": "silt",
+      "coarse_nodes": 1200,
+      "fine_nodes": 2400,
+      "peak_temperature_difference_C": -1.4708654703099455e-06,
+      "max_abs_temperature_difference_C": 2.674767031862757e-06,
+      "rms_temperature_difference_C": 2.161316142895746e-06,
+      "max_abs_near_theta_difference": 9.5655466081368e-07,
+      "final_near_theta_difference": -9.5655466081368e-07,
+      "initial_warmup_near_theta_difference": 1.2308301140184774e-05,
+      "comparison": "Same complete72h forecast window, identical times; numerical differences, not errors versus measurements."
+    }
+  ],
+  "default_replay": {
+    "T_conductor_max_C": 0.0,
+    "theta_near_cable_mean": 0.0,
+    "theta_native_mean": 0.0,
+    "theta_backfill_mean": 0.0
+  },
+  "max_water_relative": 7.060112272221316e-11,
+  "max_energy_relative": 5.775055593709993e-15,
+  "max_local_energy_J_m": 1.621841043686345e-07,
+  "request_sha256": "7420cf83a223797cb7c503fe25382b76fc2b8656ca30072e4363cf008b9e48d3",
+  "consolidator_sha256": "f9d61320d29452dbd936a342b32dacba758132a643ddb7130d8cbb5d1d4d8a77",
+  "interpretation": "No new measured validation or rating population; material-specific closures differ across materials but stay fixed within each refinement. Severe840h drying/rainfall and spatial/timestep interactions are not established by these cases."
+}

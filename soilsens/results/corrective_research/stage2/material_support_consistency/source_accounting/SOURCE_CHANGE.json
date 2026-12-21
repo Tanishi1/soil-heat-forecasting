@@ -1,0 +1,11 @@
+{
+  "before": {
+    "soilsens/src/physics/hydro.py": "6bea73aff9e72b096dfba52fa9ed7e765315b35c12b286ff758e285d3a5912e8",
+    "soilsens/src/assessment/coupled_service.py": "7545afa7e54cb9af6b88df113f9a430fcd055e3f3d44b0dade98af6a8a997552"
+  },
+  "after": {
+    "soilsens/src/physics/hydro.py": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce",
+    "soilsens/src/assessment/coupled_service.py": "606f2455c491b1db43ed6c45e6afe43e5147e050a3a507e682613116989efdc8"
+  },
+  "scope": "Additive source accounting/provenance only. Retention filter, numerical arrays, material values and guards unchanged."
+}

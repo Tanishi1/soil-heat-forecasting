@@ -349,3 +349,8 @@ Current physical alternatives remain explicit, source-labelled options; no unive
 ## Corrective Stage2 C029 checkpoint
 
 Optional integrated porous enthalpy is verified and propagated through the assessment service; historical v2 profiles explicitly retain fixed-reference storage. [Six full matched runs and C029 results](results/corrective_research/stage2/enthalpy_capacity/CAPACITY_RESULTS.md) show complete-trajectory effects below0.080C.276 full-suite tests and14 final targeted checks pass. Stage2, material transfer and final research-release revalidation remain open.
+
+
+## Corrective Stage2 continuation:306 tests,terminal controls
+
+[Latest implementation,matched results,exact configurations and next work](results/corrective_research/stage2/continuation_checkpoint/README.md) consolidate C029 enthalpy,C016 missing-K refusal,C014 table refinement and raw source/porosity accounting.16 full numerical controls completed;historical defaults and97 frozen inputs remain unchanged. This does not expand the n=4 matched rating sample or resolve silt/loam experimental validation. Stage2 and the overall corrective program remain open.

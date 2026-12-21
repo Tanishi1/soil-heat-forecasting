@@ -136,7 +136,7 @@
   "waveform_verification_dt_h": 0.125,
   "surface_exchange": "cellwise_lagged_surface_stress_v1",
   "scope": "Numerically verified, material-scoped research design; station native hydraulics remain a declared proxy. No universal soil or field-certified ampacity claim.",
-  "current_research_scope": "Adopted code corrections; C005 reference temperature, clay descriptor, site characterization and other material uncertainties remain unresolved.",
+  "current_research_scope": "Stage2 remains open;exact joint reference is a verified hypothetical sand control,not a promoted final release or site-characterized validation.",
   "copper_alpha25": 0.0038542637179424318,
   "adopted_corrections": [
     "C030 resistance reference",
@@ -147,13 +147,15 @@
     "C016 explicit conductivity/provenance or refusal for missing-K materials"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "300-test complete suite; explicit table refinement available;full material-resolution comparisons active",
+  "verification": "306 final complete-suite tests;16 terminal full controls;API propagation;80 exact arrays;97 unchanged frozen inputs",
   "available_verified_alternatives": {
     "integrated_capacity": {
       "version": "porous_integrated_cs20_70_v1",
       "selector": "heat_storage=integrated_capacity",
       "promotion": "Explicit study mode; historical v2 defaults preserved; broader material/integrated revalidation pending.",
       "evidence": "enthalpy_capacity/CAPACITY_RESULTS.md"
-    }
-  }
+    },
+    "joint_reference_control": "continuation_checkpoint/REFERENCE_STUDY_CONFIGURATION.json"
+  },
+  "source_accounting": "Raw retention-versus-porosity counts and generic/published assignment provenance are exposed;no physical data or filter change"
 }

@@ -16,7 +16,7 @@
       "verified_search_table": "soilsens/results/corrective_research/stage1/COPPER_SEARCH_VERIFIED.csv"
     },
     "2": {
-      "status": "C014_controls_verified_300_tests_nine_full_cases_active_material_stage_open",
+      "status": "Continuation_verified_306_tests_16_full_controls_stage2_still_open",
       "path": "soilsens/results/corrective_research/stage2",
       "endpoint_report_sha256": "aec9b6f1215d08d6b46c1970de2704912dfe5bd65d2a888475c7ecd8b11d5a06",
       "conductivity_campaign": "soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json",
@@ -39,7 +39,17 @@
         "exact_arrays": 40
       },
       "constitutive_probe": "soilsens/results/corrective_research/stage2/constitutive_resolution/probe_v2",
-      "constitutive_campaign": "soilsens/results/corrective_research/stage2/constitutive_resolution/full_v1/REQUESTED_CAMPAIGN.json"
+      "constitutive_campaign": "soilsens/results/corrective_research/stage2/constitutive_resolution/full_v1/REQUESTED_CAMPAIGN.json",
+      "constitutive_results": "soilsens/results/corrective_research/stage2/constitutive_resolution/TABLE_RESOLUTION_RESULTS.md",
+      "material_support_results": "soilsens/results/corrective_research/stage2/material_support_consistency/MATERIAL_SUPPORT_RESULTS.md",
+      "continuation_report": "soilsens/results/corrective_research/stage2/continuation_checkpoint/README.md",
+      "continuation_provenance": "soilsens/results/corrective_research/stage2/continuation_checkpoint/CONTINUATION_PROVENANCE.json",
+      "continuation_artifact_manifest": {
+        "path": "soilsens/results/corrective_research/stage2/continuation_checkpoint/ARTIFACT_MANIFEST.json",
+        "sha256": "d27f7ec01e6584f44cf6462936d5b41d5d783b69409f96f21fec9360123567c3",
+        "files": 1104
+      },
+      "prior_artifact_manifest_scope": "Earlier frozen endpoint/C005/reference substage;not overwritten by continuation"
     }
   },
   "historical_evidence": "Preserved in original paths and reference Git index; not overwritten or silently relabelled as corrected results."

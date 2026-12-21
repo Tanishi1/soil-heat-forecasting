@@ -1,5 +1,13 @@
 # Corrective research progress
 
+## Latest verified continuation checkpoint
+
+Stage2 is OPEN; this continuation is terminal with no active workers.306 final tests pass. C029 integrated enthalpy,C016 missing-K refusal,C014 explicit table refinement and raw material-source accounting are implemented.16 full controls completed,with exact source/journal preservation; these are not16 independent validation cases or an expanded rating sample. Read `soilsens/results/corrective_research/stage2/continuation_checkpoint/README.md` and its exact reference-study configuration first.
+
+The largest tested capacity effect is0.079933C;600→2400 table effects are0.003067C sand,0.000065C silt and0.000281C loam. Joint2mm/32sector/2400-node/integrated storage gives89.090166C at the declared750A control. No major Darmstadt discrepancy is resolved by these small changes. Silt/loam raw retention exceeds separately tabulated porosity(94/205 and44/204 points);filtering/provenance is now exposed without changing data or phi.97 frozen inputs remain unchanged. No GRU retraining,UI changes,main merge or final research freeze.
+
+Next: reconcile lab/field/native characterization and measurement conventions,complete source-supported dry/wet constitutive work,and cable-layer/nominal-metal heat inventory(C033-C034). Severe840h drying,rainfall and later integrated rating validation remain. Preserve completed runs;do not rerun them merely because code gained additive reporting fields.
+
 ## Verified checkpoint
 
 - Branch: `codex/corrective-research`. Original `main`, `codex/physics-audit-corrections` and `UI` preserved.

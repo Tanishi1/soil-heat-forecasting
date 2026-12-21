@@ -1,0 +1,13 @@
+{
+  "sources": {
+    "research/20261217_physics_checkpoint/inputs/Data_CableTestSite_VerschaffelDrefkeetal2021.xlsx": "8f438fee62e0895836a65414a6cc5766ed24b6977e4827fa7f75cbc1f9ce657e",
+    "soilsens/src/physics/hydro.py": "6bea73aff9e72b096dfba52fa9ed7e765315b35c12b286ff758e285d3a5912e8",
+    "proposal/code/07_local_ground_model/local_moisture_transport.py": "f1fd7793f1aa604d7af0b3f079932b57301f7661888ba69736321dee110520f5",
+    "soilsens/src/assessment/coupled_service.py": "7545afa7e54cb9af6b88df113f9a430fcd055e3f3d44b0dade98af6a8a997552",
+    "soilsens/scripts/material_support_consistency.py": "ed3f8df4d00a33ec98e8cee4509b967914a62b2fc779286f7403ff9c672bb530"
+  },
+  "primary_paper": "https://doi.org/10.3390/en14217189",
+  "primary_locations": "Table2, section2.1.1 and Figure3",
+  "workbook_locations": "Basic Bedding Properties rows8,10,11,14,15; TH Bedding Characteristic volumetric-water-content percent headers/columns",
+  "interpretation": "Data-consistency diagnostic only. No porosity, measured observation or raw curve changed; do not infer porosity from a measured maximum without saturation/sample-volume evidence."
+}
