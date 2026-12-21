@@ -1,0 +1,10 @@
+                   max_abs_log10K_table_change  RMS_log10_suction
+material box                                                     
+fbf      expanded                 1.340317e-04           0.581995
+         original                 1.548529e-04           0.581995
+loam     expanded                 2.434519e-05           0.316220
+         original                 1.546014e-05           0.316220
+sand     expanded                 7.907085e-08           0.309947
+         original                 1.108819e-07           0.309947
+silt     expanded                 1.757542e-08           0.080875
+         original                 1.757542e-08           0.080875

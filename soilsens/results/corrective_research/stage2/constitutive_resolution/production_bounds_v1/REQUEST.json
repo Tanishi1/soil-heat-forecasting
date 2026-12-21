@@ -1,0 +1,45 @@
+{
+  "source_and_inputs_sha256": {
+    "soilsens/scripts/production_vg_bounds_probe.py": "a255f48a8d5e2789e19fdf78cd274d8eee2bd87eccac1dd736cd9fd785bb1081",
+    "soilsens/src/physics/hydro.py": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce",
+    "proposal/code/07_local_ground_model/local_moisture_transport.py": "f1fd7793f1aa604d7af0b3f079932b57301f7661888ba69736321dee110520f5",
+    "soilsens/src/assessment/coupled_service.py": "0b0ea1eee41c1cd04006beb3fa2fe26279db843842f5929eb423d8e24ddea495",
+    "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Material_Curves.csv": "6af4c054fba2ff546c3e766d4f472a256d3b9dfcdec9fa3da8bf66cd66f2b326",
+    "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Material_Properties.csv": "e86e50c40c6b22df037cfbb831f2ce4b04c46706ea20552b322d3f94b2bff9d8"
+  },
+  "objective": "Exactly the production log-suction residual,theta_r=.001,original source mask and measuredK anchors. Bounds/multistart are numerical controls,not new physical parameters. No cable/forecast observations read.",
+  "boxes": {
+    "original": [
+      [
+        0.0001,
+        1.05
+      ],
+      [
+        50.0,
+        8.0
+      ]
+    ],
+    "expanded": [
+      [
+        1e-06,
+        1.001
+      ],
+      [
+        5000.0,
+        30.0
+      ]
+    ]
+  },
+  "fixed_constants": {
+    "capillary_exponent": 0.5,
+    "Se_clip": [
+      1e-09,
+      0.999999999
+    ],
+    "K_floor_m_s": 1e-22,
+    "log_guard": 1e-300
+  },
+  "scope": "Four measured library materials;bounds activity/functional consequences only. No site characterization,physical calibration to cable temperatures or parameter promotion.",
+  "python": "3.12.10",
+  "scipy": "1.17.1"
+}

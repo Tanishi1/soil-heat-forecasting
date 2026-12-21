@@ -16,7 +16,7 @@
       "verified_search_table": "soilsens/results/corrective_research/stage1/COPPER_SEARCH_VERIFIED.csv"
     },
     "2": {
-      "status": "337_tests_corrected0.5_laboratory_diagnostic_verified_840h_active_stage2_open",
+      "status": "337_tests_three840h_controls_complete_material_stage_open",
       "path": "soilsens/results/corrective_research/stage2",
       "endpoint_report_sha256": "aec9b6f1215d08d6b46c1970de2704912dfe5bd65d2a888475c7ecd8b11d5a06",
       "conductivity_campaign": "soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json",
@@ -107,14 +107,20 @@
             "state_sha256": "2f48a73134468cc817fa708fa446d94c9c14dd2d62f07011153abcc2bbc3178c",
             "scope": "Accepted prefix,not a full840h result"
           }
-        ]
+        ],
+        "status": "three_of_three_complete",
+        "report": "soilsens/results/corrective_research/stage2/drying_exposure/DRYING_EXPOSURE_RESULTS.md",
+        "final_artifact_manifest_sha256": "3381668ee28cd62535f5484595bd450bd73621784d0de8db8405b7979a913958",
+        "final_artifact_files": 583
       },
       "PDI_laboratory": {
         "report": "soilsens/results/corrective_research/stage2/pdi_laboratory/LABORATORY_RESULTS.md",
         "capillary_connectivity": 0.5,
         "production_adopted": false,
         "artifact_manifest_sha256": "5843be23eeb566bc7357403181fa779983a2c5a15f9d83568f53581c4895171d"
-      }
+      },
+      "production_bounds": "soilsens/results/corrective_research/stage2/constitutive_resolution/production_bounds_v1/VERIFICATION.json",
+      "thermal_processing": "soilsens/results/corrective_research/stage2/thermal_curve_processing/probe_v1/VERIFIED.json"
     }
   },
   "historical_evidence": "Preserved in original paths and reference Git index; not overwritten or silently relabelled as corrected results."

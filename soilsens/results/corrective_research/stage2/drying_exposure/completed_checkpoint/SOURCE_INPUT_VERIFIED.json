@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/Darmstadt_Experiment_Weather.csv": "7632b4d2be0f03e74c7eb64b9fe21bd4224390bf6eabdc3ce943f97669823eb2",
+    "SoilSens_Ampacity_Dataset/01_Soil_and_Climate/Darmstadt_Soil_Moisture.csv": "c294a9b61255e32bd4bed15946b6bf8ca93fecf7411053dc1493d91d31a8584b",
+    "SoilSens_Ampacity_Dataset/02_Electricity_and_Cables/Experimental_Loading.csv": "76b62ef92fa2648bf9647d223d7ba50b94b5f9d3eafa287734b14d7b810a882d",
+    "SoilSens_Ampacity_Dataset/02_Electricity_and_Cables/Experimental_Temperatures.csv": "1d8937a127b32d9411634425e9dc9c692684584d74fa79efd119ccbb0dde459c",
+    "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Material_Curves.csv": "6af4c054fba2ff546c3e766d4f472a256d3b9dfcdec9fa3da8bf66cd66f2b326",
+    "SoilSens_Ampacity_Dataset/03_Installation_and_Materials/Material_Properties.csv": "e86e50c40c6b22df037cfbb831f2ce4b04c46706ea20552b322d3f94b2bff9d8",
+    "soilsens/results/darmstadt/resumed_20261217/full_mfiii/sand_reconciled_liquid_vapour_config.json": "c5541b3a2e2f4bbf62cdaa97864193fe1ae0d82c14b183bf56ff5465a4bf1382"
+  },
+  "prior_frozen_inputs": 97,
+  "all_source_bound_requests_match": true,
+  "assessment_only_budget_scope": true,
+  "all_controls_completed": true
+}

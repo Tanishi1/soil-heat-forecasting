@@ -1,0 +1,60 @@
+{
+  "complete_matched_cases": 3,
+  "comparison_ready": true,
+  "windows": [
+    [
+      "primary",
+      24.0,
+      648.0
+    ],
+    [
+      "rewetting",
+      648.0,
+      840.0
+    ],
+    [
+      "full",
+      24.0,
+      840.0
+    ]
+  ],
+  "numerical_controls": [
+    {
+      "reference": "fixed600",
+      "alternative": "integrated600",
+      "max_abs_temperature_change_C": 0.17550224934354475,
+      "rms_temperature_change_C": 0.10664287474353994,
+      "temperature_peak_change_C": 0.03934377832663927,
+      "max_abs_moisture_change": 0.000716517253716499,
+      "final_temperature_change_C": 0.05570629050172471,
+      "final_moisture_change": -5.2592267911100166e-05,
+      "horizon_h": 840.0,
+      "common_samples": 3361
+    },
+    {
+      "reference": "integrated600",
+      "alternative": "integrated2400",
+      "max_abs_temperature_change_C": 0.010288785359847452,
+      "rms_temperature_change_C": 0.005354690688853309,
+      "temperature_peak_change_C": -0.00894790363243203,
+      "max_abs_moisture_change": 2.5426943368503374e-05,
+      "final_temperature_change_C": -0.002342606531421154,
+      "final_moisture_change": 1.5324122897841796e-06,
+      "horizon_h": 840.0,
+      "common_samples": 3361
+    },
+    {
+      "reference": "fixed600",
+      "alternative": "integrated2400",
+      "max_abs_temperature_change_C": 0.17340036859821595,
+      "rms_temperature_change_C": 0.1029780611067559,
+      "temperature_peak_change_C": 0.030395874694207237,
+      "max_abs_moisture_change": 0.0007374826291550035,
+      "final_temperature_change_C": 0.053363683970303555,
+      "final_moisture_change": -5.1059855621315986e-05,
+      "horizon_h": 840.0,
+      "common_samples": 3361
+    }
+  ],
+  "scope": "Numerical/storage exposure under original declared initialization,material closures and retrospective weather. Not independent material or forecast validation."
+}

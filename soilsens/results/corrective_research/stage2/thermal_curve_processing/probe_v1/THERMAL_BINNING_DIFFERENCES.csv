@@ -1,0 +1,17 @@
+material,bin_width_theta,processed_points,max_abs_lambda_difference_W_mK,max_abs_relative_lambda_difference,uniform_theta_RMS_lambda_difference_W_mK,evaluation
+sand,0.0,361,0.018389999999999684,0.023340987704560594,0.003803090366605786,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+sand,0.0025,133,0.01750000000000007,0.02456140350877203,0.0030775084465580714,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+sand,0.005,68,0.0,0.0,0.0,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+sand,0.01,36,0.03224999999999989,0.04733283245679936,0.007439322259004174,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+silt,0.0,287,0.11209000000000002,0.06478853701252536,0.013052264965365322,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+silt,0.0025,105,0.10175000000000001,0.059011164274322174,0.009701761666208938,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+silt,0.005,55,0.0,0.0,0.0,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+silt,0.01,28,0.03024247491638765,0.020001636849462736,0.010494303044830976,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+loam,0.0,309,0.012500000000000178,0.008186513762381891,0.0043366369966598315,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+loam,0.0025,77,0.009311367380560043,0.007669989605074171,0.003906291247971886,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+loam,0.005,40,0.0,0.0,0.0,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+loam,0.01,21,0.005750000000000144,0.004713114754098479,0.0017176205467459582,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+fbf,0.0,442,0.06074999999999986,0.047303601215266076,0.006511400757866405,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+fbf,0.0025,117,0.01200000000000001,0.008278716798896179,0.00235994306620314,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+fbf,0.005,60,0.0,0.0,0.0,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.
+fbf,0.01,31,0.015000000000000124,0.010997067448680443,0.0032243701829173586,Exact extrema and squared integral of piecewise-linear differences on union of knots;no arbitrary sampling resolution.

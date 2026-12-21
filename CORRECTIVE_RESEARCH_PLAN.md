@@ -6,7 +6,7 @@ The governing request is preserved in `soilsens/results/corrective_research/stag
 |---|---|---|
 |0|Freeze reference, reconcile branches, inventory all 86 findings|Complete: reference frozen,233 baseline tests, pre-correction commit/tag|
 |1|Copper reference, exact thermal support, accepted-state metadata, genuine ensemble scoring|Complete:259 tests and matched thermal/current revalidation; no retraining|
-|2|Material characterization,Pierre,conductivity convention,hydraulic/thermal support|In progress:C029/C016/C014 andC033/C034 explicit controls verified;325 tests;source pairing,dry laws,severe-drying/rainfall and exact cable properties remain open|
+|2|Material characterization,Pierre,conductivity convention,hydraulic/thermal support|Open:337 tests;3 complete840h controls;source exposure andVG/thermal-processing sensitivities quantified;fine reference,independent characterization and material-law transfer remain|
 |3|Boundary, initialization and installation physics|Pending; historical sensitivities retained|
 |4|Constitutive, numerical and guarded-search verification|Existing scope preserved; targeted extensions pending|
 |5|Darmstadt and independent experimental evidence|Historical reconstruction preserved; loam/silt unresolved|
@@ -56,3 +56,10 @@ C033/C034:325 tests,11 full matched controls,12 short controls,API and fine refi
 PDI remains a diagnostic,not an adopted production correction. SandK representation improves in the conditional laboratory comparison;loam/siltK does not. Loam's extrapolated capillary scale varies by about1e8 under numerical-bound changes while measured-range predictions barely change. Do not insert that unidentifiable scale into the solver. The separate productionVG loam fit is not at the exploratory bound.
 
 Three840h C029/C014 runs remain ACTIVE with source-bound24h journals and immutable checkpoint_002 backups. Read their actual latest pointers before resuming;do not restart accepted computation or compare prefixes against complete history. All97 frozen inputs remain unchanged. Stage2 is OPEN;no UI work,GRU retraining,main merge or final freeze.
+
+
+## Complete severe-drying exposure
+
+All three840h C029/C014 controls are COMPLETE and source-verified. Sheath MAE:fixed6007.387920C,integrated6007.294076C,integrated24007.297570C;drying recovery77.9419→78.2498%. Maximum table-refinement trajectory effect0.010289C;integrated-storage effect0.175502C. Remaining systematic bias and rewetting error are not resolved. Read stage2/drying_exposure/DRYING_EXPOSURE_RESULTS.md;do not restart completed runs.337 live tests remain verified and97 frozen inputs unchanged.
+
+Constitutive exposure is now quantified from36 accepted states per control:at648h the full modeled probe volume is below measuredK support. ProductionVG bounds/start effects are tiny in the tested boxes;thermal-source binning changes the direct sand relation by up to2.318%on accepted states. These are separately scoped diagnostics,not independent validation or uncertainty intervals. Next:source-isolated fine reference with warm-up recovery and coupled material-processing controls. Stage2 remains OPEN;no final freeze or main/UI changes.

@@ -1,0 +1,232 @@
+{
+  "checks": [
+    {
+      "material": "sand",
+      "current0p005_curve_bitwise_identical": true,
+      "source_points": 388,
+      "source_support": [
+        0.0005,
+        0.3525
+      ]
+    },
+    {
+      "material": "silt",
+      "current0p005_curve_bitwise_identical": true,
+      "source_points": 306,
+      "source_support": [
+        0.0004,
+        0.3834
+      ]
+    },
+    {
+      "material": "loam",
+      "current0p005_curve_bitwise_identical": true,
+      "source_points": 325,
+      "source_support": [
+        0.0004,
+        0.36979999999999996
+      ]
+    },
+    {
+      "material": "fbf",
+      "current0p005_curve_bitwise_identical": true,
+      "source_points": 1061,
+      "source_support": [
+        0.0008,
+        0.4058
+      ]
+    }
+  ],
+  "source_states": [
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_120h_abd8517805df/issue.npz",
+      "sha256": "c1d266c9b8d58aabcdf53d5662b146bf74b7386c9a3471f732f037632d144c11",
+      "t_h": 0.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_120h_abd8517805df/state.npz",
+      "sha256": "abd8517805dfbf2f85e6ec27d444593247219f180d9cf9b7f3c4dc175553d4fe",
+      "t_h": 120.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_144h_fbdda6acb534/state.npz",
+      "sha256": "fbdda6acb5344b13e58fdd08759e6b5cbb5d4654889ef89cd475f6b9338e5a63",
+      "t_h": 144.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_168h_bbadaf1d3c43/state.npz",
+      "sha256": "bbadaf1d3c43e46af2c4d1af1a656b2bc7700955aca831e724c2d085814f2674",
+      "t_h": 168.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_192h_99dee114b208/state.npz",
+      "sha256": "99dee114b20827fc2ada3496e14a30de82d462a12d43ac202ecf32db20a19668",
+      "t_h": 192.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_216h_31cd19199747/state.npz",
+      "sha256": "31cd19199747462d5503b7e85d301b8044d6bff52a204ab195624540fe5a83a4",
+      "t_h": 216.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_240h_bc82933d28ff/state.npz",
+      "sha256": "bc82933d28ff92968f8bc3f9b2be601912e038738abf2f8b5295f9c506e6e650",
+      "t_h": 240.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_24h_08bc91842aa5/state.npz",
+      "sha256": "08bc91842aa53533e3861da8eebd883bc0647febc2ff6df66831718b61efce3e",
+      "t_h": 24.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_264h_214dcf34918d/state.npz",
+      "sha256": "214dcf34918d5c908df3508afea2529036d0f2c9a66f4f00366fa840309c88ba",
+      "t_h": 264.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_288h_65b11978f955/state.npz",
+      "sha256": "65b11978f955feaa95a438cee770084be9c042d31d958ef09bd5ed7031694377",
+      "t_h": 288.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_312h_b29037008248/state.npz",
+      "sha256": "b290370082485bca6101ce46620a36cc1c12f9985144524203e7b114f325a9f8",
+      "t_h": 312.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_336h_45e91be9f3de/state.npz",
+      "sha256": "45e91be9f3defd5c471c93affa214f254513fc2e4885485645d46d644ea2e7d9",
+      "t_h": 336.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_360h_2b56edbf2d35/state.npz",
+      "sha256": "2b56edbf2d35eb9599517b9915981823598a59d497b544b3f8459b3209f28dda",
+      "t_h": 360.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_384h_c5a5970c73a1/state.npz",
+      "sha256": "c5a5970c73a18dae598ea3593762962bbe701605cadca31460fb7c23a39232d0",
+      "t_h": 384.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_408h_9be3cd13b133/state.npz",
+      "sha256": "9be3cd13b13302a6dbfb4ddf2f80f086a2da828d4a9aa5abd81d806b85537ac8",
+      "t_h": 408.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_432h_6ae61aa7c775/state.npz",
+      "sha256": "6ae61aa7c775321a1e47f42086471d2fc8c453ec09b98e439ffbf8ca5d921596",
+      "t_h": 432.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_456h_af47a2acb9bd/state.npz",
+      "sha256": "af47a2acb9bd9419beff792a2952b6cfe9adfa39b0fdce997980b9aaeeba14f2",
+      "t_h": 456.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_480h_6314fd2d48e9/state.npz",
+      "sha256": "6314fd2d48e9ea767d5cb26ead90329328a0b3f1ffcfc8e378f33b72c25f80b6",
+      "t_h": 480.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_48h_6c27eb1adea2/state.npz",
+      "sha256": "6c27eb1adea2f7ac3e72c76a887fe19d6e2f10c7639c492a49217c60e46962ff",
+      "t_h": 48.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_504h_774bf2956fa3/state.npz",
+      "sha256": "774bf2956fa34e50fd3b8b1033fe79c8d16e479480b805a5cc9b5e22a67bbcc3",
+      "t_h": 504.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_528h_79d5a9615779/state.npz",
+      "sha256": "79d5a96157795fb54a896f8a842e26be9056126e39ddc1278390ba2e8ec57fb9",
+      "t_h": 528.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_552h_3cd2f1772428/state.npz",
+      "sha256": "3cd2f1772428b31afe71fa3717c7c3d9c6e2cf205b7c338d88786e85029d3e62",
+      "t_h": 552.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_576h_b9eec6984e46/state.npz",
+      "sha256": "b9eec6984e46bc5b9fa1a107dad3a50c2f8b821e9ec910afe980d6e8b81756ab",
+      "t_h": 576.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_600h_921c7887a959/state.npz",
+      "sha256": "921c7887a9599966ecfc656c96356720e0adffe41761f4149e40606ed3ea6c7f",
+      "t_h": 600.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_624h_e367e8e80aed/state.npz",
+      "sha256": "e367e8e80aed71582d59295a530138af2858c7777df020db54846e16a4ba7dce",
+      "t_h": 624.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_648h_a1a171fb2c34/state.npz",
+      "sha256": "a1a171fb2c34c23e23a5915755bb95042ac8968d3a7d7b10f0a6e69348cfb416",
+      "t_h": 648.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_672h_1426677f288e/state.npz",
+      "sha256": "1426677f288e0c62c9958675873877b090cd7de013d82afcbc04ae81a937017e",
+      "t_h": 672.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_696h_be2c9353749c/state.npz",
+      "sha256": "be2c9353749cbcbd8998c1cd7dca96206158e4339bdd293fd7d836fca56af002",
+      "t_h": 696.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_720h_1efcc53128ba/state.npz",
+      "sha256": "1efcc53128bada7fbbc9a3d01ac87ce6e3b7a06db32fc212d008cc137dc75af0",
+      "t_h": 720.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_72h_11a7c094017f/state.npz",
+      "sha256": "11a7c094017fde495dd6d49a935783fdf1b7d4b025f3fd7fcc13f532737e72bb",
+      "t_h": 72.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_744h_1418730e95a1/state.npz",
+      "sha256": "1418730e95a157e00f84ae1be28de65dd8b6c22ebfe556382ebc0ebaac0a086f",
+      "t_h": 744.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_768h_3e723fcc188c/state.npz",
+      "sha256": "3e723fcc188c0f85d1ed48d44464a682603497adf7c87462d892f4153dbb3f2e",
+      "t_h": 768.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_792h_263bfdcc4dcd/state.npz",
+      "sha256": "263bfdcc4dcd006b240e4a29373ad4f21146aa04fff68e65feaa523b4d8d8f30",
+      "t_h": 792.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_816h_bf17bc72179a/state.npz",
+      "sha256": "bf17bc72179aaf50c14d99a48bfa19518b0009fbcb726656890c19fe9c94f163",
+      "t_h": 816.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_840h_33e3ba8652f3/state.npz",
+      "sha256": "33e3ba8652f3c177fd3ebbb69331a8d63aa0aa0f20f9cbef2102da04fa4bd07b",
+      "t_h": 840.0
+    },
+    {
+      "path": "soilsens/results/corrective_research/stage2/drying_exposure/full_v1/fixed600/journal/t_96h_2792cd8c581d/state.npz",
+      "sha256": "2792cd8c581d4d5deee9246fc9edbccd68f5b13f4ba4883fc6bb286fbe68237c",
+      "t_h": 96.0
+    }
+  ],
+  "source_csv_sha256": "6af4c054fba2ff546c3e766d4f472a256d3b9dfcdec9fa3da8bf66cd66f2b326",
+  "source_code_sha256": {
+    "soilsens\\scripts\\thermal_curve_processing_probe.py": "919d985ab42f71907ff7f5b4e9fc7372a217325db804798534dd987c4368dcc1",
+    "proposal\\code\\07_local_ground_model\\radial_thermal_solver.py": "71a40468a0b36c24d37c6d2bd1a60a26b56584474af2e9721e8aba688b011489",
+    "soilsens\\src\\physics\\coupled.py": "8a2e1332e5dfc945cc1567ee7905c692ffd3d77135229381d0743584b8505a8e",
+    "soilsens\\src\\physics\\hydro.py": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce"
+  },
+  "physical_model_changed": false,
+  "solver_rerun": false,
+  "interpretation": "Curve-processing sensitivity on complete-run accepted states;not a temperature prediction or physical confidence interval. Raw means exact-theta duplicates use existing endpoint/median conventions;no cable score or reference temperature selects bin width. Direct relation differences are not a re-evaluation of the coupled lookup or vapour subtraction."
+}

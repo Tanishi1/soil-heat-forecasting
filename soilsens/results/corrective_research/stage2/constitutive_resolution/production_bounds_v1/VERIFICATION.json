@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "material": "sand",
+      "K_table_reconstruction_bitwise_identical": true,
+      "max_log_suction_algebra_difference": 4.440892098500626e-16,
+      "source_points": 204,
+      "source_fit_RMS_log10_suction": 0.309947192402682
+    },
+    {
+      "material": "silt",
+      "K_table_reconstruction_bitwise_identical": true,
+      "max_log_suction_algebra_difference": 8.881784197001252e-16,
+      "source_points": 103,
+      "source_fit_RMS_log10_suction": 0.08087513190446413
+    },
+    {
+      "material": "loam",
+      "K_table_reconstruction_bitwise_identical": true,
+      "max_log_suction_algebra_difference": 1.7763568394002505e-15,
+      "source_points": 149,
+      "source_fit_RMS_log10_suction": 0.3162202332283269
+    },
+    {
+      "material": "fbf",
+      "K_table_reconstruction_bitwise_identical": true,
+      "max_log_suction_algebra_difference": 1.2212453270876722e-15,
+      "source_points": 204,
+      "source_fit_RMS_log10_suction": 0.5819950584824327
+    }
+  ],
+  "all_baseline_tables_bitwise_identical": true,
+  "maximum_log10K_change": 0.0001548529402768395,
+  "maximum_fit_RMS_improvement": 7.894596087965056e-11,
+  "interpretation": "These controls assess production fit-box/start activity. They do not establish missing dry-range data or identify unique physicalPDI parameters."
+}

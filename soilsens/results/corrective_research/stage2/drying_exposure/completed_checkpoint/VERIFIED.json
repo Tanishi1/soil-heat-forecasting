@@ -1,0 +1,9 @@
+{
+  "complete_controls": 3,
+  "all_requested_end_h": 840.0,
+  "tests": 337,
+  "frozen_inputs_unchanged": 97,
+  "complete_comparison": "comparison_complete_v1",
+  "support_exposure": "support_exposure_v1",
+  "report_sha256": "72b57fc4dfb2731adab13520d2a5382174f36a1fb32c1b4ffe502900cb17ab07"
+}

@@ -144,7 +144,7 @@
   "waveform_verification_dt_h": 0.125,
   "surface_exchange": "cellwise_lagged_surface_stress_v1",
   "scope": "Numerically verified, material-scoped research design; station native hydraulics remain a declared proxy. No universal soil or field-certified ampacity claim.",
-  "current_research_scope": "Stage2 remains open;exact joint reference is a verified hypothetical sand control,not a promoted final release or site-characterized validation.",
+  "current_research_scope": "Stage2 open;840h storage/table controls complete at4mm/8sectors/20mm maximum vertical spacing. Same-source fine-reference verification remains.",
   "copper_alpha25": 0.0038542637179424318,
   "adopted_corrections": [
     "C030 resistance reference",
@@ -155,7 +155,7 @@
     "C016 explicit conductivity/provenance or refusal for missing-K materials"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "337 complete live tests;corrected0.5 diagnostic downstream verified;97 frozen inputs unchanged;840h controls active",
+  "verification": "337 live tests;3 completed840h controls;source support exposure;97 frozen inputs unchanged",
   "available_verified_alternatives": {
     "integrated_capacity": {
       "version": "porous_integrated_cs20_70_v1",
@@ -176,5 +176,6 @@
   "production_capillary_mualem_exponent": 0.5,
   "laboratory_only_alternatives": {
     "PDI": "Implemented and constitutively verified;not integrated/enabled.Only corrected_results0.5 is current diagnostic evidence;see pdi_laboratory/LABORATORY_RESULTS.md"
-  }
+  },
+  "full_drying_controls": "drying_exposure/DRYING_EXPOSURE_RESULTS.md"
 }

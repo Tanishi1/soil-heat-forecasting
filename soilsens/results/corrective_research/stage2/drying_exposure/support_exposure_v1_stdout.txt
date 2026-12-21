@@ -1,0 +1,5 @@
+C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\drying_constitutive_exposure.py:91: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  sampled_integral_fraction_hours=float(np.trapz(part[key],part.t_h)),
+EXPOSURE fixed600 complete
+SKIP_INCOMPLETE integrated600
+SKIP_INCOMPLETE integrated2400
