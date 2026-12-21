@@ -17,6 +17,9 @@ def design_manifest():
     return dict(design_id=FINAL_PROFILE_VERSION,profiles=final_profile_options(),
         material_profiles=['darmstadt_sand_study'],default_forecast=selected,
         checkpoint_sha256=model['model_sha256'],scaler_sha256=model['scaler_sha256'],
+        selected_checkpoint_epoch=model.get('best_state_epoch'),selected_validation_loss=model.get('validation_loss'),
+        numerical_execution_version=S.C.NUMERICAL_EXECUTION_VERSION,property_lookup_version=S.C.PROPERTY_LOOKUP_VERSION,
+        electrical_reference='Assumed copper alpha20 converted consistently to catalogue resistance reference; aluminium unchanged',
         recommended_fidelity='reference',constant_verification_dt_h=.25,waveform_verification_dt_h=.125,
         surface_exchange='cellwise_lagged_surface_stress_v1',
         scope='Numerically verified, material-scoped research design; station native hydraulics remain a declared proxy. No universal soil or field-certified ampacity claim.')

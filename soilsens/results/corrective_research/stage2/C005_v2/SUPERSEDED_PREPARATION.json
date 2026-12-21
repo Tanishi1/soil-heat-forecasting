@@ -1,0 +1,5 @@
+{
+  "status": "prepared_only_no_numerical_runs",
+  "reason": "Bind make_examples, hydraulic helper, profiles and physical raw data explicitly before execution.",
+  "successor": "soilsens/results/corrective_research/stage2/C005_v3"
+}

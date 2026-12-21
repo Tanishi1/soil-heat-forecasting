@@ -116,8 +116,14 @@ def measured_curve(dataset_material_id):
         raise ConfigError("moisture fraction out of range after % -> m3/m3")
     g = pd.DataFrame({"x": np.round(x * 200) / 200, "y": y}).groupby("x").y.median()
     dry_x, dry_y = float(x.min()), float(y[np.argmin(x)])
-    xs = np.r_[dry_x, g.index.values[g.index.values > dry_x]]
-    ys = np.r_[dry_y, g.values[g.index.values > dry_x]]
+    wet_x = float(x.max())
+    # Binning regularizes interior observations; it must neither discard the
+    # measured wet endpoint nor create support beyond the original domain.
+    # Retain the existing dry-point convention and median duplicate policy.
+    wet_y = float(np.median(y[x == wet_x]))
+    interior = (g.index.values > dry_x) & (g.index.values < wet_x)
+    xs = np.r_[dry_x, g.index.values[interior], wet_x]
+    ys = np.r_[dry_y, g.values[interior], wet_y]
     _CURVE_CACHE[dataset_material_id] = (xs, ys)
     return xs, ys
 

@@ -23,3 +23,11 @@ Implemented and verified: use existing fast interpolation in its previously acce
 ## CR-D006 — Metadata and ensemble attribution
 
 Implemented and verified: metadata identifies threshold-accepted states, preserving old tensors/receipts/predictions byte-for-byte with correction overlays. The selected V4 seed3 remains epoch28; no retraining. Historical mean individual-seed errors remain seed-performance evidence; separately score errors of averaged predictions for actual ensembles. The 716-event original baselines and current selected-model predictions remain unchanged.
+
+## CR-D007 — Preserve original wet endpoints through binning
+
+Adopted after source-level failing cases, numerical verification and complete matched replay. Binning retains original wet support instead of shrinking sand/FBF or extending silt/loam beyond measured extrema. Interior denoising and true gap assumptions remain separately unresolved. Small lookup-stencil differences are quantified; the failed exact-table-identity hypothesis is preserved. Source/restart version changes explicitly; no physical guard, parameter fitting or observation repair is introduced.
+
+## CR-D008 — Bound conductivity-reference alternatives without choosing by fit
+
+C005 remains unresolved for the field workbook. A distinct tank primary study supports apparent conductivity at20C for that study; no field temperature is invented. Predeclare10/20/30C scenarios on the corrected source, two environment regimes selected without cable errors, and fine-grid controls. Cases remain hypothetical installations driven by observed environments, with full exclusion and failure denominators. Scenario spread is not a probabilistic interval. Do not select a reference temperature from these outcomes.

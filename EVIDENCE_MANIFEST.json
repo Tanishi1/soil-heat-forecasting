@@ -16,8 +16,12 @@
       "verified_search_table": "soilsens/results/corrective_research/stage1/COPPER_SEARCH_VERIFIED.csv"
     },
     "2": {
-      "status": "source_reconciliation_complete_endpoint_correction_pending",
-      "path": "soilsens/results/corrective_research/stage2"
+      "status": "source_reconciled_endpoint_substage_verified_other_material_questions_open",
+      "path": "soilsens/results/corrective_research/stage2",
+      "endpoint_report_sha256": "aec9b6f1215d08d6b46c1970de2704912dfe5bd65d2a888475c7ecd8b11d5a06",
+      "conductivity_campaign": "soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json",
+      "conductivity_status": "prepared_source_frozen",
+      "source_bindings_sha256": "9ac4d30846beb4e4d1c1c8d2845e16de12a5f08347f5bb926c59ff14c88f37ef"
     }
   },
   "historical_evidence": "Preserved in original paths and reference Git index; not overwritten or silently relabelled as corrected results."

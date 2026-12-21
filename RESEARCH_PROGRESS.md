@@ -1,30 +1,24 @@
 # Corrective research progress
 
-## Current checkpoint
+- Branch `codex/corrective-research`; main, UI and previous correction branch preserved.
+- Stage0 complete: pre-correction tag, all-file inventory, critical hashes, all86 findings, original233 tests.
+- Stage1 complete at `corrective-stage1-verified` (`1bed54a7`): C030/C057/C067 and ensemble attribution;259 tests; full matched copper750A peak89.472019→89.007601C; current751.462698→752.850652A. Weights/predictions unchanged; V4 epoch28; no research-model retraining.
+- Stage2 source reconciliation and C055 endpoint correction verified:264 full tests,40 targeted,11 backend checks. Complete matched endpoint replay unchanged. True sand wet endpoint .3525; wet failures .3680/.3832 remain unsupported. Small table-stencil effect retained in evidence, not hidden.
+- Pierre reproduced377/845 above sand phi;387 historical altered readings; no observations changed. Site-specific material support remains inadequate.
+- Primary field measurement temperature unresolved. Related tank20C evidence is separately scoped. Clay descriptor, dry-range laws, variable enthalpy, loam/silt discrepancies and other Stage2 issues remain open.
 
-- Branch `codex/corrective-research`; original main/correction/UI refs preserved.
-- Stage 0 complete: reference manifest, all-file Git inventory, all 86 findings, pre-correction commit/tag, original 233-test gate.
-- Stage 1 code corrections integrated: C030, C057, C067 and historical ensemble attribution. Corrected full gate259 passes including restart test; old gates/logs retained.
-- Copper fixed-current pair complete: peak89.472019→89.007601°C at750A, matched full96+72h.
-- Copper current-search pair: complete.
-- Forecast metadata: 12 actual best tensors verified; 32 metadata overlays; V4 seed3 epoch28; no retraining or tensor changes.
-- Historical ensemble rescoring complete in separate output directory; original716 baselines unaffected.
-- All uncertainty/material/convergence findings remain in `CONSTANTS_RESOLUTION_REGISTER.csv`.
+## Resume safely
 
-## Resume commands
+Read `soilsens/results/corrective_research/stage2/ENDPOINT_CORRECTION_RESULTS.md` and `CURRENT_IMPLEMENTED_CONFIGURATION.json`, then the86-row resolution register. Use new output directories when source or requests change. Do not enter Stage1 journals with Stage2 source or restore the old source archive over new work. All current jobs are complete unless a subsequent campaign status states otherwise. Check running processes before launching a duplicate numerical worker.
 
-From the research repository root, use recorded Python3.12 with `-X utf8 -B` and one BLAS/OpenMP thread.
+Next: controlled conductivity-reference alternatives across matched environments/load conditions and reference-grid checks; continue Stage2 independently supported material/constitutive work before Stages3–9. No UI work or branch merge is authorized. Journal/manuscript completion is not claimed.
+
+## Prepared next campaign — C005
+
+Nine source/data-bound requests are frozen at `soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json`: Fairhope reference case and highest issue-moisture admissible comparison (Northgate), three reference temperatures, plus Fairhope reference-grid controls. Two earlier unexecuted preparations are explicitly superseded and retained. Cost/value estimate is in the request. Launch/resume:
 
 ```powershell
-python -X utf8 -B soilsens/scripts/stage1_revalidate.py --out soilsens/results/corrective_research/stage1/copper --tasks search
-python -X utf8 -B soilsens/scripts/stage1_extra_checks.py --root . --out soilsens/results/corrective_research/stage1
-python -X utf8 -B soilsens/scripts/consolidate_stage1.py
+python -X utf8 -B soilsens/scripts/conductivity_reference_campaign.py --out soilsens/results/corrective_research/stage2/C005_v3 --checkpoint --push
 ```
 
-Do not launch a second worker while the same journal is active. Complete source-bound requests are skipped; unfinished candidates restore accepted state. Any source mismatch requires a new directory, never weakened signatures. The one-case screening ratings are not a completed broad engineering campaign. After Stage1 search verification, proceed to Stage2 primary measurement/material reconciliation. Do not run the historical final-design controllers against new sources or overwrite frozen results.
-
-Details, commands, artifacts and affected evidence: `soilsens/results/corrective_research/stage1/STAGE1_RESULTS.md`. No UI edits or branch merges.
-
-## Next material-source substage
-
-Stage1 completed; exact source is `stage1/SOURCE_BINDINGS.json` and current-search evidence is `stage1/COPPER_SEARCH_VERIFIED.csv`. Stage2 source reconciliation and Pierre reproduction are preserved. Five C055 endpoint tests fail before correction. Next: preserve original wet endpoints, keep interior binning unchanged, version restart signatures, pass targeted/full tests and one matched full-window electrical replay in a NEW directory. Do not re-enter completed Stage1 journals after the source changes. Conductivity-reference temperature remains unresolved for the field workbook; the related tank study is separate evidence.
+The worker writes12h accepted-state journals, complete-only metrics/failure classifications and `LIVE_STATUS.json`, commits completed cases and pushes only the corrective branch. Check process state before launching; never start two workers on the same journal. Source/data mismatch requires a new directory. No Tref is selected automatically. Current numerical source must remain fixed during this campaign.

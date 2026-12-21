@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\verify_endpoint_equivalence.py", line 34, in <module>
+    assert dk<1e-12 and dc<1e-8,(name,policy,dk,dc)
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('sand_bed', 'error', 2.1414021635468572e-05, 4.656612873077393e-10)

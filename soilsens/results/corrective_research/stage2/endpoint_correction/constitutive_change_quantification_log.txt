@@ -1,0 +1,112 @@
+[
+  {
+    "material": "sand_bed",
+    "gap_policy": "error",
+    "published_hydraulic_limit": 0.391,
+    "n_old_supported_queries": 17502,
+    "new_supported_queries": 135,
+    "max_conductivity_delta_W_mK": 2.1414021635468572e-05,
+    "max_capacity_delta_J_m3K": 4.656612873077393e-10,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  },
+  {
+    "material": "silt_bed",
+    "gap_policy": "error",
+    "published_hydraulic_limit": 0.356,
+    "n_old_supported_queries": 14204,
+    "new_supported_queries": 0,
+    "max_conductivity_delta_W_mK": 0.0,
+    "max_capacity_delta_J_m3K": 0.0,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  },
+  {
+    "material": "loam_bed",
+    "gap_policy": "error",
+    "published_hydraulic_limit": 0.364,
+    "n_old_supported_queries": 10631,
+    "new_supported_queries": 0,
+    "max_conductivity_delta_W_mK": 0.0,
+    "max_capacity_delta_J_m3K": 0.0,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  },
+  {
+    "material": "backfill_FBF",
+    "gap_policy": "error",
+    "published_hydraulic_limit": 0.404,
+    "n_old_supported_queries": 14850,
+    "new_supported_queries": 0,
+    "max_conductivity_delta_W_mK": 0.0,
+    "max_capacity_delta_J_m3K": 0.0,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  },
+  {
+    "material": "native_sand",
+    "gap_policy": "error",
+    "published_hydraulic_limit": 0.391,
+    "n_old_supported_queries": 21016,
+    "new_supported_queries": 0,
+    "max_conductivity_delta_W_mK": 0.0,
+    "max_capacity_delta_J_m3K": 0.0,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  },
+  {
+    "material": "sand_bed",
+    "gap_policy": "interpolate_labelled",
+    "published_hydraulic_limit": 0.391,
+    "n_old_supported_queries": 18816,
+    "new_supported_queries": 135,
+    "max_conductivity_delta_W_mK": 2.1414021635468572e-05,
+    "max_capacity_delta_J_m3K": 4.656612873077393e-10,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  },
+  {
+    "material": "silt_bed",
+    "gap_policy": "interpolate_labelled",
+    "published_hydraulic_limit": 0.356,
+    "n_old_supported_queries": 20929,
+    "new_supported_queries": 0,
+    "max_conductivity_delta_W_mK": 0.0,
+    "max_capacity_delta_J_m3K": 0.0,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  },
+  {
+    "material": "loam_bed",
+    "gap_policy": "interpolate_labelled",
+    "published_hydraulic_limit": 0.364,
+    "n_old_supported_queries": 20949,
+    "new_supported_queries": 0,
+    "max_conductivity_delta_W_mK": 0.0,
+    "max_capacity_delta_J_m3K": 0.0,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  },
+  {
+    "material": "backfill_FBF",
+    "gap_policy": "interpolate_labelled",
+    "published_hydraulic_limit": 0.404,
+    "n_old_supported_queries": 21049,
+    "new_supported_queries": 0,
+    "max_conductivity_delta_W_mK": 0.0,
+    "max_capacity_delta_J_m3K": 0.0,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  },
+  {
+    "material": "native_sand",
+    "gap_policy": "interpolate_labelled",
+    "published_hydraulic_limit": 0.391,
+    "n_old_supported_queries": 21016,
+    "new_supported_queries": 0,
+    "max_conductivity_delta_W_mK": 0.0,
+    "max_capacity_delta_J_m3K": 0.0,
+    "raw_relation_delta_W_mK": 0.0,
+    "scope": "Previously accepted states within the stated hydraulic material limit; no extrapolation into previously refused states. Measured-source endpoint support is separately tested."
+  }
+]

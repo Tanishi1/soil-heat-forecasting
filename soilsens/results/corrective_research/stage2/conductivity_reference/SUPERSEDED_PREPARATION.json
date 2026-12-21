@@ -1,0 +1,5 @@
+{
+  "status": "prepared_only_no_numerical_runs",
+  "reason": "Use shorter journal job paths and reset failure-state reporting per job; preserved original preparation. Scientific case selection and parameters unchanged.",
+  "successor": "soilsens/results/corrective_research/stage2/C005_v2"
+}

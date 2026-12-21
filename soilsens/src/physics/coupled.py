@@ -32,8 +32,8 @@ from . import hydro as H                        # noqa: E402
 
 FORMULATION_VERSION = "conservative_phase_enthalpy_v5_owned_materials"
 TRANSACTION_CONTRACT_VERSION = "all_exits_restore_v2"
-NUMERICAL_EXECUTION_VERSION = "bounded_nested_newton_exact_support_v2"
-PROPERTY_LOOKUP_VERSION = "exact_support_fallback_v2"
+NUMERICAL_EXECUTION_VERSION = "bounded_nested_newton_source_endpoints_v3"
+PROPERTY_LOOKUP_VERSION = "raw_endpoints_exact_support_v3"
 T_CAP_REF = X2D.T_CAP_REF
 COUPLED_SCOPE = ("reduced coupled heat-liquid-vapour model on the 2D cross-section; first-order sequential coupling; surface is closed "
                  "unless a surface model is enabled; no shrinkage or moisture-dependent contact resistance; native-soil hydraulic "

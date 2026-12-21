@@ -1,0 +1,13 @@
+{
+  "full_horizon_h": 72.0,
+  "pre_h": 96.0,
+  "current_A": 750.0,
+  "n": 289,
+  "old_peak_C": 89.0076014609323,
+  "new_peak_C": 89.0076014609323,
+  "max_abs_temperature_difference_C": 0.0,
+  "max_abs_near_moisture_difference": 0.0,
+  "max_water_relative": 3.341839390162618e-12,
+  "max_abs_energy_J_m": 2.027925802394748e-06,
+  "scope": "Complete matched screening replay; no measured cable-temperature target or field-validation claim"
+}
