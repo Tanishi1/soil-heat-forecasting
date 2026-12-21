@@ -359,3 +359,8 @@ Optional integrated porous enthalpy is verified and propagated through the asses
 ## Corrective Stage2 cable-inventory verified checkpoint
 
 [Implementation,exact configurations,complete matched tables and numerical checks](results/corrective_research/stage2/cable_inventory/CABLE_INVENTORY_RESULTS.md):325 tests,11 full construction controls,12 short controls andAPI propagation. Fine1mm/64sector combined peak change-0.911643C;this is not an experimental accuracy improvement. Historical defaults and97 frozen inputs remain unchanged. Stage2 is open;these controls do not expand n=4 forecast-rating evidence or resolve silt/loam.
+
+
+## Corrective Stage2:material scope and active840h controls
+
+330 live backend/original-solver tests pass. C002/C004 API scope is explicit:hypothetical library-material installations,not station-characterized soils;the metadata-only change preserves AST/numerical controls and97 frozen inputs. C029/C014 are exposed in the Darmstadt runner,whose default24h replay is exact. Three full840h controls are ACTIVE with immutable24h recovery receipts;checkpoint_001 preserves accepted prefixes and source identities. Read stage2/drying_exposure/PROTOCOL_AND_RESUME.md. Interruption recovery reused120h(fixed600) and72h(both integrated) prefixes. No full-horizon result or convergence claim yet;Stage2 stays OPEN.

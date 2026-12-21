@@ -155,7 +155,7 @@
     "C016 explicit conductivity/provenance or refusal for missing-K materials"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "325 repository-wide tests;11 terminal full construction controls plus12 short;API;97 unchanged frozen inputs",
+  "verification": "330 complete live tests;97 unchanged frozen inputs;construction full controls terminal;840h exposure active",
   "available_verified_alternatives": {
     "integrated_capacity": {
       "version": "porous_integrated_cs20_70_v1",
@@ -168,7 +168,9 @@
       "configuration": "cable_inventory/EXPLICIT_STUDY_CONFIGURATION.json",
       "report": "cable_inventory/CABLE_INVENTORY_RESULTS.md",
       "promotion": "Source-scoped verified alternatives,not a default release;uncertain product properties retained."
-    }
+    },
+    "darmstadt_storage_table_controls": "--heat-storage fixed_reference|integrated_capacity and --hydraulic-table-nodes;default600/fixed unchanged.840h verification active;see drying_exposure/PROTOCOL_AND_RESUME.md"
   },
-  "source_accounting": "Raw retention-versus-porosity counts and generic/published assignment provenance are exposed;no physical data or filter change"
+  "source_accounting": "Raw retention-versus-porosity counts and generic/published assignment provenance are exposed;no physical data or filter change",
+  "material_applicability": "API applies specified hypothetical library-material installations;station-specific native properties are not supplied/inferred"
 }

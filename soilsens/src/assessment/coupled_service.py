@@ -175,6 +175,10 @@ def assess_coupled(station, issue, mode, model="GRU_V3", *, T_limit_C=90.0, prio
         raise ValueError(f"Unsupported assessment options: {sorted(kw)}")
     out = dict(station=station, issue=str(pd.Timestamp(issue)), mode=mode, model=model if mode == "trained_forecast" else None, T_limit_C=T_limit_C,
                physics_version=C.FORMULATION_VERSION, prior_A=prior_A, pre_h=pre_h, horizon_h=horizon_h, load_shape=getattr(shape_fn,"spec",None), case=case_kw, physics=model_kw, scenario=scen, tag=tag, status="ok", scope=C.COUPLED_SCOPE)
+    out["material_applicability"]=dict(classification="hypothetical_installation",
+        station_specific_soil_characterization_used=False,assigned_native_proxy=case_kw.get("native_proxy","sand"),
+        material_library="Darmstadt experimental-material descriptors and laboratory curves",
+        scope="Environmental observations or forecasts do not characterize station-native soil. This API applies a specified library-material installation; it does not infer site porosity,texture or hydraulic properties from station identity.")
     out["dt_h"]=dt_h;out["verification_dt_h"]=verification_dt_h if search else None
     if profile_metadata is not None:out["physical_profile"]=profile_metadata
     if design_metadata is not None:out["design"]=copy.deepcopy(design_metadata)

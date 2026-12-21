@@ -65,3 +65,8 @@ Use explicit nominal-metal and continuous-annulus copper-tape alternatives,not a
 ## CR-D015 — Construction inventory is bounded;cooling is retained as a negative finding
 
 Eleven full controls and325 tests verify explicit source-based construction options without changing electrical heating. Fine combined effects(-0.915502/-0.911643C) survive refinement and lower temperature;do not tune resistance or reject physics to repair underprediction. Nominal-metal storage neglects void heat/strand lay;uniform tape replaces part of the original jacket. Keep source/material scope,defensive refusals and default compatibility explicit. No release promotion or generic Al/multicore transfer. Full results and97-input preservation:stage2/cable_inventory/CABLE_INVENTORY_RESULTS.md.
+
+
+## CR-D016 — Station environments do not characterize native materials
+
+Current coupled API labels every outcome as a specified hypothetical installation and exposes the assigned native proxy. No site characterization is inferred from station names or observations. Source-metadata AST identity and independent API replay prove numerics unchanged;330 tests pass. Pierre remains unsupported. Severe-drying storage/table exposure is separate active numerical evidence,not a physical parameter fit.

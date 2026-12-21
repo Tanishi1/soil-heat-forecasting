@@ -1,0 +1,120 @@
+{
+  "files": [
+    {
+      "path": "CHECKPOINT.json",
+      "bytes": 4457,
+      "sha256": "c06635d4770f2acf5265e481e544f8720ed3941fc3f14274d625cc7521f829dd"
+    },
+    {
+      "path": "fixed600/journal/latest.json",
+      "bytes": 451,
+      "sha256": "566659fff71f0d403897ca2efcd83983262fa4e409c52932c913d782abcc25fc"
+    },
+    {
+      "path": "fixed600/journal/t_192h_99dee114b208/issue.npz",
+      "bytes": 128761,
+      "sha256": "c1d266c9b8d58aabcdf53d5662b146bf74b7386c9a3471f732f037632d144c11"
+    },
+    {
+      "path": "fixed600/journal/t_192h_99dee114b208/prefix.csv",
+      "bytes": 790057,
+      "sha256": "f76128e6bca91edd75a15aea3ccc5d6501a3c1dc26719a6d31469f434a2e2b24"
+    },
+    {
+      "path": "fixed600/journal/t_192h_99dee114b208/state.npz",
+      "bytes": 357828,
+      "sha256": "99dee114b20827fc2ada3496e14a30de82d462a12d43ac202ecf32db20a19668"
+    },
+    {
+      "path": "fixed600/REQUEST.json",
+      "bytes": 5084,
+      "sha256": "28e900b169b78ce37b17b6b945fb846d74b4e7a1e206d2da5e0ff9eb154b34d0"
+    },
+    {
+      "path": "integrated2400/journal/latest.json",
+      "bytes": 451,
+      "sha256": "66e3e440dbc7d1f0ea1d72e2bacbdb7a653f5948bd3f66775dc92c5ff509dd7e"
+    },
+    {
+      "path": "integrated2400/journal/t_120h_e7a7d9b9ea71/issue.npz",
+      "bytes": 128849,
+      "sha256": "61ee380d1c2f17fb9109228e878e4aaebc4257b20936942f765ca0e514800552"
+    },
+    {
+      "path": "integrated2400/journal/t_120h_e7a7d9b9ea71/prefix.csv",
+      "bytes": 494510,
+      "sha256": "06bbd66db1a5301f8225577852141b4f88d5006ece23908dcc1f7cc5d4e1f472"
+    },
+    {
+      "path": "integrated2400/journal/t_120h_e7a7d9b9ea71/state.npz",
+      "bytes": 355070,
+      "sha256": "e7a7d9b9ea71b5ca14ae29fcda85db9302b9b9c20e26260df0e155e2f4e407c6"
+    },
+    {
+      "path": "integrated2400/REQUEST.json",
+      "bytes": 5095,
+      "sha256": "06ab7a65d39af7631cef890ade4686f9dd23697228654f661465eccdf52624f9"
+    },
+    {
+      "path": "integrated600/journal/latest.json",
+      "bytes": 451,
+      "sha256": "854f8733c9cacbfe1f9964038a8b03bd0ef414d233623c2ea3e67c958d87b12f"
+    },
+    {
+      "path": "integrated600/journal/t_120h_7e5fdf471c0f/issue.npz",
+      "bytes": 128863,
+      "sha256": "5d26b9cf29569e24c4e185dffbdb75ed06393d67aac9ef74877252e6914b10fe"
+    },
+    {
+      "path": "integrated600/journal/t_120h_7e5fdf471c0f/prefix.csv",
+      "bytes": 494372,
+      "sha256": "fd5c6176249a37030dfe0631810eed54dad69b98d8597a86d8130f1c237ecabf"
+    },
+    {
+      "path": "integrated600/journal/t_120h_7e5fdf471c0f/state.npz",
+      "bytes": 355124,
+      "sha256": "7e5fdf471c0fca044e84ce35c4a64968f8657a08ae967b6928982d829c986084"
+    },
+    {
+      "path": "integrated600/REQUEST.json",
+      "bytes": 5093,
+      "sha256": "1c84066b4a2aeef99869f8f75a707b42aabe50b441cb6c0ca36532c49ee20296"
+    },
+    {
+      "path": "verified_sources/soilsens/experiments/darmstadt/electrical_correction_screen.py",
+      "bytes": 20142,
+      "sha256": "80ac7390de4166ef1cf1199ad59e2c66a07bc7144af62e95100944cfc6151a20"
+    },
+    {
+      "path": "verified_sources/soilsens/scripts/consolidate_drying_exposure.py",
+      "bytes": 6571,
+      "sha256": "def95aaafc5a2ef1a5917828d9399d82f36c6332516db92576264450bbf89f02"
+    },
+    {
+      "path": "verified_sources/soilsens/scripts/drying_exposure_campaign.py",
+      "bytes": 11214,
+      "sha256": "ea476936e23419708c40081f1717e327f8145116c91618152911b08fe0fadc12"
+    },
+    {
+      "path": "verified_sources/soilsens/scripts/record_drying_checkpoint.py",
+      "bytes": 16075,
+      "sha256": "a94e2dda0fd57685de130e18f486538329a0441801c7838365d5469d88df81ae"
+    },
+    {
+      "path": "verified_sources/soilsens/src/assessment/coupled_service.py",
+      "bytes": 23575,
+      "sha256": "0b0ea1eee41c1cd04006beb3fa2fe26279db843842f5929eb423d8e24ddea495"
+    },
+    {
+      "path": "verified_sources/soilsens/tests/test_drying_exposure_receipts.py",
+      "bytes": 2030,
+      "sha256": "93ea5db4a1d1c65aa5cd2e3d3ce63c964ac76577b16271efb2f5ee3d99c0f00f"
+    },
+    {
+      "path": "verified_sources/soilsens/tests/test_material_applicability.py",
+      "bytes": 948,
+      "sha256": "47ef65bcedbebe4f4fea6304c737cff9b898ecb94630756afa1080f6c328c31f"
+    }
+  ],
+  "file_count": 23
+}

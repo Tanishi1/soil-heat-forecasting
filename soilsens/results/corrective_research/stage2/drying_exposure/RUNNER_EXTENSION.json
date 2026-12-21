@@ -1,0 +1,6 @@
+{
+  "before_sha256": "2f0d43a68328e87af325547da1b87e24f4d577841a10cd17811b20ef6ddcf8cc",
+  "after_sha256": "80ac7390de4166ef1cf1199ad59e2c66a07bc7144af62e95100944cfc6151a20",
+  "scope": "Only expose existing C029/C014 controls and additional provenance/reporting. Historical defaults stay fixed_reference/600. No core/kernel/guard/property correction.",
+  "validation": "Complete24h default pilot must reproduce original current-source pilot exactly before full exposure launch."
+}

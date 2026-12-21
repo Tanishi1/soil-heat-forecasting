@@ -1,0 +1,4 @@
+variant,status,full_horizon_metrics_valid
+fixed600,active_or_incomplete,False
+integrated600,active_or_incomplete,False
+integrated2400,active_or_incomplete,False

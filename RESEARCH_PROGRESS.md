@@ -1,5 +1,9 @@
 # Corrective research progress
 
+## Active Stage2 drying exposure and verified material scope
+
+330 live backend/original-solver tests pass. C002/C004 API scope is explicit:hypothetical library-material installations,not station-characterized soils;the metadata-only change preserves AST/numerical controls and97 frozen inputs. C029/C014 are exposed in the Darmstadt runner,whose default24h replay is exact. Three full840h controls are ACTIVE with immutable24h recovery receipts;checkpoint_001 preserves accepted prefixes and source identities. Read stage2/drying_exposure/PROTOCOL_AND_RESUME.md. Interruption recovery reused120h(fixed600) and72h(both integrated) prefixes. No full-horizon result or convergence claim yet;Stage2 stays OPEN.
+
 ## Latest verified cable-construction continuation
 
 325 repository-wide tests pass. C033/C034 alternatives and API propagation are verified;11 complete96h+72h controls and12 complete short controls are terminal with all journals preserved. Read `soilsens/results/corrective_research/stage2/cable_inventory/CABLE_INVENTORY_RESULTS.md` for exact matched results and configuration. No active numerical worker remains in this substage. Stage2 is OPEN.

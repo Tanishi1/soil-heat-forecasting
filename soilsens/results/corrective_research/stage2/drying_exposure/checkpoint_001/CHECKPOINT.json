@@ -1,0 +1,69 @@
+{
+  "accepted": [
+    {
+      "variant": "fixed600",
+      "accepted_h": 192.0,
+      "attempt": "attempt002",
+      "state_sha256": "99dee114b20827fc2ada3496e14a30de82d462a12d43ac202ecf32db20a19668",
+      "status": "accepted_prefix_not_full_result"
+    },
+    {
+      "variant": "integrated600",
+      "accepted_h": 120.0,
+      "attempt": "attempt002",
+      "state_sha256": "7e5fdf471c0fca044e84ce35c4a64968f8657a08ae967b6928982d829c986084",
+      "status": "accepted_prefix_not_full_result"
+    },
+    {
+      "variant": "integrated2400",
+      "accepted_h": 120.0,
+      "attempt": "attempt002",
+      "state_sha256": "e7a7d9b9ea71b5ca14ae29fcda85db9302b9b9c20e26260df0e155e2f4e407c6",
+      "status": "accepted_prefix_not_full_result"
+    }
+  ],
+  "pilot_default_identity": {
+    "complete_window_h": 24.0,
+    "trace_exact": true,
+    "final_physical_arrays_exact": [
+      "T",
+      "theta",
+      "u",
+      "t_h",
+      "water_in",
+      "balance",
+      "balanced"
+    ],
+    "scope": "Default wiring identity only;24h pilot is not full840h validation or an initial-state calibration."
+  },
+  "tests": 330,
+  "phase": "Active840h exposure;no full-horizon conclusion yet",
+  "source_sha256": {
+    "proposal/code/07_local_ground_model/cross_section_thermal_solver.py": "c9af8727563c8d7d4e79e47bd348317dc9a9591a8348133d3087139f6b13ae38",
+    "proposal/code/07_local_ground_model/local_moisture_transport.py": "f1fd7793f1aa604d7af0b3f079932b57301f7661888ba69736321dee110520f5",
+    "proposal/code/07_local_ground_model/make_examples.py": "566943470c062fe1d6021935778ee1661a7340fcc01f4b945dc50ade63ebe089",
+    "proposal/code/07_local_ground_model/radial_thermal_solver.py": "71a40468a0b36c24d37c6d2bd1a60a26b56584474af2e9721e8aba688b011489",
+    "proposal/code/07_local_ground_model/reconstruct_darmstadt.py": "9eed71550f53df11f67895ee5ed97f1c65246ae57b1d2d68383ce42293e6f44d",
+    "soilsens/experiments/darmstadt/checkpoint_io.py": "1caae972018ee75cdad31c037abb9e9f26757dc92ff8a943b645c08be1c7e9c7",
+    "soilsens/experiments/darmstadt/electrical_correction_screen.py": "80ac7390de4166ef1cf1199ad59e2c66a07bc7144af62e95100944cfc6151a20",
+    "soilsens/experiments/darmstadt/radial_hydraulic_diagnostic.py": "5080a55cd3d797d5982ab1769d57b8f271c8b9e05a6f7bb126083fae7446a509",
+    "soilsens/experiments/darmstadt/resume_support.py": "25539b42ad11aba86072f42cd22f6b86c9d901ce5cea2558a9db3b76e3292af6",
+    "soilsens/scripts/drying_exposure_campaign.py": "ea476936e23419708c40081f1717e327f8145116c91618152911b08fe0fadc12",
+    "soilsens/src/assessment/search_checkpoint.py": "8bf9efda8e159d9343b647a2be3717613a054bff68869e7148bb1ac4898731f3",
+    "soilsens/src/physics/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soilsens/src/physics/adapter.py": "172b22c87a20e474fa361bad88c00c96ad88ddee33f441eb614f991ead0d9448",
+    "soilsens/src/physics/angular_cable.py": "c886da942640b89c33912994f1418cbac7e10e75a9a18e9d65599c25b76b427e",
+    "soilsens/src/physics/cable_construction.py": "5516f57198f2c3c0f6e33d37eea254c6f281dbabeff21edc1c764d1174e81ed9",
+    "soilsens/src/physics/coupled.py": "8a2e1332e5dfc945cc1567ee7905c692ffd3d77135229381d0743584b8505a8e",
+    "soilsens/src/physics/enthalpy_storage.py": "10e2e43d04843f5cdbf056cf85f232dea9de8821cbb3600b0b8a6d41460e23ff",
+    "soilsens/src/physics/environment.py": "56f741d521afdb92d14030499fe6a41e0ad756988d74b796305357e8a73f9704",
+    "soilsens/src/physics/hydro.py": "672c713346374e19a66a8885d7a45a0591162bd4078f805a6e0455bfdbbae0ce",
+    "soilsens/src/physics/initialization.py": "095df2b309eda0c458085b3b5ee64612fe4c3f61ee884e26ea85f26ad26f7375",
+    "soilsens/src/physics/installation.py": "9edecb1de8e2ab897b4d162bf70ff6a5976f461443dcf9d79889b5c9532b5505",
+    "soilsens/src/physics/integral_conductivity.py": "e91a36ebe2e2e51e81923eab8f4fc0cf7309aa89d2d904001c6fa2bd7f2fb652",
+    "soilsens/src/physics/loading.py": "e79c37245435c74ee6b7ffe049ef69ab968c0aa5db489d10f3dca26149290b59",
+    "soilsens/src/physics/surface.py": "43c3a05c4b8ab544e47a98af29171a0cb49cd0a2676ee8c91ff3feb4dd4ce0e3"
+  },
+  "material_scope_verification_sha256": "edcd662ab597c317731e2363db303b797e9dfe7ca5f53a61e3fed6f562878635",
+  "interpretation": "Immutable accepted prefixes supplement live source-bound journals. Do not compare incomplete prefixes with full840h history or describe them as validation."
+}

@@ -42,3 +42,8 @@ C033/C034 configuration alternatives are verified by323 tests and short/API cont
 ## Cable-inventory substage terminal
 
 C033/C034:325 tests,11 full matched controls,12 short controls,API and fine refinement complete. Explicit usable alternatives retained;unmeasured product properties remain bounded rather than established. No active workers. Next Stage2:material-source pairing/site characterization,original thermal measurement convention,dry-range constitutive applicability and severe-drying/rainfall exposure. OverallStage2 stays open.
+
+
+## Active full-exposure continuation
+
+330 live backend/original-solver tests pass. C002/C004 API scope is explicit:hypothetical library-material installations,not station-characterized soils;the metadata-only change preserves AST/numerical controls and97 frozen inputs. C029/C014 are exposed in the Darmstadt runner,whose default24h replay is exact. Three full840h controls are ACTIVE with immutable24h recovery receipts;checkpoint_001 preserves accepted prefixes and source identities. Read stage2/drying_exposure/PROTOCOL_AND_RESUME.md. Interruption recovery reused120h(fixed600) and72h(both integrated) prefixes. No full-horizon result or convergence claim yet;Stage2 stays OPEN.

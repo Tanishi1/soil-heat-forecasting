@@ -1,0 +1,7 @@
+# Explicit installation-material applicability
+
+All public coupled-assessment outcomes now report material_applicability:current library assignments are hypothetical installations driven by environmental data. A station name or soil-moisture record does not provide station-native texture,porosity,retention or conductivity. The selected native proxy is visible even when assessment refuses. No site-characterized path is claimed by this API.
+
+This C002/C004 correction is reporting only. Removing the single metadata assignment leaves an AST exactly identical to the previous service. An independent API replay retains the identical66.24029155508464C peak,grid,inventory,physical options,tables and raw material characterization. Three targeted refusal tests and330 live backend/original-solver tests pass. All97 frozen inputs remain unchanged. No physical parameter,observation,guard or model weight changed.
+
+Pierre remains unsupported for site-specific assessment:377/845 original readings exceed the assigned sand porosity and387 historical clipped values retain their original provenance. This metadata correction does not establish missing site properties,validate silt/loam or authorize clipping or arbitrary porosity changes. Historical default numerical results remain valid with their exact versions;their material scope must be stated accurately. Use SCOPE_VERIFICATION.json and the before/current source archive for reproduction.
