@@ -1,0 +1,50 @@
+.............F                                                           [100%]
+================================== FAILURES ===================================
+____________________ test_unknown_heat_storage_is_refused _____________________
+
+    def test_unknown_heat_storage_is_refused():
+        with pytest.raises(ValueError,match='heat_storage'):
+>           build('unregistered_model')
+
+soilsens\tests\test_integrated_capacity.py:96: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <soilsens.src.physics.coupled.CoupledModel object at 0x0000018E4878EE40>
+cfg = {'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915}...}}, 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...}
+hydraulic_map = {'soil': 'sand', 'soil2': 'sand'}
+hydraulic_materials = {'sand': <soilsens.src.physics.hydro.HydraulicMaterial object at 0x0000018E4878D7C0>}
+
+    def __init__(self, cfg: dict, hydraulic_map: dict, hydraulic_materials: dict, *, refine=1.0, transport=True, vapour=True,
+                 vapour_storage=True, thermal_liquid=False, gravity=True, far_head=None, top_flux=None, theta0=None,
+                 theta_native0=None, backfill_init="scenario", surface=None, balanced=True, k_scale=1.0, footprint_correction=True, conductivity_convention="as_measured", property_reference_C=20., thermal_liquid_gain=None, liquid_face="harmonic", angular_sectors=None, heat_storage="fixed_reference"):
+        """hydraulic_map: config material id -> name in hydraulic_materials (HydraulicMaterial).
+        surface: optional physics.surface.SurfaceWater; None keeps the top boundary CLOSED (the V4 reduced baseline)."""
+        # Own mutable constitutive state: cached material factories may be shared
+        # by callers, while experiment-specific coefficients belong to one model.
+        hydraulic_materials=copy.deepcopy(hydraulic_materials)
+        if conductivity_convention not in ("as_measured","conductive_reference"):
+            raise ValueError("Unknown conductivity measurement convention")
+        if not np.isfinite(property_reference_C) or not 0.<=property_reference_C<=60.:
+            raise ValueError("Property measurement reference must be between 0 and 60 C")
+        if heat_storage not in ("fixed_reference","integrated_capacity"):
+>           raise ValueError("Unknown sensible heat-storage formulation")
+E           ValueError: Unknown sensible heat-storage formulation
+
+soilsens\src\physics\coupled.py:176: ValueError
+
+During handling of the above exception, another exception occurred:
+
+    def test_unknown_heat_storage_is_refused():
+>       with pytest.raises(ValueError,match='heat_storage'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'heat_storage'
+E         Actual message: 'Unknown sensible heat-storage formulation'
+
+soilsens\tests\test_integrated_capacity.py:95: AssertionError
+=========================== short test summary info ===========================
+FAILED soilsens/tests/test_integrated_capacity.py::test_unknown_heat_storage_is_refused
+1 failed, 13 passed in 4.24s

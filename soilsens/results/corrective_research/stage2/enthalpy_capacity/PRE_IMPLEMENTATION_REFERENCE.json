@@ -1,0 +1,14 @@
+{
+  "commit": "ea1816c0f712fd72acc8ad765ab1e423b37f1983",
+  "sources": [
+    {
+      "path": "soilsens/src/physics/coupled.py",
+      "sha256": "a4db4e39c81d44675063839f5146cbd8fb1d62924472371a8c4489fb8f12f308"
+    },
+    {
+      "path": "soilsens/src/assessment/coupled_service.py",
+      "sha256": "c5f9bf29c23f364211fe5a7d68aba3fa13ad523ac5f7f81b6b688cefbc9be4a6"
+    }
+  ],
+  "scope": "No old simulation/result/model overwritten; optional enthalpy law uses existing measured cs20/cs70 and bulk dry density."
+}

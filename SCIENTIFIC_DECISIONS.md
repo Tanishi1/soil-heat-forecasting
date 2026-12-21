@@ -35,3 +35,8 @@ C005 remains unresolved for the field workbook. A distinct tank primary study su
 ## CR-D009 — Separate thermodynamic diagnostic accuracy from model adoption
 
 Reference saturation-property checks quantify C020/C021 without changing production functions. The finite derivative step contributes only a few ppm relative to its analytic correlation; empirical/ideal-fluid approximations have larger reference differences at high temperature. This does not establish their end-to-end cable effect. Retain the current source during controlled scenarios; any later fluid-property adoption must preserve phase storage, transported enthalpy and conservation consistently. The IAPWS primary release and its unrestricted publication permission are archived.
+
+
+## CR-D010 — Integrate measured capacity as enthalpy
+
+Implement C029 explicitly with the integral of existing cs20/cs70, preserving phase references, conservative transport and all guards.276 suite tests,14 final targeted checks, six complete electrical runs and a service replay pass. Effects below0.080C do not explain the large Darmstadt discrepancy. Keep historical v2 profiles/default evidence fixed; enable integrated studies and defer new reference-profile promotion to material/integrated revalidation. No fitting or forecasting retraining.

@@ -1,0 +1,743 @@
+FFFFFFFFFFFF                                                             [100%]
+================================== FAILURES ===================================
+____ test_manufactured_isolated_heating_cooling_integrates_capacity[10.0] _____
+
+target = 10.0
+
+    @pytest.mark.parametrize('target',[10.,20.,45.,70.,80.])
+    def test_manufactured_isolated_heating_cooling_integrates_capacity(target):
+>       m=build(transport=False);th=m.th;N=th.Ntot
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+____ test_manufactured_isolated_heating_cooling_integrates_capacity[20.0] _____
+
+target = 20.0
+
+    @pytest.mark.parametrize('target',[10.,20.,45.,70.,80.])
+    def test_manufactured_isolated_heating_cooling_integrates_capacity(target):
+>       m=build(transport=False);th=m.th;N=th.Ntot
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+____ test_manufactured_isolated_heating_cooling_integrates_capacity[45.0] _____
+
+target = 45.0
+
+    @pytest.mark.parametrize('target',[10.,20.,45.,70.,80.])
+    def test_manufactured_isolated_heating_cooling_integrates_capacity(target):
+>       m=build(transport=False);th=m.th;N=th.Ntot
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+____ test_manufactured_isolated_heating_cooling_integrates_capacity[70.0] _____
+
+target = 70.0
+
+    @pytest.mark.parametrize('target',[10.,20.,45.,70.,80.])
+    def test_manufactured_isolated_heating_cooling_integrates_capacity(target):
+>       m=build(transport=False);th=m.th;N=th.Ntot
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+____ test_manufactured_isolated_heating_cooling_integrates_capacity[80.0] _____
+
+target = 80.0
+
+    @pytest.mark.parametrize('target',[10.,20.,45.,70.,80.])
+    def test_manufactured_isolated_heating_cooling_integrates_capacity(target):
+>       m=build(transport=False);th=m.th;N=th.Ntot
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+_________ test_constant_capacity_limit_matches_old_formulation[False] _________
+
+transport = False
+
+    @pytest.mark.parametrize('transport',[False,True])
+    def test_constant_capacity_limit_matches_old_formulation(transport):
+>       old=build('fixed_reference',constant=True,transport=transport)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:43: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 800.0, 'solid_specific_heat_70C_J_per_kgK': 800.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 800.0, 'solid_specific_heat_70C_J_per_kgK': 800.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 800.0,
+E                'solid_specific_heat_70C_J_per_kgK': 800.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+_________ test_constant_capacity_limit_matches_old_formulation[True] __________
+
+transport = True
+
+    @pytest.mark.parametrize('transport',[False,True])
+    def test_constant_capacity_limit_matches_old_formulation(transport):
+>       old=build('fixed_reference',constant=True,transport=transport)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:43: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 800.0, 'solid_specific_heat_70C_J_per_kgK': 800.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 800.0, 'solid_specific_heat_70C_J_per_kgK': 800.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 800.0,
+E                'solid_specific_heat_70C_J_per_kgK': 800.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+_ test_closed_coupled_variable_capacity_conserves_phase_mass_and_enthalpy[None] _
+
+angular = None
+
+    @pytest.mark.parametrize('angular',[None,8])
+    def test_closed_coupled_variable_capacity_conserves_phase_mass_and_enthalpy(angular):
+>       m=build(angular=angular)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+_ test_closed_coupled_variable_capacity_conserves_phase_mass_and_enthalpy[8] __
+
+angular = 8
+
+    @pytest.mark.parametrize('angular',[None,8])
+    def test_closed_coupled_variable_capacity_conserves_phase_mass_and_enthalpy(angular):
+>       m=build(angular=angular)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+_______________ test_resume_and_incompatible_storage_rejection ________________
+
+tmp_path = WindowsPath('C:/Users/jtani/AppData/Local/Temp/pytest-of-jtani/pytest-167/test_resume_and_incompatible_s0')
+
+    def test_resume_and_incompatible_storage_rejection(tmp_path):
+>       a=build();a.step(300.,.01);path=tmp_path/'state.npz';saved=save_checkpoint(a,path)
+          ^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+_____ test_temperature_dependent_capacity_is_derivative_of_stored_energy ______
+
+    def test_temperature_dependent_capacity_is_derivative_of_stored_energy():
+>       m=build();T=m.th.T.copy();T[:m.g.N]=45.;eps=1e-3
+          ^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:71: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+_____________ test_rejected_variable_storage_step_restores_state ______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001C7A291D5B0>
+
+    def test_rejected_variable_storage_step_restores_state(monkeypatch):
+>       m=build(transport=False);old=m.snapshot();oldC=m.th.C.copy()
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+soilsens\tests\test_integrated_capacity.py:78: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+soilsens\tests\test_integrated_capacity.py:18: in build
+    m=C.CoupledModel(cfg,HMAP,{'sand':SAND},heat_storage=mode,transport=transport,balanced=False,gravity=False,
+soilsens\src\physics\coupled.py:192: in __init__
+    self.th = X2D.build_model(cfg, refine, footprint_correction=footprint_correction,angular_sectors=angular_sectors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+proposal\code\07_local_ground_model\cross_section_thermal_solver.py:343: in build_model
+    R.validate_config(cfg)
+proposal\code\07_local_ground_model\radial_thermal_solver.py:71: in validate_config
+    jsonschema.Draft202012Validator(SCHEMA).validate(cfg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Draft202012Validator(schema={'$defs': {'backfillGeometry': {'properties': {'centre_offset_m': {'$ref': '#/$defs/source...', '$schema': 'https://json...020-12/schema', 'description': 'One configur...dation error.', ...}, format_checker=None)
+args = ({'background': {'applied_at': {'depth_m': {'basis': 'derived', 'source': 'cable depth', 'unit': 'm', 'value': 0.81915..., 'cables': [{'cable_id': 'C1', 'cable_type': 'T', 'circuit': 'A', 'duct_ref': None, ...}], 'case_id': 'test2d', ...},)
+kwargs = {}
+error = <ValidationError: "{'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas">
+
+    def validate(self, *args, **kwargs):
+        for error in self.iter_errors(*args, **kwargs):
+>           raise error
+E           jsonschema.exceptions.ValidationError: {'type': 'bulk_porous', 'dry_bulk_density_kg_per_m3': 1600.0, 'solid_specific_heat_20C_J_per_kgK': 700.0, 'solid_specific_heat_70C_J_per_kgK': 900.0} is not valid under any of the given schemas
+E           
+E           Failed validating 'oneOf' in schema['properties']['materials']['additionalProperties']['properties']['heat_capacity']:
+E               {'oneOf': [{'type': 'object',
+E                           'required': ['type', 'Cv_J_per_m3K'],
+E                           'properties': {'type': {'const': 'constant_volumetric'},
+E                                          'Cv_J_per_m3K': {'$ref': '#/$defs/sourcedNumber'}}},
+E                          {'type': 'object',
+E                           'required': ['type',
+E                                        'dry_bulk_density_kg_per_m3',
+E                                        'solid_specific_heat_20C_J_per_kgK',
+E                                        'solid_specific_heat_70C_J_per_kgK'],
+E                           'properties': {'type': {'const': 'bulk_porous'},
+E                                          'dry_bulk_density_kg_per_m3': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_20C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'solid_specific_heat_70C_J_per_kgK': {'$ref': '#/$defs/sourcedNumber'},
+E                                          'note': {'type': 'string',
+E                                                   'const': 'Cv_bulk = rho_dry * '
+E                                                            'c_solid(T) + theta * '
+E                                                            'rho_w * c_w; '
+E                                                            'grain-density based '
+E                                                            "'volumetric' values are "
+E                                                            'NOT used'}}}]}
+E           
+E           On instance['materials']['soil2']['heat_capacity']:
+E               {'type': 'bulk_porous',
+E                'dry_bulk_density_kg_per_m3': 1600.0,
+E                'solid_specific_heat_20C_J_per_kgK': 700.0,
+E                'solid_specific_heat_70C_J_per_kgK': 900.0}
+
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\jsonschema\validators.py:450: ValidationError
+=========================== short test summary info ===========================
+FAILED soilsens/tests/test_integrated_capacity.py::test_manufactured_isolated_heating_cooling_integrates_capacity[10.0]
+FAILED soilsens/tests/test_integrated_capacity.py::test_manufactured_isolated_heating_cooling_integrates_capacity[20.0]
+FAILED soilsens/tests/test_integrated_capacity.py::test_manufactured_isolated_heating_cooling_integrates_capacity[45.0]
+FAILED soilsens/tests/test_integrated_capacity.py::test_manufactured_isolated_heating_cooling_integrates_capacity[70.0]
+FAILED soilsens/tests/test_integrated_capacity.py::test_manufactured_isolated_heating_cooling_integrates_capacity[80.0]
+FAILED soilsens/tests/test_integrated_capacity.py::test_constant_capacity_limit_matches_old_formulation[False]
+FAILED soilsens/tests/test_integrated_capacity.py::test_constant_capacity_limit_matches_old_formulation[True]
+FAILED soilsens/tests/test_integrated_capacity.py::test_closed_coupled_variable_capacity_conserves_phase_mass_and_enthalpy[None]
+FAILED soilsens/tests/test_integrated_capacity.py::test_closed_coupled_variable_capacity_conserves_phase_mass_and_enthalpy[8]
+FAILED soilsens/tests/test_integrated_capacity.py::test_resume_and_incompatible_storage_rejection
+FAILED soilsens/tests/test_integrated_capacity.py::test_temperature_dependent_capacity_is_derivative_of_stored_energy
+FAILED soilsens/tests/test_integrated_capacity.py::test_rejected_variable_storage_step_restores_state
+12 failed in 12.02s

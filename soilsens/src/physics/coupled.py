@@ -28,6 +28,7 @@ import cross_section_thermal_solver as X2D      # noqa: E402
 import radial_thermal_solver as R               # noqa: E402
 
 from . import angular_cable as ANG
+from . import enthalpy_storage as ES
 from . import hydro as H                        # noqa: E402
 
 FORMULATION_VERSION = "conservative_phase_enthalpy_v5_owned_materials"
@@ -161,7 +162,7 @@ class Snapshot:
 class CoupledModel:
     def __init__(self, cfg: dict, hydraulic_map: dict, hydraulic_materials: dict, *, refine=1.0, transport=True, vapour=True,
                  vapour_storage=True, thermal_liquid=False, gravity=True, far_head=None, top_flux=None, theta0=None,
-                 theta_native0=None, backfill_init="scenario", surface=None, balanced=True, k_scale=1.0, footprint_correction=True, conductivity_convention="as_measured", property_reference_C=20., thermal_liquid_gain=None, liquid_face="harmonic", angular_sectors=None):
+                 theta_native0=None, backfill_init="scenario", surface=None, balanced=True, k_scale=1.0, footprint_correction=True, conductivity_convention="as_measured", property_reference_C=20., thermal_liquid_gain=None, liquid_face="harmonic", angular_sectors=None, heat_storage="fixed_reference"):
         """hydraulic_map: config material id -> name in hydraulic_materials (HydraulicMaterial).
         surface: optional physics.surface.SurfaceWater; None keeps the top boundary CLOSED (the V4 reduced baseline)."""
         # Own mutable constitutive state: cached material factories may be shared
@@ -171,10 +172,14 @@ class CoupledModel:
             raise ValueError("Unknown conductivity measurement convention")
         if not np.isfinite(property_reference_C) or not 0.<=property_reference_C<=60.:
             raise ValueError("Property measurement reference must be between 0 and 60 C")
+        if heat_storage not in ("fixed_reference","integrated_capacity"):
+            raise ValueError("Unknown sensible heat-storage formulation")
+        self.heat_storage=heat_storage
         self.conductivity_convention=conductivity_convention
         self.property_reference_C=float(property_reference_C)
         self.physical_options={} if conductivity_convention=="as_measured" else dict(conductivity_convention=conductivity_convention,property_reference_C=self.property_reference_C)
         self.physical_options["property_lookup_version"] = PROPERTY_LOOKUP_VERSION
+        if heat_storage=="integrated_capacity":self.physical_options["heat_storage"]=ES.VERSION
         if thermal_liquid_gain is not None:self.physical_options["thermal_liquid_gain"]=float(thermal_liquid_gain)
         if liquid_face!="harmonic":self.physical_options["liquid_face"]=liquid_face
         if angular_sectors is not None:self.physical_options["cable_angular_sectors"]=int(angular_sectors)
@@ -193,6 +198,7 @@ class CoupledModel:
         kinds = np.array([[str(r).split(":")[0] for r in row] for row in self.th.region])
         self.ground = (kinds == "backfill") | (kinds == "native")
         self.kinds = kinds
+        self.ground_materials={name:self.ground & (self.th.mat==name) for name in set(self.th.mat[self.ground].tolist())}
         names = np.full((g.Ny, g.Nx), None, dtype=object)
         for i in range(g.Ny):
             for j in range(g.Nx):
@@ -249,7 +255,9 @@ class CoupledModel:
             kk, cc, bad = self.tables.evaluate(nm, th_eval)
             if bad.any():
                 raise self.tables.support_error(nm, th_eval, bad)
-            cc += H.RHO_W*H.C_W*np.maximum(theta[sel]-self.hy.phi[sel],0.)
+            if self.heat_storage=="integrated_capacity" and hasattr(th,"T"):
+                cc=np.broadcast_to(R.heat_capacity(mats[nm],theta[sel],th.T_field()[sel]),theta[sel].shape).copy()
+            else:cc += H.RHO_W*H.C_W*np.maximum(theta[sel]-self.hy.phi[sel],0.)
             if self.conductivity_convention=="conductive_reference" and mats[nm].get("conductivity",{}).get("type")=="measured_curve":
                 material=self.hmat[self.hy.mat_names[sel][0]]
                 ref=self.property_reference_C
@@ -384,8 +392,12 @@ class CoupledModel:
         hy=self.hy;T=self.th.T_field().copy();theta=hy.theta.copy()
         for _ in range(32):
             theta=hy.theta_at_mass(mass,T,theta)
-            C=self._capacity_field(theta)
-            update=np.divide(energy-hy.vapour_enthalpy(theta,T),C,out=T.copy(),where=hy.active)
+            if self.heat_storage=="integrated_capacity":
+                C=ES.capacity(self,theta,T)
+                update=T+np.divide(energy-hy.vapour_enthalpy(theta,T)-ES.density(self,theta,T),C,out=np.zeros_like(T),where=hy.active)
+            else:
+                C=self._capacity_field(theta)
+                update=np.divide(energy-hy.vapour_enthalpy(theta,T),C,out=T.copy(),where=hy.active)
             new=np.where(hy.active,update,T)
             if np.max(np.abs(new[hy.active]-T[hy.active]))<1e-10:
                 T=new
@@ -396,14 +408,16 @@ class CoupledModel:
         hy.theta=theta;hy.u=hy.psi_of_theta(theta);hy.temperature=T.copy()
         self.th.T[:self.g.N]=T.ravel()
         self._apply_props(theta)
-        error=(self.th.Cv*T+hy.vapour_enthalpy(theta,T))-energy
+        sensible=ES.density(self,theta,T) if self.heat_storage=="integrated_capacity" else self.th.Cv*T
+        error=(sensible+hy.vapour_enthalpy(theta,T))-energy
         return float(np.max(np.abs(error[hy.active])))
 
     def _step_once(self,I,dt_h=1.0):
         t_old,t_new=self.t_h,self.t_h+dt_h;dt_s=dt_h*3600.;th=self.th
         T_before=th.T.copy();C_before=th.C.copy();T_old=th.T_field().copy()
         Hv_before=self.hy.vapour_enthalpy(self.hy.theta,T_old) if self.transport else np.zeros_like(T_old)
-        E_before=float((C_before*T_before)[th.free].sum())+float((Hv_before*self.hy.V)[self.hy.active].sum())
+        sensible_before=ES.energy_and_capacity(self,T_before)[0] if self.heat_storage=="integrated_capacity" else C_before*T_before
+        E_before=float(sensible_before[th.free].sum())+float((Hv_before*self.hy.V)[self.hy.active].sum())
         water_before=self.hy.total_water_m3_per_m(T_old)
         extra=np.zeros(th.Ntot);r=None
         if self.transport:
@@ -411,14 +425,16 @@ class CoupledModel:
             self._apply_props(self.hy.theta)
             extra[:self.g.N]=r.heat_source_W_per_m.ravel()
             if self.surface is not None:self.surface.account_accepted(r.diag)
-        th.thermal_step(I,t_old,t_new,dt_s,picard=40,C_prev=C_before,S_extra=extra)
+        if self.heat_storage=="integrated_capacity":
+            ES.thermal_step(self,I,t_old,t_new,dt_s,sensible_before,extra,picard=40)
+        else:th.thermal_step(I,t_old,t_new,dt_s,picard=40,C_prev=C_before,S_extra=extra)
         # Independently account heat entering free cells through prescribed thermal boundaries.
         scales=[float(c.get("load_scale",1.)) for c in self.cfg["cables"]]
         Tc=list(th.conductor_temperatures().values())
         source,_=X2D._sources(th,[I*s for s in scales],Tc,.5*(t_old+t_new))
         boundary_rate=-th.K@th.T+X2D._bnd_rhs(th,t_new)
         expected_vector=dt_s*(source+boundary_rate+extra)
-        before_vector=C_before*T_before
+        before_vector=sensible_before.copy()
         before_vector[:self.g.N]+=(Hv_before*self.hy.V).ravel()
         if self.transport:
             Hv_transport=self.hy.vapour_enthalpy(self.hy.theta,T_old)
@@ -428,13 +444,16 @@ class CoupledModel:
         if self.transport:
             expected+=r.diag["boundary_heat_J_per_m"]+r.diag["balance_heat_J_per_m"]
             mass=self.hy.water_content(self.hy.theta,T_old)
-            energy=th.Cv*th.T_field()+self.hy.vapour_enthalpy(self.hy.theta,T_old)
+            sensible=ES.density(self,self.hy.theta,th.T_field()) if self.heat_storage=="integrated_capacity" else th.Cv*th.T_field()
+            energy=sensible+self.hy.vapour_enthalpy(self.hy.theta,T_old)
             if self.hy.vapour and self.hy.vapour_storage:
                 projection=self._equilibrate_phase(mass,energy)
             self.hy.temperature=th.T_field().copy()
         Hv_after=self.hy.vapour_enthalpy(self.hy.theta,th.T_field()) if self.transport else np.zeros_like(T_old)
-        E_after=float((th.C*th.T)[th.free].sum())+float((Hv_after*self.hy.V)[self.hy.active].sum())
-        after_vector=th.C*th.T
+        if self.heat_storage=="integrated_capacity":self._apply_props(self.hy.theta)
+        sensible_after=ES.energy_and_capacity(self,th.T)[0] if self.heat_storage=="integrated_capacity" else th.C*th.T
+        E_after=float(sensible_after[th.free].sum())+float((Hv_after*self.hy.V)[self.hy.active].sum())
+        after_vector=sensible_after.copy()
         after_vector[:self.g.N]+=(Hv_after*self.hy.V).ravel()
         residual_vector=after_vector-before_vector-expected_vector
         local_scale=np.maximum.reduce([np.abs(before_vector),np.abs(expected_vector),np.ones(th.Ntot)])

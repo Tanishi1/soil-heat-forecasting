@@ -37,3 +37,10 @@ python -X utf8 -B soilsens/scripts/consolidate_conductivity_campaign.py --campai
 ```
 
 The original source reconciliation is pre-correction evidence; do not overwrite it with a post-correction rerun. `CURRENT_IMPLEMENTED_CONFIGURATION.json` describes implemented source corrections and retained assumptions, not completion of all material validation or of the research release.
+
+
+## C029 continuation checkpoint
+
+Temperature-dependent porous enthalpy is explicitly available through the coupled solver and assessment service. Historical v2 profiles/defaults remain fixed-reference.276 full-suite tests and14 final targeted checks pass. Six complete96h+72h matched runs and an API control completed. Fine-grid Fairhope peak89.069017→89.093259C; largest tested trajectory effect0.079933C. Three fixed-reference controls exactly reproduce archived C005T20 traces. Conservation guards are unchanged. See `stage2/enthalpy_capacity/CAPACITY_RESULTS.md` for tables, figures, sources and commands.
+
+This supersedes the earlier unimplemented-storage status. Stage2 remains open: native characterization, dry-range constitutive properties and cable properties are not resolved here. The next bounded task is C016 missing-K fallback refusal. The capacity campaign is terminal, with all journals preserved. No model weights, main or UI changed.

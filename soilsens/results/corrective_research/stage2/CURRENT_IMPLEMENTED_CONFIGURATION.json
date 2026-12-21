@@ -26,7 +26,8 @@
       "backfill_init": "equilibrium",
       "native_init": "background",
       "footprint_correction": true,
-      "use_surface": false
+      "use_surface": false,
+      "heat_storage": "fixed_reference"
     },
     "sand_closed_reference_v2": {
       "backfill_material": "sand_bed",
@@ -53,7 +54,8 @@
       "backfill_init": "equilibrium",
       "native_init": "background",
       "footprint_correction": true,
-      "use_surface": false
+      "use_surface": false,
+      "heat_storage": "fixed_reference"
     },
     "sand_surface_screening_v2": {
       "backfill_material": "sand_bed",
@@ -81,7 +83,8 @@
       "native_init": "background",
       "footprint_correction": true,
       "use_surface": true,
-      "h_max_y_m": 0.02
+      "h_max_y_m": 0.02,
+      "heat_storage": "fixed_reference"
     },
     "sand_surface_reference_v2": {
       "backfill_material": "sand_bed",
@@ -109,7 +112,8 @@
       "native_init": "background",
       "footprint_correction": true,
       "use_surface": true,
-      "h_max_y_m": 0.01
+      "h_max_y_m": 0.01,
+      "heat_storage": "fixed_reference"
     }
   },
   "material_profiles": [
@@ -138,5 +142,13 @@
     "C055 source wet endpoint preservation"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "264-test numerical suite plus11 existing backend/integration checks after additive provenance fields"
+  "verification": "276 full-suite tests;14 final targeted;6 full matched runs;API control;3 exact default replays",
+  "available_verified_alternatives": {
+    "integrated_capacity": {
+      "version": "porous_integrated_cs20_70_v1",
+      "selector": "heat_storage=integrated_capacity",
+      "promotion": "Explicit study mode; historical v2 defaults preserved; broader material/integrated revalidation pending.",
+      "evidence": "enthalpy_capacity/CAPACITY_RESULTS.md"
+    }
+  }
 }

@@ -25,8 +25,9 @@ from ..physics import coupled as C, environment as E, hydro as H, installation a
 # Capture identity when importing code, not when a later case happens to run.
 # This matters for long batches while another process edits the checkout.
 from ..physics import integral_conductivity as _integral,angular_cable as _angular
+from ..physics import enthalpy_storage as _enthalpy
 _LOADED_PHYSICS_SOURCE_SHA256={Path(p).name:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in
-    (C.__file__,H.__file__,E.__file__,INS.__file__,SF.__file__,C.X2D.__file__,C.R.__file__,_integral.__file__,_angular.__file__)}
+    (C.__file__,H.__file__,E.__file__,INS.__file__,SF.__file__,C.X2D.__file__,C.R.__file__,_integral.__file__,_angular.__file__,_enthalpy.__file__)}
 _LOADED_ASSESSMENT_SOURCE_SHA256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 
 RUNS = Path(__file__).resolve().parents[2] / "results" / "coupled_runs"
@@ -104,7 +105,7 @@ def build_case(env: E.Environment, *, arrangement="single_ducted", cable_id=None
 def make_model(env, cfg, hmap, *, transport=True, vapour=True, vapour_storage=True, thermal_liquid=False, use_surface=False, backfill_init="equilibrium",
                native_proxy="sand", gravity=True, balanced=True, refine=1.0, native_init="background", e_pot_mm_h=0.0, k_scale=1.0, K_scale=1.0, footprint_correction=True,
                vapour_model="constant", clay_fraction=None, conductivity_convention="as_measured", property_reference_C=20.,
-               liquid_viscosity=False, stefan=False, thermal_liquid_gain=None, dry_endpoint_head_m=None, measured_gap_policy="error", liquid_face="harmonic", angular_sectors=None, moisture_policy="strict", initial_time_h=None):
+               liquid_viscosity=False, stefan=False, thermal_liquid_gain=None, dry_endpoint_head_m=None, measured_gap_policy="error", liquid_face="harmonic", angular_sectors=None, moisture_policy="strict", initial_time_h=None, heat_storage="fixed_reference"):
     initial_time_h=float(env.t_h[0] if initial_time_h is None else initial_time_h)
     if not np.isfinite(initial_time_h) or not env.t_h[0]<=initial_time_h<=env.t_h[-1]:
         raise ValueError("Native moisture initialization time is outside supplied environment")
@@ -138,7 +139,7 @@ def make_model(env, cfg, hmap, *, transport=True, vapour=True, vapour_storage=Tr
     sf = None
     m = C.CoupledModel(cfg, hmap, mats, refine=refine, transport=transport, vapour=vapour, vapour_storage=vapour_storage, thermal_liquid=thermal_liquid,
                        gravity=gravity, far_head=far, theta_native0=th0, backfill_init=backfill_init, balanced=balanced, k_scale=k_scale, footprint_correction=footprint_correction,
-                       conductivity_convention=conductivity_convention,property_reference_C=property_reference_C,thermal_liquid_gain=thermal_liquid_gain,liquid_face=liquid_face,angular_sectors=angular_sectors)
+                       conductivity_convention=conductivity_convention,property_reference_C=property_reference_C,thermal_liquid_gain=thermal_liquid_gain,liquid_face=liquid_face,angular_sectors=angular_sectors,heat_storage=heat_storage)
     if use_surface and transport:
         sf = SF.attach_surface(m,env.t_h,env.rain_mm_h,e_pot_mm_h=e_pot_mm_h)
     # initial native moisture clipped into the valid range, counted
@@ -165,7 +166,7 @@ def assess_coupled(station, issue, mode, model="GRU_V3", *, T_limit_C=90.0, prio
     model_kw = {k: kw.pop(k) for k in list(kw) if k in ("transport", "vapour", "vapour_storage", "thermal_liquid", "use_surface", "backfill_init", "gravity",
                                                       "balanced", "refine", "native_init", "e_pot_mm_h", "k_scale", "K_scale", "footprint_correction",
                                                       "vapour_model", "clay_fraction", "conductivity_convention", "property_reference_C",
-                                                      "liquid_viscosity", "stefan", "thermal_liquid_gain", "dry_endpoint_head_m", "measured_gap_policy", "liquid_face", "angular_sectors", "moisture_policy")}
+                                                      "liquid_viscosity", "stefan", "thermal_liquid_gain", "dry_endpoint_head_m", "measured_gap_policy", "liquid_face", "angular_sectors", "moisture_policy", "heat_storage")}
     scen = kw.pop("scenario", None)
     if kw:
         raise ValueError(f"Unsupported assessment options: {sorted(kw)}")

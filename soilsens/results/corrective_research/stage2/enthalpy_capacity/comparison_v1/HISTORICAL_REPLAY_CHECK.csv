@@ -1,0 +1,4 @@
+case,fidelity,T_conductor_max_C_max_abs_difference,theta_near_cable_mean_max_abs_difference,theta_native_mean_max_abs_difference,theta_backfill_mean_max_abs_difference
+18_AL_Fairhope_3_NE_20201126,screening,0.0,0.0,0.0,0.0
+13_ND_Northgate_5_ESE_20200522,screening,0.0,0.0,0.0,0.0
+18_AL_Fairhope_3_NE_20201126,reference,0.0,0.0,0.0,0.0

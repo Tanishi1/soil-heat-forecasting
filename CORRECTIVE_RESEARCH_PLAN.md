@@ -6,7 +6,7 @@ The governing request is preserved in `soilsens/results/corrective_research/stag
 |---|---|---|
 |0|Freeze reference, reconcile branches, inventory all 86 findings|Complete: reference frozen,233 baseline tests, pre-correction commit/tag|
 |1|Copper reference, exact thermal support, accepted-state metadata, genuine ensemble scoring|Complete:259 tests and matched thermal/current revalidation; no retraining|
-|2|Material characterization, Pierre, conductivity convention, hydraulic/thermal support|In progress: C055 endpoints verified264 tests; all nine C005 scenarios complete; C020/C021 reference comparisons recorded|
+|2|Material characterization, Pierre, conductivity convention, hydraulic/thermal support|In progress: C055 endpoints verified264 tests; all nine C005 scenarios complete; C020/C021 reference comparisons recorded; C029 implemented/verified with six full runs|
 |3|Boundary, initialization and installation physics|Pending; historical sensitivities retained|
 |4|Constitutive, numerical and guarded-search verification|Existing scope preserved; targeted extensions pending|
 |5|Darmstadt and independent experimental evidence|Historical reconstruction preserved; loam/silt unresolved|

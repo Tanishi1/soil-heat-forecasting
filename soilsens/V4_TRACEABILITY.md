@@ -316,3 +316,8 @@ Complete1224 h SF thermal-only reconstructions: conductor MAE SFV17.6094 to7.850
 Integrated72 h searches completed for reference, persistence and trained-forecast cases using the pre-angular correction options. For example, direct fixed-reference current decreases872.2723 to830.6564 A at90 C, with a complete0.25 h verification and +1 A exceedance. Persistence/trained direct limits866.6528 to826.3797 A. Ducted trained, climate-stress and pulsed-load results are saved separately. These ampacity results do not yet include angular/integral options, although those options are wired into the service and tested. The final retrospective environmental-reference pair is complete:865.1563 to825.0397 A. No experiment remains active.
 
 Current physical alternatives remain explicit, source-labelled options; no universal calibrated model or experimental validation is claimed. Remaining priorities: angular spatial/sector convergence, coupled prehistory sensitivity, material-specific profile consolidation, full angular/integral ampacity and MF IV transfer, and unresolved cohesive-soil errors. All raw failures, historical results and source versions are preserved. See correction_20261217/CHECKPOINT_CURRENT.md and the workspace archive manifest. Main is untouched.
+
+
+## Corrective Stage2 C029 checkpoint
+
+Optional integrated porous enthalpy is verified and propagated through the assessment service; historical v2 profiles explicitly retain fixed-reference storage. [Six full matched runs and C029 results](results/corrective_research/stage2/enthalpy_capacity/CAPACITY_RESULTS.md) show complete-trajectory effects below0.080C.276 full-suite tests and14 final targeted checks pass. Stage2, material transfer and final research-release revalidation remain open.

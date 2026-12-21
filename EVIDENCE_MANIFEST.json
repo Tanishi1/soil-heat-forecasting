@@ -16,7 +16,7 @@
       "verified_search_table": "soilsens/results/corrective_research/stage1/COPPER_SEARCH_VERIFIED.csv"
     },
     "2": {
-      "status": "endpoint_adopted_C005_nine_scenarios_complete_material_stage_still_open",
+      "status": "C029_verified_six_runs_material_stage_open",
       "path": "soilsens/results/corrective_research/stage2",
       "endpoint_report_sha256": "aec9b6f1215d08d6b46c1970de2704912dfe5bd65d2a888475c7ecd8b11d5a06",
       "conductivity_campaign": "soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json",
@@ -25,7 +25,13 @@
       "conductivity_report": "soilsens/results/corrective_research/stage2/conductivity_results/CONDUCTIVITY_REFERENCE_RESULTS.md",
       "thermodynamic_diagnostic": "soilsens/results/corrective_research/stage2/vapour_reference/REFERENCE_PROPERTY_RESULTS.md",
       "artifact_manifest": "soilsens/results/corrective_research/stage2/ARTIFACT_MANIFEST.json",
-      "artifact_manifest_sha256": "b04e86c03eb259d585aa1bd707c2b6b1d6754b013022e102faa2e49d7c274f40"
+      "artifact_manifest_sha256": "b04e86c03eb259d585aa1bd707c2b6b1d6754b013022e102faa2e49d7c274f40",
+      "capacity": {
+        "report": "soilsens/results/corrective_research/stage2/enthalpy_capacity/CAPACITY_RESULTS.md",
+        "report_sha256": "347d4c94ec6ea7ed469b0fcc83d278bf61dd4885b6ef35ecb6d9e88a4442fd70",
+        "campaign": "soilsens/results/corrective_research/stage2/enthalpy_capacity/full_v1/REQUESTED_CAMPAIGN.json",
+        "full_successes": 6
+      }
     }
   },
   "historical_evidence": "Preserved in original paths and reference Git index; not overwritten or silently relabelled as corrected results."

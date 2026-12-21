@@ -1,0 +1,3 @@
+case,storage,two_level_max_abs_T_C,two_level_max_abs_near_theta,scope
+18_AL_Fairhope_3_NE_20201126,fixed_reference,0.1566609390175273,0.00020490204757929453,Combined spatial/angular two-level comparison; not asymptotic convergence order or separate timestep assessment.
+18_AL_Fairhope_3_NE_20201126,integrated_capacity,0.15417776492344615,0.00020488307108680603,Combined spatial/angular two-level comparison; not asymptotic convergence order or separate timestep assessment.

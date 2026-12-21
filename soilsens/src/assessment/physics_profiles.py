@@ -5,7 +5,7 @@ import hashlib
 PROFILE_NAME='sand_study_angular_integral_v1'
 _SOURCE_SHA256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 _OPTIONS=dict(backfill_material='sand_bed',native_proxy='sand',h_fine_m=.004,
-              transport=True,balanced=False,moisture_policy="strict",vapour_model='cass_saito',clay_fraction=.01,
+              transport=True,balanced=False,heat_storage='fixed_reference',moisture_policy="strict",vapour_model='cass_saito',clay_fraction=.01,
               conductivity_convention='conductive_reference',property_reference_C=20.,
               thermal_liquid_gain=7.,dry_endpoint_head_m=-1e5,
               measured_gap_policy='interpolate_labelled',liquid_face='integral',angular_sectors=8)
