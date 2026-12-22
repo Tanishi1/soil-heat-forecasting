@@ -1,0 +1,19 @@
+{
+  "accepted": [
+    {
+      "phase": "warm_journal",
+      "t_h": 0.0,
+      "complete": true,
+      "state_sha256": "da18edb343b86dcd40aca8665c5d187e84421f63785ff20c599e34cebb96ad20"
+    },
+    {
+      "phase": "future_journal",
+      "t_h": 72.25,
+      "complete": false,
+      "state_sha256": "fe265a39aa587bf28b11562e1733bc7c79804b39b6ce4ad4eba91c1558db8305"
+    }
+  ],
+  "source_manifest_sha256": "da7a72f52dc5e4f2a57d778d1444a61482c8224c4b5909b58fe1580b6b77dbb3",
+  "status": "immutable_recovery_snapshot_not_full_horizon_evaluation",
+  "restore": "Verify ARTIFACT_MANIFEST hashes, then copy journal subtrees, REQUEST and APPLIED_CONFIG into an empty full_v1; never overwrite newer accepted journals. Run the frozen worker command from this variant-specific RUN_AND_RESUME.md or the original REFERENCE_RUN_AND_RESUME.md."
+}

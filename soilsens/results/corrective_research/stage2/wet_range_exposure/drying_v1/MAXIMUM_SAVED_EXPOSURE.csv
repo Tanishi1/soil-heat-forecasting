@@ -1,0 +1,4 @@
+variant,t_h,max_head_m,cap_distance_m,max_theta,above_retained_source_volume_fraction,beyond_negative_knot_volume_fraction,positive_pressure_volume_fraction,above_bulk_porosity_volume_fraction,at_pressure_cap_volume_fraction
+fixed600,840.0,-0.5264946242255963,20.86676209226136,0.3058437959642329,0.0,0.0,0.0,0.0,0.0
+integrated2400,840.0,-0.5265499315598922,20.86676231402225,0.3059347013956361,0.0,0.0,0.0,0.0,0.0
+integrated600,840.0,-0.5265210675324479,20.86676209226136,0.3058306285730273,0.0,0.0,0.0,0.0,0.0

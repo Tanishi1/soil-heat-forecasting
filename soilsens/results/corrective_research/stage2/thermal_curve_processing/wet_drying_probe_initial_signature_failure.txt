@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\jtani\.codex\worktrees\soilsens-physics\soil-heat-forecasting\soilsens\scripts\wet_range_drying_exposure.py", line 34, in <module>
+    actual=dict(meta['signatures'].get('physical_options',{}));actual.pop('surface',None);assert actual==expected.get('physical_options',{})
+                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

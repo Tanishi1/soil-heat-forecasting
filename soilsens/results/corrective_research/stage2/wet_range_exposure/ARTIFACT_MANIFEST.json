@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "drying_v1/executed_runner.py",
+      "bytes": 4790,
+      "sha256": "b9b1961a4581789f2dcafa1d5a7096768c4bafab0625178a2b572a6d9d487965"
+    },
+    {
+      "path": "drying_v1/MAXIMUM_SAVED_EXPOSURE.csv",
+      "bytes": 516,
+      "sha256": "8bbea9228a325083f21dc67bf12106214cc6321ef4252f22492f0e45cd612b95"
+    },
+    {
+      "path": "drying_v1/SAVED_WET_RANGE_EXPOSURE.csv",
+      "bytes": 10758,
+      "sha256": "816c4e9ae60227bb52c521884fa73c9533c1b53a7fc9887f54783b8a3ecdf69b"
+    },
+    {
+      "path": "drying_v1/VERIFIED.json",
+      "bytes": 29497,
+      "sha256": "67e7967d1b8adf9b6a0e6989c90f028fa460efef9ca3ddc3db8ab708c0560f45"
+    },
+    {
+      "path": "drying_v2/MAXIMUM_SAVED_EXPOSURE.csv",
+      "bytes": 542,
+      "sha256": "83e1223ddb431652546c1cfc555a2b5a74a04c2012092dfb062765dd851aaf2a"
+    },
+    {
+      "path": "drying_v2/SAVED_WET_RANGE_EXPOSURE.csv",
+      "bytes": 10758,
+      "sha256": "816c4e9ae60227bb52c521884fa73c9533c1b53a7fc9887f54783b8a3ecdf69b"
+    },
+    {
+      "path": "drying_v2/VERIFIED.json",
+      "bytes": 29497,
+      "sha256": "1250e91dfc18086f0e9ec12a58921752321a7a0b47e55e0b86987ed6e11b0d78"
+    },
+    {
+      "path": "engineering_v1/CONFIGURED_WET_LIMITS.csv",
+      "bytes": 1527,
+      "sha256": "b7e85fb9478bde496823ae18b5600102d2e3a038ebd58a62eccece150fc00c9e"
+    },
+    {
+      "path": "engineering_v1/EXPOSURE_SUMMARY.csv",
+      "bytes": 2455,
+      "sha256": "550837b9139dd15232d1c0512c9d03295c29fd960f968bca6a965decca22e988"
+    },
+    {
+      "path": "engineering_v1/SAVED_WET_RANGE_EXPOSURE.csv",
+      "bytes": 28413,
+      "sha256": "583f0dcfb53fc1ab15013d5fff70f5761abdb09d4f192c07dc764a611fdf09b9"
+    },
+    {
+      "path": "engineering_v1/VERIFIED.json",
+      "bytes": 39909,
+      "sha256": "af35993c575b70cf5b9b8f02637f17d51b29691eff8671fb8f1d58ca2c883c9c"
+    },
+    {
+      "path": "verified_sources/record_wet_range_checkpoint.py",
+      "bytes": 11219,
+      "sha256": "949916972c5dc5ebe8ca7d7cb71c87fe851037d506414af952d4f6b50e5d32c3"
+    },
+    {
+      "path": "verified_sources/wet_range_drying_exposure.py",
+      "bytes": 5004,
+      "sha256": "9c76c12c0d219d826f8fff4e51de9a61c836f99e3f220160a3b740c37080dc6b"
+    },
+    {
+      "path": "verified_sources/wet_range_state_exposure.py",
+      "bytes": 6896,
+      "sha256": "194d76f8fa08a149d3d6fdf8df6afb710afc41917545a8c4677ec61f7dc2f013"
+    },
+    {
+      "path": "WET_RANGE_RESULTS.md",
+      "bytes": 4850,
+      "sha256": "56b2216fa939382c2ebd58d3532145543bfeff24cf57cefb69a06b35e866402a"
+    }
+  ],
+  "file_count": 15
+}

@@ -148,7 +148,7 @@
         "protocol": "soilsens/results/corrective_research/stage2/drying_reference/REFERENCE_RUN_AND_RESUME.md",
         "snapshot": "soilsens/results/corrective_research/stage2/drying_reference/FROZEN_PROJECT_MANIFEST.json",
         "snapshot_sha256": "41ecd858859929aba68f867464bc7fd13cca653f4c95695af78e5ca6caf675d0",
-        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/checkpoint_004/CHECKPOINT.json",
+        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/checkpoint_005/CHECKPOINT.json",
         "accepted": [
           {
             "phase": "warm_journal",
@@ -158,9 +158,9 @@
           },
           {
             "phase": "future_journal",
-            "t_h": 336.25,
+            "t_h": 432.25,
             "complete": false,
-            "state_sha256": "7bc0651aff76747d8f81dd1dd697cf1792646abc82a47d48eba2af75679246cb"
+            "state_sha256": "252de519cac6c9810ce6cecc27ab08e46a82d614a40c863804a8509cbd379ae8"
           }
         ],
         "numerical_version": "raw_endpoints_exact_support_v3;historical fine control,not source-exact-v4"
@@ -169,7 +169,7 @@
         "status": "active",
         "source_manifest": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/FROZEN_PROJECT_MANIFEST.json",
         "source_manifest_sha256": "da7a72f52dc5e4f2a57d778d1444a61482c8224c4b5909b58fe1580b6b77dbb3",
-        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/checkpoint_003/CHECKPOINT.json",
+        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/checkpoint_004/CHECKPOINT.json",
         "accepted": [
           {
             "phase": "warm_journal",
@@ -179,13 +179,20 @@
           },
           {
             "phase": "future_journal",
-            "t_h": 0.25,
+            "t_h": 72.25,
             "complete": false,
-            "state_sha256": "f3533514013086305d899eb1296268187e13791d33f6015c8b42f5c2af94075b"
+            "state_sha256": "fe265a39aa587bf28b11562e1733bc7c79804b39b6ce4ad4eba91c1558db8305"
           }
         ],
         "resume": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/RUN_AND_RESUME.md",
         "warmup_complete": true
+      },
+      "wet_range_exposure": {
+        "report": "soilsens/results/corrective_research/stage2/wet_range_exposure/WET_RANGE_RESULTS.md",
+        "saved_states": 204,
+        "positive_pressure_saved_exposure": false,
+        "silt_warmup_extension_maximum_volume_fraction": 0.3635466683063468,
+        "no_new_simulations": true
       }
     }
   },

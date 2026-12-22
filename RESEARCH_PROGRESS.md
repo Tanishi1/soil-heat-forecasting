@@ -1,5 +1,13 @@
 # Corrective research progress
 
+## Wet-range exposure and advancing840h recovery
+
+Wet-range exposure is now quantified from204 accepted saved states:96 across six complete source-exact engineering controls and108 across three complete840h coarse sand controls. All saved active-cell heads remain negative;no saved state enters the positive-pressure/compressible-storage branch or touches the20m support cap. Closest saved coarse-sand cap distance is20.526495m. This bounds sampled exposure only,not unsaved transients or all parameter consequences.
+
+Silt engineering warm-up does use the assumed unsampled wet retention continuation:maximum36.3547% of active silt volume at a saved state exceeds the retained-source maximum0.3555m3/m3. Its final negative-head knot is0.3558 at about-0.01m,with bulk porosity0.356. The saved assessment states no longer occupy that continuation. Material sample/porosity consistency and initialization sensitivity therefore remain relevant;no porosity,moisture observation,constitutive law,pressure cap or guard was changed. The pressure-cap/saturated-storage assumptions have no demonstrated sampled activation here;they are retained as numerical safeguards rather than validated material properties.
+
+Both fine840h replays are ACTIVE,with complete96h thermal warm-ups. New immutable backups:original numerical control432.25h(checkpoint_005),source-exact replay72.25h(exact_lookup_v2/checkpoint_004). These are durable captured assessment times,not complete-run scores.368-test solver verification and12 complete material controls remain unchanged. All97 frozen numerical inputs match. Stage2 remains OPEN;physical source convention,site characterization,dry-range laws,material transfer and full-period numerical evaluation remain limited or pending.
+
 ## Both phases recoverable for corrected840h replay
 
 The source-exact840h replay has completed all96h of thermal-only warm-up and accepted its first.25h electrical-assessment step. Both phases are backed up with source/config/state/row hashes in drying_reference/exact_lookup_v2/checkpoint_003. Original fine control remains active with its latest pushed assessment snapshot336.25h(checkpoint_004). Both live journals may be newer. Resume only the matching frozen worker after verifying that its process has exited;do not recompute accepted warm-up or migrate states between versions. Twelve matched material controls and368 tests remain complete. Stage2 stays OPEN;full840h scoring awaits complete trajectories.

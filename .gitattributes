@@ -142,3 +142,8 @@ soilsens/results/corrective_research/stage2/thermal_curve_processing/**/*.svg -d
 soilsens/results/corrective_research/stage2/thermal_curve_processing/verification_v1/*.txt -whitespace
 soilsens/scripts/finalize_thermal_lookup_controls.py -text whitespace=cr-at-eol
 soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/execution_tree/** -whitespace
+soilsens/scripts/wet_range_state_exposure.py -text whitespace=cr-at-eol
+soilsens/scripts/wet_range_drying_exposure.py -text whitespace=cr-at-eol
+soilsens/scripts/record_wet_range_checkpoint.py -text whitespace=cr-at-eol
+soilsens/results/corrective_research/stage2/wet_range_exposure/** -text whitespace=cr-at-eol
+soilsens/results/corrective_research/stage2/thermal_curve_processing/*stdout.txt -whitespace
