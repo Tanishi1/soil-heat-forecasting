@@ -1,5 +1,9 @@
 # Corrective research progress
 
+## Both phases recoverable for corrected840h replay
+
+The source-exact840h replay has completed all96h of thermal-only warm-up and accepted its first.25h electrical-assessment step. Both phases are backed up with source/config/state/row hashes in drying_reference/exact_lookup_v2/checkpoint_003. Original fine control remains active with its latest pushed assessment snapshot336.25h(checkpoint_004). Both live journals may be newer. Resume only the matching frozen worker after verifying that its process has exited;do not recompute accepted warm-up or migrate states between versions. Twelve matched material controls and368 tests remain complete. Stage2 stays OPEN;full840h scoring awaits complete trajectories.
+
 ## Complete source-exact controls;two active840h revalidations
 
 All12 matched96h+72h electrical controls are COMPLETE:two thermal source-processing methods across sand,silt,loam under both old and source-exact lookup. The accepted source-exact numerical correction changes a complete72h conductor trajectory by at most0.00289699108C and near-cable moisture by at most2.53780317e-08m3/m3 within these controls. This is a small numerical correction,not an explanation or experimental validation of Darmstadt discrepancies.

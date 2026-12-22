@@ -11,3 +11,8 @@ python -X utf8 -B soilsens/results/corrective_research/stage2/drying_reference/e
 ```
 
 Use this same command to resume only if the worker is no longer active. The OS lock refuses duplicates. Never restore an earlier-lookup state into this source tree;its source/config/physical-option identities differ. Preserve any FAILED.json for diagnosis. This revalidation is conditional on the declared original material and initial/boundary assumptions;it cannot establish independent field accuracy or resolve loam/silt.
+
+
+## Complete warm-up recovery
+
+checkpoint_003 backs up the complete96h thermal-only warm-up plus first accepted.25h electrical step. Restore its immutable journal generations into an empty matching run directory only;never overwrite newer live journals. Both source-version signatures and all state/row/source hashes must agree. No repeated initialization or accepted warm-up computation is necessary.

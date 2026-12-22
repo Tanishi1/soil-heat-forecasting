@@ -169,16 +169,23 @@
         "status": "active",
         "source_manifest": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/FROZEN_PROJECT_MANIFEST.json",
         "source_manifest_sha256": "da7a72f52dc5e4f2a57d778d1444a61482c8224c4b5909b58fe1580b6b77dbb3",
-        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/checkpoint_002/CHECKPOINT.json",
+        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/checkpoint_003/CHECKPOINT.json",
         "accepted": [
           {
             "phase": "warm_journal",
-            "t_h": -71.75,
+            "t_h": 0.0,
+            "complete": true,
+            "state_sha256": "da18edb343b86dcd40aca8665c5d187e84421f63785ff20c599e34cebb96ad20"
+          },
+          {
+            "phase": "future_journal",
+            "t_h": 0.25,
             "complete": false,
-            "state_sha256": "35ad59d8432fa54c2e4669016406c9032d631409991299b81cf11732a123cecf"
+            "state_sha256": "f3533514013086305d899eb1296268187e13791d33f6015c8b42f5c2af94075b"
           }
         ],
-        "resume": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/RUN_AND_RESUME.md"
+        "resume": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/RUN_AND_RESUME.md",
+        "warmup_complete": true
       }
     }
   },
