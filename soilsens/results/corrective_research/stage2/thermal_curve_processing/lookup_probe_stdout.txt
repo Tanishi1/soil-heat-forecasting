@@ -1,0 +1,25 @@
+material   processing  nodes  max_abs_lambda_difference_W_mK  max_abs_relative_difference
+    sand binned_0p005   1500                        0.001413                     0.001861
+    sand binned_0p005   3000                        0.000953                     0.001255
+    sand binned_0p005   6000                        0.000308                     0.000406
+    sand   raw_unique   1500                        0.007948                     0.010683
+    sand   raw_unique   3000                        0.010530                     0.014153
+    sand   raw_unique   6000                        0.003540                     0.004758
+    silt binned_0p005   1500                        0.000636                     0.000365
+    silt binned_0p005   3000                        0.000209                     0.000138
+    silt binned_0p005   6000                        0.000174                     0.000100
+    silt   raw_unique   1500                        0.020298                     0.010966
+    silt   raw_unique   3000                        0.009896                     0.005346
+    silt   raw_unique   6000                        0.005227                     0.002676
+    loam binned_0p005   1500                        0.000184                     0.000151
+    loam binned_0p005   3000                        0.000065                     0.000044
+    loam binned_0p005   6000                        0.000050                     0.000041
+    loam   raw_unique   1500                        0.005006                     0.003589
+    loam   raw_unique   3000                        0.002369                     0.001630
+    loam   raw_unique   6000                        0.001314                     0.000942
+     fbf binned_0p005   1500                        0.000493                     0.000361
+     fbf binned_0p005   3000                        0.000177                     0.000138
+     fbf binned_0p005   6000                        0.000111                     0.000070
+     fbf   raw_unique   1500                        0.016720                     0.012112
+     fbf   raw_unique   3000                        0.008029                     0.005816
+     fbf   raw_unique   6000                        0.000742                     0.000344

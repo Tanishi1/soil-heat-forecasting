@@ -60,8 +60,8 @@ def main(a):
         if a.angular_sectors is not None:
             if a.angular_sectors<options['angular_sectors']:raise ValueError('Explicit sector override must refine the selected fidelity')
             options['angular_sectors']=a.angular_sectors
-        keys={'backfill_material','native_proxy','h_fine_m','conductor_capacity_basis','cable_layer_model'}
-        case={k:options[k] for k in keys};physics={k:v for k,v in options.items() if k not in keys};physics['native_proxy']=options['native_proxy']
+        keys={'backfill_material','native_proxy','h_fine_m','conductor_capacity_basis','cable_layer_model','thermal_curve_processing','h_max_y_m'}
+        case={k:options[k] for k in keys if k in options};physics={k:v for k,v in options.items() if k not in keys};physics['native_proxy']=options['native_proxy']
         cfg,hmap=S.build_case(env,arrangement='single_direct',prior_A=250.,future_A=750.,initial_time_h=-a.pre_h,horizon_h=a.horizon_h,**case)
         current=load_shape(cyclic) if job['load']=='cyclic' else (lambda t:750.)
         if job['load']=='cyclic':

@@ -47,7 +47,7 @@ def main(a):
         options=final_profile_options()['sand_closed_screening_v2']
         options.update(backfill_material=job['material']+'_bed',heat_storage='integrated_capacity',hydraulic_table_nodes=job['nodes'])
         if job['material']!='sand':options.update(vapour_model='constant',clay_fraction=None,thermal_liquid_gain=None)
-        keys={'backfill_material','native_proxy','h_fine_m'};case={k:options[k] for k in keys};physics={k:v for k,v in options.items() if k not in keys};physics['native_proxy']=options['native_proxy']
+        keys={'backfill_material','native_proxy','h_fine_m','conductor_capacity_basis','cable_layer_model','thermal_curve_processing','h_max_y_m'};case={k:options[k] for k in keys if k in options};physics={k:v for k,v in options.items() if k not in keys};physics['native_proxy']=options['native_proxy']
         cfg,hmap=S.build_case(env,arrangement='single_direct',prior_A=250.,future_A=750.,initial_time_h=-a.pre_h,horizon_h=a.horizon_h,**case)
         jobrequest=dict(job=job,options=options,config=cfg,manifest_sha256=sha(manifest),pre_h=a.pre_h,horizon_h=a.horizon_h,dt_h=.25)
         path=folder/'request.json'

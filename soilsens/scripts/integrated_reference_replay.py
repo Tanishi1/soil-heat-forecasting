@@ -16,7 +16,7 @@ out=ROOT/'soilsens/results/corrective_research/stage2/integrated_reference_v1';o
 source=ROOT/'soilsens/results/framework_20261217/engineering_population/18_AL_Fairhope_3_NE_20201126/observed_future.npz'
 with np.load(source) as z:env=E.Environment(z['t_h'],z['T'],z['theta'],z['rain'],'observed_future')
 options=final_profile_options()['sand_closed_reference_v2'];options.update(heat_storage='integrated_capacity',hydraulic_table_nodes=2400)
-keys={'backfill_material','native_proxy','h_fine_m'};case={k:options[k] for k in keys};physics={k:v for k,v in options.items() if k not in keys};physics['native_proxy']=options['native_proxy']
+keys={'backfill_material','native_proxy','h_fine_m','conductor_capacity_basis','cable_layer_model','thermal_curve_processing','h_max_y_m'};case={k:options[k] for k in keys if k in options};physics={k:v for k,v in options.items() if k not in keys};physics['native_proxy']=options['native_proxy']
 cfg,hmap=S.build_case(env,arrangement='single_direct',prior_A=250.,future_A=750.,initial_time_h=-96.,horizon_h=72.,**case)
 sources=dict(base_sources(),**{Path(__file__).relative_to(ROOT).as_posix():sha(__file__)})
 request=dict(options=options,config=cfg,environment_path=source.relative_to(ROOT).as_posix(),environment_sha256=sha(source),

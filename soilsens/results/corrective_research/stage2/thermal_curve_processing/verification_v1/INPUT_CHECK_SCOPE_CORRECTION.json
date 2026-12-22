@@ -1,0 +1,5 @@
+{
+  "initial_attempt": "Overbroad stage0 critical_files filter stopped at models/verified/registry.json",
+  "resolution": "Registry metadata was intentionally corrected in Stage1 from reported epoch36 to actual checkpoint epoch28. Numerical weights were not changed. Use the previously established endpoint-correction97-input immutable baseline rather than treating intentionally corrected registry metadata as frozen numerical data.",
+  "model_registry_changed_by_this_substage": false
+}

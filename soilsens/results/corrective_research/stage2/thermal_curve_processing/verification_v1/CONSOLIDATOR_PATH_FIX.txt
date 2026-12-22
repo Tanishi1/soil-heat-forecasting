@@ -1,0 +1,2 @@
+Initial consolidation was refused before output creation: a relative CLI campaign path was passed to Path.relative_to(absolute ROOT). Resolve CLI paths at entry. No simulations or scoring masks changed.
+The next verifier compared object-dtype [NaN,False,...] arrays with np.testing.assert_array_equal,which treats their matching NaN differently from floating arrays. Use pandas assert_series_equal(check_exact=True) across every column,including identical missing-value positions and dtypes. No numeric tolerance was added.

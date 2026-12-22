@@ -1,0 +1,15 @@
+{
+  "tests": 368,
+  "exact_relation_probes": 24,
+  "runner_smokes": 8,
+  "immutable_inputs": 97,
+  "complete_old_controls": 6,
+  "new_controls_at_capture": {
+    "requested": 6,
+    "successful": 3,
+    "terminal": 3
+  },
+  "fine_accepted_h": 288.25,
+  "full_source_exact840h_complete": false,
+  "interpretation": "Numerical correction adopted;physical formulation/parameters unchanged;targeted revalidation remains active."
+}

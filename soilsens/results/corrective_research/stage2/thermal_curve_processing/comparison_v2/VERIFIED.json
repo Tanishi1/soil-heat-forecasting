@@ -1,0 +1,145 @@
+{
+  "successes": 6,
+  "differences": [
+    {
+      "material": "sand",
+      "peak_binned_C": 89.03088983407847,
+      "peak_raw_C": 89.06266093674817,
+      "peak_difference_C": 0.031771102669708284,
+      "max_abs_temperature_difference_C": 0.03224577494025027,
+      "time_weighted_RMS_temperature_difference_C": 0.018148763948821353,
+      "max_abs_near_theta_difference": 8.884606588599464e-06,
+      "final_near_theta_difference": 8.884606588599464e-06,
+      "binned_drying_drop": 0.027180018028983594,
+      "raw_drying_drop": 0.027171123185627394,
+      "comparison": "Complete72h matched electrical predictions;differences are not errors against cable observations."
+    },
+    {
+      "material": "silt",
+      "peak_binned_C": 73.92648775836054,
+      "peak_raw_C": 73.92803337495171,
+      "peak_difference_C": 0.0015456165911729158,
+      "max_abs_temperature_difference_C": 0.0032500526787515582,
+      "time_weighted_RMS_temperature_difference_C": 0.001855105928717744,
+      "max_abs_near_theta_difference": 4.831484823331067e-09,
+      "final_near_theta_difference": 4.831484823331067e-09,
+      "binned_drying_drop": 0.000735441322400332,
+      "raw_drying_drop": 0.0007354363843710687,
+      "comparison": "Complete72h matched electrical predictions;differences are not errors against cable observations."
+    },
+    {
+      "material": "loam",
+      "peak_binned_C": 79.27345329535464,
+      "peak_raw_C": 79.28275598740527,
+      "peak_difference_C": 0.009302692050624728,
+      "max_abs_temperature_difference_C": 0.015314259137610975,
+      "time_weighted_RMS_temperature_difference_C": 0.012269113003847705,
+      "max_abs_near_theta_difference": 1.7279363900835065e-07,
+      "final_near_theta_difference": -1.7279363900835065e-07,
+      "binned_drying_drop": 0.0010914250763555122,
+      "raw_drying_drop": 0.0010915984550864954,
+      "comparison": "Complete72h matched electrical predictions;differences are not errors against cable observations."
+    }
+  ],
+  "historical_default_identities": [
+    {
+      "material": "sand",
+      "all_recorded_columns_exactly_equal_with_matching_missing_values": true,
+      "files": [
+        {
+          "file": "trajectory.csv",
+          "columns": 28,
+          "rows": 289,
+          "archived_sha256": "fb76a3dca8597f4bd1f0594f3ee4c4701372a8857be3035e35fe44b09822b9a7",
+          "current_sha256": "fb76a3dca8597f4bd1f0594f3ee4c4701372a8857be3035e35fe44b09822b9a7"
+        },
+        {
+          "file": "warmup.csv",
+          "columns": 27,
+          "rows": 385,
+          "archived_sha256": "55633ed75ae1497271c57e83cc9b160bd4235716e7c891d72dac67239ec7801e",
+          "current_sha256": "55633ed75ae1497271c57e83cc9b160bd4235716e7c891d72dac67239ec7801e"
+        }
+      ]
+    },
+    {
+      "material": "silt",
+      "all_recorded_columns_exactly_equal_with_matching_missing_values": true,
+      "files": [
+        {
+          "file": "trajectory.csv",
+          "columns": 28,
+          "rows": 289,
+          "archived_sha256": "a97e9119560b471bd459728df3d8b82f385719962279cb9a0c8ec825b8649a17",
+          "current_sha256": "a97e9119560b471bd459728df3d8b82f385719962279cb9a0c8ec825b8649a17"
+        },
+        {
+          "file": "warmup.csv",
+          "columns": 27,
+          "rows": 385,
+          "archived_sha256": "ecab4aae962a237c9e96c9d97c9e9ceae7c5ffa795e77a89add4dc8a83ee6373",
+          "current_sha256": "ecab4aae962a237c9e96c9d97c9e9ceae7c5ffa795e77a89add4dc8a83ee6373"
+        }
+      ]
+    },
+    {
+      "material": "loam",
+      "all_recorded_columns_exactly_equal_with_matching_missing_values": true,
+      "files": [
+        {
+          "file": "trajectory.csv",
+          "columns": 28,
+          "rows": 289,
+          "archived_sha256": "cf27e794fd9d4bd0fa47e7ba04a84e9f7a9c9dcf9f3797968eca68214bbb6632",
+          "current_sha256": "cf27e794fd9d4bd0fa47e7ba04a84e9f7a9c9dcf9f3797968eca68214bbb6632"
+        },
+        {
+          "file": "warmup.csv",
+          "columns": 27,
+          "rows": 385,
+          "archived_sha256": "13ea768dcef9ebfce43d3212c44b0ca46675738e8689e200f5b2fff1f218fa80",
+          "current_sha256": "13ea768dcef9ebfce43d3212c44b0ca46675738e8689e200f5b2fff1f218fa80"
+        }
+      ]
+    }
+  ],
+  "max_water_relative": 6.898461200699945e-11,
+  "max_energy_relative": 5.798006469414033e-15,
+  "max_abs_energy_J_m": 2.148881321772933e-06,
+  "max_local_energy_J_m": 1.621841043686345e-07,
+  "request_sha256": "5fcce4ef965783ab6b5bfc62361e74c343fb9f6f5e5b5423d36af026c5022daa",
+  "input_result_sha256": {
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_binned_0p005/trajectory.csv": "fb76a3dca8597f4bd1f0594f3ee4c4701372a8857be3035e35fe44b09822b9a7",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_binned_0p005/warmup.csv": "55633ed75ae1497271c57e83cc9b160bd4235716e7c891d72dac67239ec7801e",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_binned_0p005/COMPLETED.json": "6875b6b8b12c9a8bf927906abfbf878305d0ebf60469b090d247e4da16d1a427",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_binned_0p005/request.json": "3831c879a120bde50daead752af971e682edf1cbd700d62cd9465ddb69f10a2d",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_binned_0p005/EFFECTIVE_MATERIALS.json": "03b4416247fa26320862d3a637af7f8ccdd8628bc7092f97a3ad4b45e262ee93",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_raw_unique/trajectory.csv": "95f4547bcb6a3b40da312a67f68d4b763c8c64990df8c31ef593b886ee514972",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_raw_unique/warmup.csv": "14c62b310223d8537e7056e36a8570bf456944bc6d8e793e83135bca3416c164",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_raw_unique/COMPLETED.json": "87620fc3b155ac3e90bd8de9defcefa0ff5b36c7d427e3d70b3e9ba5d536381c",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_raw_unique/request.json": "87f2055944574045bd747eb3c40bc44a992417675bbe5f284ec785a9851c3f1f",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_raw_unique/EFFECTIVE_MATERIALS.json": "bc6adfb4bc9d87236978f51fdf09167c2f1c6a2135e9538d6a352d82d910edcf",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_binned_0p005/trajectory.csv": "a97e9119560b471bd459728df3d8b82f385719962279cb9a0c8ec825b8649a17",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_binned_0p005/warmup.csv": "ecab4aae962a237c9e96c9d97c9e9ceae7c5ffa795e77a89add4dc8a83ee6373",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_binned_0p005/COMPLETED.json": "e174883a311d60dea1a398187b9b31d12f19c25b13e44f82a842ecda1499b806",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_binned_0p005/request.json": "a44eab0f6944442ee9758a180762d940b635804d9c52391aef31320ada2eab49",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_binned_0p005/EFFECTIVE_MATERIALS.json": "d6b580df10fa8b34d360c23bd1188ea50deac17ef5f9267c6bdbcc8d2d110911",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_raw_unique/trajectory.csv": "477a217e126bb3b2e5da1623689a65f418bb709895d7a54a9cb887380b6a03e5",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_raw_unique/warmup.csv": "4e2acaddd472720c48bec8afed60ad8b66c631531818e8dc00237ff8e4a3582c",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_raw_unique/COMPLETED.json": "e4703fa996213d5977523b1bb95715bfe4d35f0300f60873d791c2349a4db460",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_raw_unique/request.json": "b3e08606c45fb50a48b561204ef3185e0a482db136558ddcd7db05f4fbb25bf9",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_raw_unique/EFFECTIVE_MATERIALS.json": "abdc4b4124decc3caa7907dba8c90bb260d826216d608b6e6d77c6a019f77a64",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_binned_0p005/trajectory.csv": "cf27e794fd9d4bd0fa47e7ba04a84e9f7a9c9dcf9f3797968eca68214bbb6632",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_binned_0p005/warmup.csv": "13ea768dcef9ebfce43d3212c44b0ca46675738e8689e200f5b2fff1f218fa80",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_binned_0p005/COMPLETED.json": "6d4f6786ab18b0438b865561e5cc844bbb4e9484ac5802222899c5397447642b",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_binned_0p005/request.json": "8d1e81fed4a447ee82208189fb8c0d1e8ce8c1f46aabab8a29ab552cf07195ef",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_binned_0p005/EFFECTIVE_MATERIALS.json": "107b142e7e2f8eba5d89dd5c5cdb7f03ec84b73e6349474d30bed9a9758fb29a",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_raw_unique/trajectory.csv": "29f6e5eb9453fe068afd7c9b260405947f43817bd678e7f69f057f62e69ebe8c",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_raw_unique/warmup.csv": "41c53cd5061becd9a72f79a0da955c7f8349bbae1a7345ea87c488a6cf0505b4",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_raw_unique/COMPLETED.json": "f9784c8cd9f9e63380cdd992567919606094d83de8f7c936a91d5fa26b75fc4e",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_raw_unique/request.json": "893a2b0fa44786fd37a365bb427c29645d220462e37223fa0c0f75b814b9e390",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_raw_unique/EFFECTIVE_MATERIALS.json": "b250027207ea799fb41d39ece6f49681f24cb4f60fe482fc5fd8d82968eb4b5d"
+  },
+  "consolidator_sha256": "aeffc509582fbe7086ac4fb6c19272807bad68fcf5d6598ba4a4f91c5e4a1f14",
+  "interpretation": "No calibration or default promotion. Material-specific closures are held fixed within pairs. Source uncertainty and severe840h drying are not resolved by a72h hypothetical installation. No new observed ampacity specimens or matched-rating sample count."
+}

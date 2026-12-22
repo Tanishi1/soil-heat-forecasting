@@ -1,0 +1,53 @@
+{
+  "accepted": [
+    {
+      "job": "sand_binned_0p005",
+      "key": "candidate_6567f7a5a968668ed0e4a2d6",
+      "t_h": 72.0,
+      "complete": true
+    },
+    {
+      "job": "sand_binned_0p005",
+      "key": "warm_0x1.0000000000000p-2",
+      "t_h": 0.0,
+      "complete": true
+    },
+    {
+      "job": "sand_raw_unique",
+      "key": "candidate_6567f7a5a968668ed0e4a2d6",
+      "t_h": 72.0,
+      "complete": true
+    },
+    {
+      "job": "sand_raw_unique",
+      "key": "warm_0x1.0000000000000p-2",
+      "t_h": 0.0,
+      "complete": true
+    },
+    {
+      "job": "silt_binned_0p005",
+      "key": "candidate_6567f7a5a968668ed0e4a2d6",
+      "t_h": 72.0,
+      "complete": true
+    },
+    {
+      "job": "silt_binned_0p005",
+      "key": "warm_0x1.0000000000000p-2",
+      "t_h": 0.0,
+      "complete": true
+    },
+    {
+      "job": "silt_raw_unique",
+      "key": "candidate_6567f7a5a968668ed0e4a2d6",
+      "t_h": 24.25,
+      "complete": false
+    },
+    {
+      "job": "silt_raw_unique",
+      "key": "warm_0x1.0000000000000p-2",
+      "t_h": 0.0,
+      "complete": true
+    }
+  ],
+  "restore": "Restore active_run_resume plus ACTIVE_REQUESTED_CAMPAIGN as REQUESTED_CAMPAIGN into an empty matching full_v3_exact. Never replace newer local journals. The recorded sources and configuration must match;no cross-version state migration."
+}

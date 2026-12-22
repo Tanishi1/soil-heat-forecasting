@@ -34,7 +34,7 @@ from . import hydro as H                        # noqa: E402
 FORMULATION_VERSION = "conservative_phase_enthalpy_v5_owned_materials"
 TRANSACTION_CONTRACT_VERSION = "all_exits_restore_v2"
 NUMERICAL_EXECUTION_VERSION = "bounded_nested_newton_source_endpoints_v3"
-PROPERTY_LOOKUP_VERSION = "raw_endpoints_exact_support_v3"
+PROPERTY_LOOKUP_VERSION = "measured_source_relation_exact_v4"
 T_CAP_REF = X2D.T_CAP_REF
 COUPLED_SCOPE = ("reduced coupled heat-liquid-vapour model on the 2D cross-section; first-order sequential coupling; surface is closed "
                  "unless a surface model is enabled; no shrinkage or moisture-dependent contact resistance; native-soil hydraulic "
@@ -65,12 +65,13 @@ class DryRangeUnsupported(RuntimeError):
 
 
 class PropertyTables:
-    """Fast interior interpolation with exact support and raw boundary fallback.
+    """Source-exact measured conductivity with independent support guards.
 
-    ``ok`` describes the conservative fast-interpolation stencil, not physical
-    support. Endpoint and gap-edge queries outside that stencil are evaluated
-    against the configured raw relation; no wet extrapolation or gap fill is
-    introduced. Previously accepted interior interpolation is unchanged.
+    Measured piecewise-linear conductivity is evaluated at its declared knots,
+    so the auxiliary table cannot alias narrow intervals or smooth raw data a
+    second time. The table remains for capacity and nonlinear Johansen lookup.
+    ``ok`` is a numerical stencil, not physical support; endpoint/gap refusals
+    and exact boundary fallbacks remain independent of that stencil.
     """
 
     def __init__(self, materials: dict, phi_max=0.6, n=1500):
@@ -126,6 +127,12 @@ class PropertyTables:
         i = np.clip(np.searchsorted(self.th, theta), 1, len(self.th)-1)
         fast = self.ok[name][i] & self.ok[name][i-1] & (theta >= self.th[0]) & (theta <= self.th[-1])
         k = np.asarray(np.interp(theta, self.th, self.k[name]))
+        closure = self.materials[name]["conductivity"]
+        if closure["type"] == "measured_curve":
+            curve = R.measured_curve(closure["dataset_material_id"], closure.get("processing", "binned_0p005"))
+            k = np.asarray(np.interp(theta, *curve))
+        # Numeric endpoint values outside support are still rejected by reason;
+        # only an explicitly configured dry extension can accept a dry value.
         capacity = np.asarray(np.interp(theta, self.th, self.C[name]))
         fallback = (reason == "") & ~fast
         # Only the thin unsupported table-stencil fringe needs scalar raw calls.

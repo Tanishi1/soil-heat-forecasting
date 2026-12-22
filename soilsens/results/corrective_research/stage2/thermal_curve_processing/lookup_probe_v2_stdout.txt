@@ -1,0 +1,25 @@
+material   processing  nodes  max_abs_lambda_difference_W_mK  max_abs_relative_difference
+    sand binned_0p005   1500                             0.0                          0.0
+    sand binned_0p005   3000                             0.0                          0.0
+    sand binned_0p005   6000                             0.0                          0.0
+    sand   raw_unique   1500                             0.0                          0.0
+    sand   raw_unique   3000                             0.0                          0.0
+    sand   raw_unique   6000                             0.0                          0.0
+    silt binned_0p005   1500                             0.0                          0.0
+    silt binned_0p005   3000                             0.0                          0.0
+    silt binned_0p005   6000                             0.0                          0.0
+    silt   raw_unique   1500                             0.0                          0.0
+    silt   raw_unique   3000                             0.0                          0.0
+    silt   raw_unique   6000                             0.0                          0.0
+    loam binned_0p005   1500                             0.0                          0.0
+    loam binned_0p005   3000                             0.0                          0.0
+    loam binned_0p005   6000                             0.0                          0.0
+    loam   raw_unique   1500                             0.0                          0.0
+    loam   raw_unique   3000                             0.0                          0.0
+    loam   raw_unique   6000                             0.0                          0.0
+     fbf binned_0p005   1500                             0.0                          0.0
+     fbf binned_0p005   3000                             0.0                          0.0
+     fbf binned_0p005   6000                             0.0                          0.0
+     fbf   raw_unique   1500                             0.0                          0.0
+     fbf   raw_unique   3000                             0.0                          0.0
+     fbf   raw_unique   6000                             0.0                          0.0

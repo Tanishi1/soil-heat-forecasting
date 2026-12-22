@@ -132,3 +132,11 @@ soilsens/scripts/thermal_processing_campaign.py -text whitespace=cr-at-eol
 soilsens/tests/test_thermal_curve_processing.py -text whitespace=cr-at-eol
 proposal/code/07_local_ground_model/installation_schema.json -text whitespace=cr-at-eol
 soilsens/scripts/record_thermal_processing_checkpoint.py -text whitespace=cr-at-eol
+soilsens/scripts/consolidate_thermal_processing.py -text whitespace=cr-at-eol
+soilsens/scripts/thermal_property_lookup_probe.py -text whitespace=cr-at-eol
+soilsens/scripts/freeze_exact_darmstadt_reference.py -text whitespace=cr-at-eol
+soilsens/scripts/record_exact_lookup_checkpoint.py -text whitespace=cr-at-eol
+soilsens/tests/test_campaign_profile_contracts.py -text whitespace=cr-at-eol
+soilsens/tests/test_exact_measured_lookup.py -text whitespace=cr-at-eol
+soilsens/results/corrective_research/stage2/thermal_curve_processing/**/*.svg -diff -whitespace
+soilsens/results/corrective_research/stage2/thermal_curve_processing/verification_v1/*.txt -whitespace

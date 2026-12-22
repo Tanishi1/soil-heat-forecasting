@@ -1,0 +1,44 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+_ test_all_profile_options_route_to_supported_builder_or_model_arguments[capacity_campaign.py] _
+soilsens\tests\test_campaign_profile_contracts.py:27: in test_all_profile_options_route_to_supported_builder_or_model_arguments
+    inspect.signature(S.make_model).bind(object(),object(),object(),**physics)
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\inspect.py:3280: in bind
+    return self._bind(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\inspect.py:3269: in _bind
+    raise TypeError(
+E   TypeError: got an unexpected keyword argument 'conductor_capacity_basis'
+_ test_all_profile_options_route_to_supported_builder_or_model_arguments[table_resolution_campaign.py] _
+soilsens\tests\test_campaign_profile_contracts.py:27: in test_all_profile_options_route_to_supported_builder_or_model_arguments
+    inspect.signature(S.make_model).bind(object(),object(),object(),**physics)
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\inspect.py:3280: in bind
+    return self._bind(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\inspect.py:3269: in _bind
+    raise TypeError(
+E   TypeError: got an unexpected keyword argument 'conductor_capacity_basis'
+_ test_all_profile_options_route_to_supported_builder_or_model_arguments[cable_inventory_campaign.py] _
+soilsens\tests\test_campaign_profile_contracts.py:27: in test_all_profile_options_route_to_supported_builder_or_model_arguments
+    inspect.signature(S.make_model).bind(object(),object(),object(),**physics)
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\inspect.py:3280: in bind
+    return self._bind(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\inspect.py:3269: in _bind
+    raise TypeError(
+E   TypeError: got an unexpected keyword argument 'thermal_curve_processing'
+_ test_all_profile_options_route_to_supported_builder_or_model_arguments[integrated_reference_replay.py] _
+soilsens\tests\test_campaign_profile_contracts.py:27: in test_all_profile_options_route_to_supported_builder_or_model_arguments
+    inspect.signature(S.make_model).bind(object(),object(),object(),**physics)
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\inspect.py:3280: in bind
+    return self._bind(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\inspect.py:3269: in _bind
+    raise TypeError(
+E   TypeError: got an unexpected keyword argument 'conductor_capacity_basis'
+=========================== short test summary info ===========================
+FAILED soilsens/tests/test_campaign_profile_contracts.py::test_all_profile_options_route_to_supported_builder_or_model_arguments[capacity_campaign.py]
+FAILED soilsens/tests/test_campaign_profile_contracts.py::test_all_profile_options_route_to_supported_builder_or_model_arguments[table_resolution_campaign.py]
+FAILED soilsens/tests/test_campaign_profile_contracts.py::test_all_profile_options_route_to_supported_builder_or_model_arguments[cable_inventory_campaign.py]
+FAILED soilsens/tests/test_campaign_profile_contracts.py::test_all_profile_options_route_to_supported_builder_or_model_arguments[integrated_reference_replay.py]
+4 failed in 9.36s

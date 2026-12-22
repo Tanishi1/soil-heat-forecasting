@@ -1,0 +1,260 @@
+FFFFFFFFFFFFFFFF                                                         [100%]
+================================== FAILURES ===================================
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-binned_0p005-DARM_SAND] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 124 / 135 (91.9%)
+E   Max absolute difference among violations: 0.08410126
+E   Max relative difference among violations: 0.12637305
+E    ACTUAL: array([0.495   , 0.58025 , 0.749601, 0.793793, 0.837984, 0.882175,
+E          0.934183, 0.994734, 1.055285, 1.115837, 1.176388, 1.236939,
+E          1.297491, 1.329563, 1.355242, 1.380922, 1.406601, 1.43228 ,...
+E    DESIRED: array([0.495  , 0.58025, 0.6655 , 0.7125 , 0.7595 , 0.85525, 0.951  ,
+E          1.03025, 1.1095 , 1.16825, 1.227  , 1.265  , 1.303  , 1.3335 ,
+E          1.364  , 1.39425, 1.4245 , 1.445  , 1.4655 , 1.48225, 1.499  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-binned_0p005-DARM_SILT] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 95 / 109 (87.2%)
+E   Max absolute difference among violations: 0.02953715
+E   Max relative difference among violations: 0.01695102
+E    ACTUAL: array([0.674   , 1.093   , 1.500741, 1.515405, 1.521959, 1.528513,
+E          1.535067, 1.541621, 1.548175, 1.554729, 1.561125, 1.567369,
+E          1.573613, 1.579857, 1.586101, 1.592344, 1.598588, 1.606841,...
+E    DESIRED: array([0.674  , 1.093  , 1.512  , 1.51475, 1.5175 , 1.52875, 1.54   ,
+E          1.5445 , 1.549  , 1.555  , 1.561  , 1.5695 , 1.578  , 1.587  ,
+E          1.596  , 1.5975 , 1.599  , 1.6025 , 1.606  , 1.625  , 1.644  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-binned_0p005-DARM_LOAM] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 69 / 79 (87.3%)
+E   Max absolute difference among violations: 0.009107
+E   Max relative difference among violations: 0.00750164
+E    ACTUAL: array([0.428   , 0.821   , 1.204893, 1.214079, 1.222129, 1.229162,
+E          1.236195, 1.243229, 1.250262, 1.257296, 1.264329, 1.271678,
+E          1.279077, 1.286475, 1.293873, 1.301271, 1.30867 , 1.316132,...
+E    DESIRED: array([0.428  , 0.821  , 1.214  , 1.217  , 1.22   , 1.22625, 1.2325 ,
+E          1.24025, 1.248  , 1.256  , 1.264  , 1.2735 , 1.283  , 1.2885 ,
+E          1.294  , 1.3005 , 1.307  , 1.3165 , 1.326  , 1.3325 , 1.339  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-binned_0p005-DARM_FBF] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 107 / 119 (89.9%)
+E   Max absolute difference among violations: 0.01381372
+E   Max relative difference among violations: 0.00968296
+E    ACTUAL: array([0.385   , 0.8335  , 1.276414, 1.290462, 1.30451 , 1.318558,
+E          1.332606, 1.346654, 1.358935, 1.369525, 1.380115, 1.390704,
+E          1.401294, 1.411884, 1.422474, 1.433236, 1.444028, 1.45482 ,...
+E    DESIRED: array([0.385  , 0.8335 , 1.282  , 1.287  , 1.292  , 1.3075 , 1.323  ,
+E          1.3435 , 1.364  , 1.37   , 1.376  , 1.384  , 1.392  , 1.407  ,
+E          1.422  , 1.43575, 1.4495 , 1.45475, 1.46   , 1.4725 , 1.485  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-raw_unique-DARM_SAND] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 701 / 721 (97.2%)
+E   Max absolute difference among violations: 0.09793741
+E   Max relative difference among violations: 0.1454378
+E    ACTUAL: array([0.495   , 0.57    , 0.728775, 0.729706, 0.730637, 0.731568,
+E          0.732498, 0.733429, 0.73436 , 0.735291, 0.736222, 0.737153,
+E          0.738084, 0.739015, 0.739946, 0.740877, 0.741807, 0.742738,...
+E    DESIRED: array([0.495  , 0.57   , 0.645  , 0.6455 , 0.646  , 0.647  , 0.648  ,
+E          0.6485 , 0.649  , 0.649  , 0.649  , 0.65025, 0.6515 , 0.65225,
+E          0.653  , 0.65325, 0.6535 , 0.65475, 0.656  , 0.6565 , 0.657  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-raw_unique-DARM_SILT] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 544 / 573 (94.9%)
+E   Max absolute difference among violations: 0.11999833
+E   Max relative difference among violations: 0.06722596
+E    ACTUAL: array([0.674   , 1.093   , 1.510738, 1.513948, 1.515296, 1.516701,
+E          1.518105, 1.51937 , 1.520634, 1.521898, 1.523162, 1.524426,
+E          1.525691, 1.526955, 1.528219, 1.529624, 1.531029, 1.532293,...
+E    DESIRED: array([0.674  , 1.093  , 1.512  , 1.514  , 1.516  , 1.5165 , 1.517  ,
+E          1.517  , 1.517  , 1.5045 , 1.492  , 1.5075 , 1.523  , 1.5275 ,
+E          1.532  , 1.53   , 1.528  , 1.53025, 1.5325 , 1.53625, 1.54   ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-raw_unique-DARM_LOAM] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 555 / 617 (90%)
+E   Max absolute difference among violations: 0.0187578
+E   Max relative difference among violations: 0.01290082
+E    ACTUAL: array([0.428   , 0.821   , 1.210791, 1.212641, 1.214491, 1.21634 ,
+E          1.21771 , 1.219045, 1.220379, 1.221714, 1.223049, 1.224383,
+E          1.225718, 1.227053, 1.228387, 1.229574, 1.23076 , 1.232095,...
+E    DESIRED: array([0.428  , 0.821  , 1.214  , 1.2155 , 1.217  , 1.2165 , 1.216  ,
+E          1.218  , 1.22   , 1.2215 , 1.223  , 1.2235 , 1.224  , 1.22475,
+E          1.2255 , 1.22825, 1.231  , 1.231  , 1.231  , 1.2325 , 1.234  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-raw_unique-DARM_FBF] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 826 / 883 (93.5%)
+E   Max absolute difference among violations: 0.06227919
+E   Max relative difference among violations: 0.0451135
+E    ACTUAL: array([0.385   , 0.3945  , 0.404   , 0.8455  , 1.27962 , 1.281236,
+E          1.282852, 1.284468, 1.286084, 1.287699, 1.289315, 1.290931,
+E          1.292547, 1.294163, 1.295779, 1.297664, 1.299549, 1.301165,...
+E    DESIRED: array([0.385  , 0.3945 , 0.404  , 0.8455 , 1.287  , 1.28475, 1.2825 ,
+E          1.28075, 1.279  , 1.281  , 1.283  , 1.28375, 1.2845 , 1.28625,
+E          1.288  , 1.2895 , 1.291  , 1.2925 , 1.294  , 1.296  , 1.298  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-binned_0p005-DARM_SAND] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 75 / 135 (55.6%)
+E   Max absolute difference among violations: 0.00141311
+E   Max relative difference among violations: 0.00186057
+E    ACTUAL: array([0.495   , 0.58025 , 0.666412, 0.7125  , 0.760913, 0.85525 ,
+E          0.950487, 1.03025 , 1.108913, 1.16825 , 1.226348, 1.265   ,
+E          1.302788, 1.3335  , 1.363992, 1.39425 , 1.424228, 1.445   ,...
+E    DESIRED: array([0.495  , 0.58025, 0.6655 , 0.7125 , 0.7595 , 0.85525, 0.951  ,
+E          1.03025, 1.1095 , 1.16825, 1.227  , 1.265  , 1.303  , 1.3335 ,
+E          1.364  , 1.39425, 1.4245 , 1.445  , 1.4655 , 1.48225, 1.499  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-binned_0p005-DARM_SILT] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 61 / 109 (56%)
+E   Max absolute difference among violations: 0.00063556
+E   Max relative difference among violations: 0.00036474
+E    ACTUAL: array([0.674   , 1.093   , 1.51148 , 1.51475 , 1.517718, 1.52875 ,
+E          1.539772, 1.5445  , 1.549038, 1.555   , 1.561085, 1.5695  ,
+E          1.578012, 1.587   , 1.595743, 1.5975  , 1.599049, 1.6025  ,...
+E    DESIRED: array([0.674  , 1.093  , 1.512  , 1.51475, 1.5175 , 1.52875, 1.54   ,
+E          1.5445 , 1.549  , 1.555  , 1.561  , 1.5695 , 1.578  , 1.587  ,
+E          1.596  , 1.5975 , 1.599  , 1.6025 , 1.606  , 1.625  , 1.644  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-binned_0p005-DARM_LOAM] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 43 / 79 (54.4%)
+E   Max absolute difference among violations: 0.00018353
+E   Max relative difference among violations: 0.00015118
+E    ACTUAL: array([0.428   , 0.821   , 1.213816, 1.217   , 1.220114, 1.22625 ,
+E          1.232534, 1.24025 , 1.248009, 1.256   , 1.264033, 1.2735  ,
+E          1.282857, 1.2885  , 1.294022, 1.3005  , 1.307108, 1.3165  ,...
+E    DESIRED: array([0.428  , 0.821  , 1.214  , 1.217  , 1.22   , 1.22625, 1.2325 ,
+E          1.24025, 1.248  , 1.256  , 1.264  , 1.2735 , 1.283  , 1.2885 ,
+E          1.294  , 1.3005 , 1.307  , 1.3165 , 1.326  , 1.3325 , 1.339  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-binned_0p005-DARM_FBF] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 73 / 119 (61.3%)
+E   Max absolute difference among violations: 0.00049268
+E   Max relative difference among violations: 0.0003612
+E    ACTUAL: array([0.385   , 0.8335  , 1.281646, 1.287   , 1.292354, 1.3075  ,
+E          1.323126, 1.3435  , 1.363507, 1.37    , 1.37605 , 1.384   ,
+E          1.39224 , 1.407   , 1.42197 , 1.43575 , 1.449207, 1.45475 ,...
+E    DESIRED: array([0.385  , 0.8335 , 1.282  , 1.287  , 1.292  , 1.3075 , 1.323  ,
+E          1.3435 , 1.364  , 1.37   , 1.376  , 1.384  , 1.392  , 1.407  ,
+E          1.422  , 1.43575, 1.4495 , 1.45475, 1.46   , 1.4725 , 1.485  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-raw_unique-DARM_SAND] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 569 / 721 (78.9%)
+E   Max absolute difference among violations: 0.00794821
+E   Max relative difference among violations: 0.01068308
+E    ACTUAL: array([0.495   , 0.57    , 0.645264, 0.645627, 0.646014, 0.646694,
+E          0.647374, 0.648054, 0.648734, 0.649414, 0.650094, 0.650774,
+E          0.651456, 0.652151, 0.652846, 0.653541, 0.654236, 0.654931,...
+E    DESIRED: array([0.495  , 0.57   , 0.645  , 0.6455 , 0.646  , 0.647  , 0.648  ,
+E          0.6485 , 0.649  , 0.649  , 0.649  , 0.65025, 0.6515 , 0.65225,
+E          0.653  , 0.65325, 0.6535 , 0.65475, 0.656  , 0.6565 , 0.657  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-raw_unique-DARM_SILT] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 375 / 573 (65.4%)
+E   Max absolute difference among violations: 0.02029804
+E   Max relative difference among violations: 0.01096598
+E    ACTUAL: array([0.674   , 1.093   , 1.511768, 1.514   , 1.515659, 1.5165  ,
+E          1.516981, 1.517   , 1.514669, 1.5045  , 1.498159, 1.5075  ,
+E          1.521438, 1.5275  , 1.53173 , 1.53    , 1.52889 , 1.53025 ,...
+E    DESIRED: array([0.674  , 1.093  , 1.512  , 1.514  , 1.516  , 1.5165 , 1.517  ,
+E          1.517  , 1.517  , 1.5045 , 1.492  , 1.5075 , 1.523  , 1.5275 ,
+E          1.532  , 1.53   , 1.528  , 1.53025, 1.5325 , 1.53625, 1.54   ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-raw_unique-DARM_LOAM] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 455 / 617 (73.7%)
+E   Max absolute difference among violations: 0.00500609
+E   Max relative difference among violations: 0.00358859
+E    ACTUAL: array([0.428   , 0.821   , 1.213904, 1.2155  , 1.216745, 1.2165  ,
+E          1.216157, 1.218   , 1.219902, 1.2215  , 1.222783, 1.2235  ,
+E          1.224032, 1.22475 , 1.22565 , 1.22825 , 1.230801, 1.231   ,...
+E    DESIRED: array([0.428  , 0.821  , 1.214  , 1.2155 , 1.217  , 1.2165 , 1.216  ,
+E          1.218  , 1.22   , 1.2215 , 1.223  , 1.2235 , 1.224  , 1.22475,
+E          1.2255 , 1.22825, 1.231  , 1.231  , 1.231  , 1.2325 , 1.234  ,...
+_ test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-raw_unique-DARM_FBF] _
+soilsens\tests\test_exact_measured_lookup.py:19: in test_measured_relation_is_exact_at_all_knots_and_interval_midpoints
+    np.testing.assert_array_equal(actual,np.interp(theta,x,y))
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 653 / 883 (74%)
+E   Max absolute difference among violations: 0.01672039
+E   Max relative difference among violations: 0.01211184
+E    ACTUAL: array([0.385   , 0.3945  , 0.404   , 0.8455  , 1.286049, 1.28475 ,
+E          1.28264 , 1.2808  , 1.279798, 1.281   , 1.282649, 1.283764,
+E          1.284712, 1.28625 , 1.28787 , 1.2895  , 1.291014, 1.292503,...
+E    DESIRED: array([0.385  , 0.3945 , 0.404  , 0.8455 , 1.287  , 1.28475, 1.2825 ,
+E          1.28075, 1.279  , 1.281  , 1.283  , 1.28375, 1.2845 , 1.28625,
+E          1.288  , 1.2895 , 1.291  , 1.2925 , 1.294  , 1.296  , 1.298  ,...
+=========================== short test summary info ===========================
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-binned_0p005-DARM_SAND]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-binned_0p005-DARM_SILT]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-binned_0p005-DARM_LOAM]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-binned_0p005-DARM_FBF]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-raw_unique-DARM_SAND]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-raw_unique-DARM_SILT]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-raw_unique-DARM_LOAM]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[37-raw_unique-DARM_FBF]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-binned_0p005-DARM_SAND]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-binned_0p005-DARM_SILT]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-binned_0p005-DARM_LOAM]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-binned_0p005-DARM_FBF]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-raw_unique-DARM_SAND]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-raw_unique-DARM_SILT]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-raw_unique-DARM_LOAM]
+FAILED soilsens/tests/test_exact_measured_lookup.py::test_measured_relation_is_exact_at_all_knots_and_interval_midpoints[1500-raw_unique-DARM_FBF]
+16 failed in 3.39s

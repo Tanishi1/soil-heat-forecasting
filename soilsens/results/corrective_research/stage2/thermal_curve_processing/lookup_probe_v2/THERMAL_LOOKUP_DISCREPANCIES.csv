@@ -1,0 +1,25 @@
+material,processing,nodes,theta_lower,theta_upper,max_abs_lambda_difference_W_mK,max_abs_relative_difference,theta_at_max_relative_difference,uniform_theta_RMS_difference_W_mK,exact_union_knots,scope
+sand,binned_0p005,1500,0.0005,0.3525,0.0,0.0,0.0005,0.0,948,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+sand,binned_0p005,3000,0.0005,0.3525,0.0,0.0,0.0005,0.0,1828,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+sand,binned_0p005,6000,0.0005,0.3525,0.0,0.0,0.0005,0.0,3590,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+sand,raw_unique,1500,0.0005,0.3525,0.0,0.0,0.0005,0.0,1241,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+sand,raw_unique,3000,0.0005,0.3525,0.0,0.0,0.0005,0.0,2121,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+sand,raw_unique,6000,0.0005,0.3525,0.0,0.0,0.0005,0.0,3883,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+silt,binned_0p005,1500,0.0004,0.356,0.0,0.0,0.0004,0.0,940,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+silt,binned_0p005,3000,0.0004,0.356,0.0,0.0,0.0004,0.0,1830,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+silt,binned_0p005,6000,0.0004,0.356,0.0,0.0,0.0004,0.0,3609,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+silt,raw_unique,1500,0.0004,0.356,0.0,0.0,0.0004,0.0,1167,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+silt,raw_unique,3000,0.0004,0.356,0.0,0.0,0.0004,0.0,2057,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+silt,raw_unique,6000,0.0004,0.356,0.0,0.0,0.0004,0.0,3836,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+loam,binned_0p005,1500,0.0004,0.364,0.0,0.0,0.0004,0.0,948,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+loam,binned_0p005,3000,0.0004,0.364,0.0,0.0,0.0004,0.0,1858,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+loam,binned_0p005,6000,0.0004,0.364,0.0,0.0,0.0004,0.0,3677,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+loam,raw_unique,1500,0.0004,0.364,0.0,0.0,0.0004,0.0,1208,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+loam,raw_unique,3000,0.0004,0.364,0.0,0.0,0.0004,0.0,2118,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+loam,raw_unique,6000,0.0004,0.364,0.0,0.0,0.0004,0.0,3937,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+fbf,binned_0p005,1500,0.0008,0.404,0.0,0.0,0.0008,0.0,1067,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+fbf,binned_0p005,3000,0.0008,0.404,0.0,0.0,0.0008,0.0,2076,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+fbf,binned_0p005,6000,0.0008,0.404,0.0,0.0,0.0008,0.0,4093,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+fbf,raw_unique,1500,0.0008,0.404,0.0,0.0,0.0008,0.0,1448,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+fbf,raw_unique,3000,0.0008,0.404,0.0,0.0,0.0008,0.0,2457,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.
+fbf,raw_unique,6000,0.0008,0.404,0.0,0.0,0.0008,0.0,4474,Exact relation-table discrepancy on source support within published bulk porosity;not a state-weighted thermal error or validation.

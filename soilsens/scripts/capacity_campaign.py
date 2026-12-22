@@ -52,8 +52,8 @@ def main(a):
         source=ROOT/job['case']['path']
         assert sha(source)==job['case']['sha256']
         with np.load(source) as z:env=E.Environment(z['t_h'],z['T'],z['theta'],z['rain'],'observed_future')
-        keys={'backfill_material','native_proxy','h_fine_m'}
-        case={k:options[k] for k in keys};physics={k:v for k,v in options.items() if k not in keys};physics['native_proxy']=options['native_proxy']
+        keys={'backfill_material','native_proxy','h_fine_m','conductor_capacity_basis','cable_layer_model','thermal_curve_processing','h_max_y_m'}
+        case={k:options[k] for k in keys if k in options};physics={k:v for k,v in options.items() if k not in keys};physics['native_proxy']=options['native_proxy']
         cfg,hmap=S.build_case(env,arrangement='single_direct',prior_A=250.,future_A=750.,initial_time_h=-a.pre_h,horizon_h=a.horizon_h,**case)
         request=dict(job=job,options=options,config=cfg,manifest_sha256=sha(path),dt_h=.25,pre_h=a.pre_h,horizon_h=a.horizon_h)
         req=folder/'request.json'

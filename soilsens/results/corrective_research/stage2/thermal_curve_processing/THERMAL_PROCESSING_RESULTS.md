@@ -1,3 +1,9 @@
+# Current continuation status
+
+The six controls described below are now complete at full_v2/comparison_v2. Their numerical lookup is historical;read EXACT_LOOKUP_RESULTS.md for the adopted source-exact correction and separate targeted revalidation.
+
+## Historical implementation checkpoint26496409
+
 # Thermal source-processing implementation and controlled evaluation
 
 The historical0.005m3/m3 median bins are a processing assumption;their width has not been established from laboratory measurement uncertainty. Removing them is therefore an explicit sensitivity alternative,not an automatically accepted physical correction. The prior pointwise probe remains in probe_v1. Both methods preserve the actual source range and the original first-dry/median-wet endpoint policy. Raw unique theta takes median exact duplicates,without imposing monotonicity or fitting cable observations. Strict unsupported-range and configured gap refusals remain;changing knot spacing also changes which intervals satisfy the declared0.02 gap rule,which is tested and reported through the actual configured relation.
