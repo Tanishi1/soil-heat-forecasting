@@ -102,9 +102,34 @@ def load_config(path_or_dict):
 _CURVE_CACHE = {}
 
 
-def measured_curve(dataset_material_id):
-    if dataset_material_id in _CURVE_CACHE:
-        return _CURVE_CACHE[dataset_material_id]
+THERMAL_CURVE_PROCESSING = ("binned_0p005", "raw_unique")
+
+
+def configure_thermal_curves(cfg, processing="binned_0p005"):
+    """Apply a declared source-processing alternative; preserve historical config by default.
+
+    Raw unique theta uses median duplicate observations, with the existing first
+    dry-point and median wet-point conventions. Neither method extends support.
+    This is a data-processing sensitivity, not a fitted physical formulation.
+    """
+    if processing not in THERMAL_CURVE_PROCESSING:
+        raise ConfigError(f"Unknown thermal curve processing: {processing!r}")
+    for material in cfg["materials"].values():
+        closure = material.get("conductivity", {})
+        if closure.get("type") == "measured_curve":
+            if processing == "binned_0p005":
+                closure.pop("processing", None)
+            else:
+                closure["processing"] = processing
+    return cfg
+
+
+def measured_curve(dataset_material_id, processing="binned_0p005"):
+    if processing not in THERMAL_CURVE_PROCESSING:
+        raise ConfigError(f"Unknown thermal curve processing: {processing!r}")
+    key = dataset_material_id if processing == "binned_0p005" else (dataset_material_id, processing)
+    if key in _CURVE_CACHE:
+        return _CURVE_CACHE[key]
     C = pd.read_csv(PKG / "03_Installation_and_Materials" / "Material_Curves.csv", low_memory=False)
     c = C[(C.material_id == dataset_material_id) & (C.curve_type == "thermal_conductivity_dryout")]
     if len(c) == 0:
@@ -114,7 +139,8 @@ def measured_curve(dataset_material_id):
     y = c.y_value.values
     if not (x.min() >= 0 and x.max() < 0.7):
         raise ConfigError("moisture fraction out of range after % -> m3/m3")
-    g = pd.DataFrame({"x": np.round(x * 200) / 200, "y": y}).groupby("x").y.median()
+    group_x = np.round(x * 200) / 200 if processing == "binned_0p005" else x
+    g = pd.DataFrame({"x": group_x, "y": y}).groupby("x").y.median()
     dry_x, dry_y = float(x.min()), float(y[np.argmin(x)])
     wet_x = float(x.max())
     # Binning regularizes interior observations; it must neither discard the
@@ -124,7 +150,7 @@ def measured_curve(dataset_material_id):
     interior = (g.index.values > dry_x) & (g.index.values < wet_x)
     xs = np.r_[dry_x, g.index.values[interior], wet_x]
     ys = np.r_[dry_y, g.values[interior], wet_y]
-    _CURVE_CACHE[dataset_material_id] = (xs, ys)
+    _CURVE_CACHE[key] = (xs, ys)
     return xs, ys
 
 
@@ -157,7 +183,7 @@ def conductivity(mat, theta=None):
     if theta is None:
         raise ConfigError("moisture-dependent material needs a local theta (scenario or measured)")
     if c["type"] == "measured_curve":
-        curve = measured_curve(c["dataset_material_id"])
+        curve = measured_curve(c["dataset_material_id"], c.get("processing", "binned_0p005"))
         xs, ys = curve
         extension=c.get("dry_extension")
         if extension not in (None,"constant_to_zero"):

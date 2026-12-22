@@ -872,6 +872,9 @@
                 "curve_type": {
                   "const": "thermal_conductivity_dryout"
                 },
+                "processing": {
+                  "enum": ["binned_0p005", "raw_unique"]
+                },
                 "gap_policy": {
                   "enum": [
                     "error",

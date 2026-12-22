@@ -1,5 +1,15 @@
 # Corrective research progress
 
+## Explicit thermal processing;348-test checkpoint
+
+348 live numerical/integration tests pass. Thermal source processing is now explicit in the radial/cross-section/coupled solver and assessment service: historical binned_0p005 remains default; raw_unique is a source-point interpolation alternative with median exact duplicates and the existing endpoint conventions. Ground-cell application, support/gap classification, schema validation, API execution and cross-method restart refusal are verified. All74 default arrays/metadata match the frozen implementation bit for bit. Six short material/processing pilots pass. Six full96h+72h electrical controls across sand,silt,loam are ACTIVE,not yet completed results. Original physical settings and conservation guards are fixed; no processing choice is selected from cable error.
+
+The first six full-control launches were refused before model construction because a copied older runner template routed new profile cable-construction keys to make_model rather than build_case. Their sources,requests and refusals are preserved in full_v1;the corrected pilot_v2 and full_v2 use new directories. This does not invalidate older completed table campaigns,whose executed sources/profile definitions remain archived. An initial new test used a nonexistent last_diag attribute;it was corrected to the actual step return contract without changing numerical code or criteria.
+
+The source-isolated fine840h run remains ACTIVE;checkpoint_002 preserves complete96h warm-up and accepted192.25h assessment. Live pointers may be newer. The three coarse840h controls remain complete atdc212ce1. Never compare the fine prefix with complete840h metrics. Follow drying_reference/REFERENCE_RUN_AND_RESUME.md to restore immutable generations and run its frozen worker,not current-tree physics.
+
+Stage2 remains OPEN. Silt/loam source pairing,Pierre incompatibility,conductivity measurement convention,prehistory and rainfall/front limitations remain. No raw-curve default promotion,forecast retraining,UI change,main merge or final research freeze.
+
 ## Active source-isolated fine reference;340-test checkpoint
 
 340 live tests pass. All three coarse840h controls remain complete atdc212ce1. A source-isolated fine reference is ACTIVE:2mm cable/10mm maximum vertical spacing/32sectors,integrated sensible enthalpy,2400 hydraulic nodes,96h thermal-only warm-up plus840h electrical reconstruction. Its pilot and real partial-warm/partial-future restarts reproduce the final physical state exactly. Copied source/data and immutable recovery generations are in stage2/drying_reference;read REFERENCE_RUN_AND_RESUME.md. Estimated2–6CPUh;one numerical worker. Do not restart it or use an incomplete prefix for full-window metrics.

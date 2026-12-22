@@ -1,0 +1,1 @@
+{"completed_h": null, "cpu_s": 0.0, "error": "TypeError(\"make_model() got an unexpected keyword argument 'conductor_capacity_basis'\")", "full_horizon_metrics": null, "status": "failed_or_refused", "wall_s": 0.0}

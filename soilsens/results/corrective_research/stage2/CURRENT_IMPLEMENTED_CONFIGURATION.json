@@ -178,5 +178,13 @@
     "PDI": "Implemented and constitutively verified;not integrated/enabled.Only corrected_results0.5 is current diagnostic evidence;see pdi_laboratory/LABORATORY_RESULTS.md"
   },
   "full_drying_controls": "drying_exposure/DRYING_EXPOSURE_RESULTS.md",
-  "fine_reference": "drying_reference/REFERENCE_RUN_AND_RESUME.md"
+  "fine_reference": "drying_reference/REFERENCE_RUN_AND_RESUME.md",
+  "thermal_curve_processing": {
+    "default": "binned_0p005",
+    "alternative": "raw_unique",
+    "status": "optional verified source-processing sensitivity;not selected by cable MAE",
+    "integration": "measured conductivity schema;installation/case builder;radial and coupled properties;assessment service;study profiles pin historical processing",
+    "full_controls": "thermal_curve_processing/full_v2",
+    "tests": 348
+  }
 }

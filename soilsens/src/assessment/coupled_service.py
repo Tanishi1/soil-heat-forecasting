@@ -70,7 +70,7 @@ def add_bedding(cfg, key):
 
 def build_case(env: E.Environment, *, arrangement="single_ducted", cable_id=None, burial_m=None, backfill_material="backfill_FBF",
                backfill_width_m=0.60, prior_A=250.0, future_A=250.0, h_fine_m=0.010, h_max_m=0.40, T_limit_C=None, native_proxy="sand",
-               x_half_m=None, depth_m=None, circuit_spacing_m=0.30, h_max_y_m=None, initial_time_h=None, horizon_h=None, conductor_capacity_basis="envelope", cable_layer_model="legacy_polymer"):
+               x_half_m=None, depth_m=None, circuit_spacing_m=0.30, h_max_y_m=None, initial_time_h=None, horizon_h=None, conductor_capacity_basis="envelope", cable_layer_model="legacy_polymer", thermal_curve_processing="binned_0p005"):
     initial_time_h=float(env.t_h[0] if initial_time_h is None else initial_time_h)
     horizon_h=float(env.t_h[-1] if horizon_h is None else horizon_h)
     if not env.t_h[0]<=initial_time_h<=0. or not 0.<horizon_h<=env.t_h[-1]:
@@ -100,6 +100,8 @@ def build_case(env: E.Environment, *, arrangement="single_ducted", cable_id=None
             hmap[k] = BED[k][4]
     if backfill_material == "native_sand":
         hmap["native_sand"] = native_proxy
+    C.R.configure_thermal_curves(cfg, thermal_curve_processing)
+    C.R.validate_config(cfg)
     return cfg, hmap
 
 
@@ -165,7 +167,7 @@ def assess_coupled(station, issue, mode, model="GRU_V3", *, T_limit_C=90.0, prio
         from .physics_profiles import resolve_physics_profile
         kw,profile_metadata=resolve_physics_profile(physics_profile,kw)
     case_kw = {k: kw.pop(k) for k in list(kw) if k in ("arrangement", "cable_id", "burial_m", "backfill_material", "backfill_width_m", "h_fine_m", "h_max_m",
-                                                      "native_proxy", "x_half_m", "depth_m", "circuit_spacing_m", "h_max_y_m", "conductor_capacity_basis", "cable_layer_model")}
+                                                      "native_proxy", "x_half_m", "depth_m", "circuit_spacing_m", "h_max_y_m", "conductor_capacity_basis", "cable_layer_model", "thermal_curve_processing")}
     model_kw = {k: kw.pop(k) for k in list(kw) if k in ("transport", "vapour", "vapour_storage", "thermal_liquid", "use_surface", "backfill_init", "gravity",
                                                       "balanced", "refine", "native_init", "e_pot_mm_h", "k_scale", "K_scale", "footprint_correction",
                                                       "vapour_model", "clay_fraction", "conductivity_convention", "property_reference_C",

@@ -1,0 +1,29 @@
+{
+  "accepted": [
+    {
+      "job": "sand_binned_0p005",
+      "key": "candidate_6567f7a5a968668ed0e4a2d6",
+      "t_h": 72.0,
+      "complete": true
+    },
+    {
+      "job": "sand_binned_0p005",
+      "key": "warm_0x1.0000000000000p-2",
+      "t_h": 0.0,
+      "complete": true
+    },
+    {
+      "job": "sand_raw_unique",
+      "key": "candidate_6567f7a5a968668ed0e4a2d6",
+      "t_h": 36.25,
+      "complete": false
+    },
+    {
+      "job": "sand_raw_unique",
+      "key": "warm_0x1.0000000000000p-2",
+      "t_h": 0.0,
+      "complete": true
+    }
+  ],
+  "restore": "Copy active_run_resume subtrees and ACTIVE_REQUESTED_CAMPAIGN.json as REQUESTED_CAMPAIGN.json into a new empty matching full_v2;do not overwrite newer local journals. Original source copies live under full_v2/executed_sources. Use exactly the source-bound worker command."
+}

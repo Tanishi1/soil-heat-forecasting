@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "path": "APPLIED_CONFIG.json",
+      "bytes": 235832,
+      "sha256": "1607a6f2905711d474a07f9b4aa073449709e892500221bb5c971be15124c170"
+    },
+    {
+      "path": "CHECKPOINT.json",
+      "bytes": 797,
+      "sha256": "53e3a677d1b0b9a057cb984f61c731f52e4b103bfa1f3b2d130a5e500ceb8a78"
+    },
+    {
+      "path": "future_journal/candidate_dfd17be03334f8d1c6d2c031/latest.json",
+      "bytes": 328,
+      "sha256": "feb0c7db3fe5b812039edab40d5ca6c9c5269d30cdc85262ad7f890cadb918c7"
+    },
+    {
+      "path": "future_journal/candidate_dfd17be03334f8d1c6d2c031/t_0x1_8080000000000pp7_b107b14c5ba6.json",
+      "bytes": 1197286,
+      "sha256": "9c68541cb002b852987ace46522c7c0fff5d144471704657498bc4e4b3bb92d2"
+    },
+    {
+      "path": "future_journal/candidate_dfd17be03334f8d1c6d2c031/t_0x1_8080000000000pp7_b107b14c5ba6.npz",
+      "bytes": 1022663,
+      "sha256": "4755338e4e673a36a2855d1cc9a6ead1cc180af2c18107afdc7be38a77f6f526"
+    },
+    {
+      "path": "future_journal/identity.json",
+      "bytes": 9202,
+      "sha256": "5bfdf7d96efa717a61fdc499e4a2c569e0b4a999d38d57da0016a74c66b04643"
+    },
+    {
+      "path": "LIVE_STATUS.json",
+      "bytes": 69,
+      "sha256": "68589080b9cf019d6195c4479c641a7bd3cf6b824028b821495114daf99d1f4b"
+    },
+    {
+      "path": "REQUEST.json",
+      "bytes": 7627,
+      "sha256": "65f7485e593d7e1f0cc5d2d9fd9a0f2e76aac18585318943408aeea1b1e5e78b"
+    },
+    {
+      "path": "warm_journal/identity.json",
+      "bytes": 9132,
+      "sha256": "16b0c2aac0ec73769bb4a403a2044e14a6ab4fe59e6d500c81a6af697a58c351"
+    },
+    {
+      "path": "warm_journal/warm_0x1.0000000000000p-2/latest.json",
+      "bytes": 300,
+      "sha256": "ee6e53c48844acae27820450c456653e73713ada6c7fb597ba17605d955c5b6c"
+    },
+    {
+      "path": "warm_journal/warm_0x1.0000000000000p-2/t_0x0_0pp0_3c8257ac8a89.json",
+      "bytes": 392941,
+      "sha256": "7ee3dda8eee7ea801d17a321266aa1b88109c6225ac4fcc558c0db674ac83c7b"
+    },
+    {
+      "path": "warm_journal/warm_0x1.0000000000000p-2/t_0x0_0pp0_3c8257ac8a89.npz",
+      "bytes": 366523,
+      "sha256": "862174cf622d9a2867a2f1ec5ba6d7c89c930873d83bdd808fae0debacbe0167"
+    }
+  ],
+  "file_count": 12
+}

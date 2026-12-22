@@ -1,0 +1,7 @@
+id,material,processing,nodes,completed_h,cpu_s,error,full_horizon_metrics,status,wall_s
+sand_binned_0p005,sand,binned_0p005,2400,,0.0,"TypeError(""make_model() got an unexpected keyword argument 'conductor_capacity_basis'"")",,failed_or_refused,0.0
+sand_raw_unique,sand,raw_unique,2400,,0.0,"TypeError(""make_model() got an unexpected keyword argument 'conductor_capacity_basis'"")",,failed_or_refused,0.0
+silt_binned_0p005,silt,binned_0p005,2400,,0.0,"TypeError(""make_model() got an unexpected keyword argument 'conductor_capacity_basis'"")",,failed_or_refused,0.0
+silt_raw_unique,silt,raw_unique,2400,,0.0,"TypeError(""make_model() got an unexpected keyword argument 'conductor_capacity_basis'"")",,failed_or_refused,0.0
+loam_binned_0p005,loam,binned_0p005,2400,,0.0,"TypeError(""make_model() got an unexpected keyword argument 'conductor_capacity_basis'"")",,failed_or_refused,0.0
+loam_raw_unique,loam,raw_unique,2400,,0.0,"TypeError(""make_model() got an unexpected keyword argument 'conductor_capacity_basis'"")",,failed_or_refused,0.0

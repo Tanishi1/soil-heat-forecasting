@@ -1,0 +1,9 @@
+{
+  "arrays_and_metadata_compared": 74,
+  "all_bitwise_equal": true,
+  "scope": "All four default curves; three material configurations, property tables and four conserved coupled steps per material. Not a full840h rerun.",
+  "files": {
+    "current_default.npz": "2290b717086556f78f73598f979babad6d4f98b3940632711bfcb6c1e4e4deed",
+    "frozen_default.npz": "2290b717086556f78f73598f979babad6d4f98b3940632711bfcb6c1e4e4deed"
+  }
+}

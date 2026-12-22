@@ -1,0 +1,1 @@
+Initial targeted gate: 1 failed,19 passed. New test read raw.last_diag; CoupledModel.step returns its diagnostics dictionary. Corrected the test to use the returned dictionary. No numerical code or criteria changed to address this failure.

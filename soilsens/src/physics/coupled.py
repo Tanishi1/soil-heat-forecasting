@@ -104,7 +104,7 @@ class PropertyTables:
         reason = np.full(theta.shape, "", dtype="<U12")
         c = self.materials[name]["conductivity"]
         if c["type"] == "measured_curve":
-            xs, _ = R.measured_curve(c["dataset_material_id"])
+            xs, _ = R.measured_curve(c["dataset_material_id"], c.get("processing", "binned_0p005"))
             lo = 0. if c.get("dry_extension") == "constant_to_zero" else xs[0]
             reason[theta < lo] = "dry_range"
             reason[theta > xs[-1]] = "wet_range"
@@ -207,6 +207,11 @@ class CoupledModel:
                     if ref not in hydraulic_map:
                         raise KeyError(f"no hydraulic material mapped for configuration material {ref!r}")
                     names[i, j] = hydraulic_map[ref]
+        processing = {name: cfg["materials"][name]["conductivity"].get("processing", "binned_0p005")
+                      for name in self.ground_materials
+                      if cfg["materials"][name]["conductivity"].get("type") == "measured_curve"}
+        if any(value != "binned_0p005" for value in processing.values()):
+            self.physical_options["thermal_curve_processing"] = processing
         self.hmat = hydraulic_materials
         self.tables = PropertyTables(cfg["materials"])
         ls = cfg["local_state"]
@@ -475,10 +480,10 @@ class CoupledModel:
         for name,material in self.cfg["materials"].items():
             closure=material.get("conductivity",{})
             if closure.get("dry_extension")=="constant_to_zero":
-                lower=R.measured_curve(closure["dataset_material_id"])[0][0]
+                lower=R.measured_curve(closure["dataset_material_id"], closure.get("processing", "binned_0p005"))[0][0]
                 dry_cells+=int(((self.th.mat==name)&self.ground&(self.hy.theta<lower)).sum())
             if closure.get("type")=="measured_curve" and closure.get("gap_policy")=="interpolate_labelled":
-                xs,_=R.measured_curve(closure["dataset_material_id"])
+                xs,_=R.measured_curve(closure["dataset_material_id"], closure.get("processing", "binned_0p005"))
                 theta=self.hy.theta[(self.th.mat==name)&self.ground]
                 j=np.clip(np.searchsorted(xs,theta),1,len(xs)-1)
                 gap_cells+=int(((theta>xs[j-1])&(theta<xs[j])&(np.diff(xs)[j-1]>R.GAP_PTS)).sum())

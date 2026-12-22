@@ -1,0 +1,7 @@
+COMPLETED sand_binned_0p005 {"status": "failed_or_refused", "error": "TypeError(\"make_model() got an unexpected keyword argument 'conductor_capacity_basis'\")", "completed_h": null, "cpu_s": 0.0, "wall_s": 0.0, "full_horizon_metrics": null}
+COMPLETED sand_raw_unique {"status": "failed_or_refused", "error": "TypeError(\"make_model() got an unexpected keyword argument 'conductor_capacity_basis'\")", "completed_h": null, "cpu_s": 0.0, "wall_s": 0.0, "full_horizon_metrics": null}
+COMPLETED silt_binned_0p005 {"status": "failed_or_refused", "error": "TypeError(\"make_model() got an unexpected keyword argument 'conductor_capacity_basis'\")", "completed_h": null, "cpu_s": 0.0, "wall_s": 0.0, "full_horizon_metrics": null}
+COMPLETED silt_raw_unique {"status": "failed_or_refused", "error": "TypeError(\"make_model() got an unexpected keyword argument 'conductor_capacity_basis'\")", "completed_h": null, "cpu_s": 0.0, "wall_s": 0.0, "full_horizon_metrics": null}
+COMPLETED loam_binned_0p005 {"status": "failed_or_refused", "error": "TypeError(\"make_model() got an unexpected keyword argument 'conductor_capacity_basis'\")", "completed_h": null, "cpu_s": 0.0, "wall_s": 0.0, "full_horizon_metrics": null}
+COMPLETED loam_raw_unique {"status": "failed_or_refused", "error": "TypeError(\"make_model() got an unexpected keyword argument 'conductor_capacity_basis'\")", "completed_h": null, "cpu_s": 0.0, "wall_s": 0.0, "full_horizon_metrics": null}
+CAMPAIGN_TERMINAL
