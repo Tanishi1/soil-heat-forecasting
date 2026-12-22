@@ -1,0 +1,2 @@
+VERIFIED resume_warm_v1 from -23.75 final state/primary trajectory exact
+VERIFIED resume_future_v1 from 0.25 final state/primary trajectory exact

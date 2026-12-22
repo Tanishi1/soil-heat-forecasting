@@ -1,0 +1,24 @@
+{
+  "horizon_h": 24.0,
+  "warm_h": 96.0,
+  "all_primary_observables_bitwise_equal": [
+    "t_h",
+    "T_sheath_C",
+    "T_conductor_max_C",
+    "theta_probe",
+    "theta_probe_min",
+    "T_probe_C",
+    "theta_min"
+  ],
+  "final_physical_arrays_bitwise_equal": [
+    "T",
+    "theta",
+    "u",
+    "t_h",
+    "water_in",
+    "balance",
+    "balanced"
+  ],
+  "new_journals_preserve_warm_and_future_separately": true,
+  "scope": "Matched pilot verifies all seven common primary observables and complete final physical state. Earlier per-sector trace columns are not claimed to be emitted by this recorder;angular node states remain saved. Not an independent experiment."
+}

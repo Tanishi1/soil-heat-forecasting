@@ -16,7 +16,7 @@
       "verified_search_table": "soilsens/results/corrective_research/stage1/COPPER_SEARCH_VERIFIED.csv"
     },
     "2": {
-      "status": "337_tests_three840h_controls_complete_material_stage_open",
+      "status": "340_tests_coarse840h_complete_frozen_fine_reference_active_stage2_open",
       "path": "soilsens/results/corrective_research/stage2",
       "endpoint_report_sha256": "aec9b6f1215d08d6b46c1970de2704912dfe5bd65d2a888475c7ecd8b11d5a06",
       "conductivity_campaign": "soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json",
@@ -120,7 +120,28 @@
         "artifact_manifest_sha256": "5843be23eeb566bc7357403181fa779983a2c5a15f9d83568f53581c4895171d"
       },
       "production_bounds": "soilsens/results/corrective_research/stage2/constitutive_resolution/production_bounds_v1/VERIFICATION.json",
-      "thermal_processing": "soilsens/results/corrective_research/stage2/thermal_curve_processing/probe_v1/VERIFIED.json"
+      "thermal_processing": "soilsens/results/corrective_research/stage2/thermal_curve_processing/probe_v1/VERIFIED.json",
+      "fine_reference": {
+        "status": "active",
+        "protocol": "soilsens/results/corrective_research/stage2/drying_reference/REFERENCE_RUN_AND_RESUME.md",
+        "snapshot": "soilsens/results/corrective_research/stage2/drying_reference/FROZEN_PROJECT_MANIFEST.json",
+        "snapshot_sha256": "41ecd858859929aba68f867464bc7fd13cca653f4c95695af78e5ca6caf675d0",
+        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/checkpoint_001/CHECKPOINT.json",
+        "accepted": [
+          {
+            "phase": "warm_journal",
+            "t_h": 0.0,
+            "complete": true,
+            "state_sha256": "862174cf622d9a2867a2f1ec5ba6d7c89c930873d83bdd808fae0debacbe0167"
+          },
+          {
+            "phase": "future_journal",
+            "t_h": 24.25,
+            "complete": false,
+            "state_sha256": "fbbb459158c74e5b688fea9ef4acd489383f6a75efc1cbf6bbcfc93fdcb50f53"
+          }
+        ]
+      }
     }
   },
   "historical_evidence": "Preserved in original paths and reference Git index; not overwritten or silently relabelled as corrected results."

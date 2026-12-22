@@ -155,7 +155,7 @@
     "C016 explicit conductivity/provenance or refusal for missing-K materials"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "337 live tests;3 completed840h controls;source support exposure;97 frozen inputs unchanged",
+  "verification": "340 live tests;3 complete coarse840h controls;exact pilot and phase recovery;isolated fine reference active",
   "available_verified_alternatives": {
     "integrated_capacity": {
       "version": "porous_integrated_cs20_70_v1",
@@ -177,5 +177,6 @@
   "laboratory_only_alternatives": {
     "PDI": "Implemented and constitutively verified;not integrated/enabled.Only corrected_results0.5 is current diagnostic evidence;see pdi_laboratory/LABORATORY_RESULTS.md"
   },
-  "full_drying_controls": "drying_exposure/DRYING_EXPOSURE_RESULTS.md"
+  "full_drying_controls": "drying_exposure/DRYING_EXPOSURE_RESULTS.md",
+  "fine_reference": "drying_reference/REFERENCE_RUN_AND_RESUME.md"
 }

@@ -1,0 +1,101 @@
+{
+  "results": [
+    {
+      "case": "resume_warm_v1",
+      "resumed_h": -23.75,
+      "final_arrays": {
+        "T": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "theta": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "u": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "t_h": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "water_in": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "balance": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "balanced": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        }
+      },
+      "all_final_arrays_bitwise_equal": true,
+      "canonical_trajectory_values_exact": true,
+      "warm_reused": [
+        {
+          "complete": false,
+          "key": "warm_0x1.0000000000000p-2",
+          "t_h": -23.75
+        }
+      ],
+      "future_reused": [],
+      "scope": "Restartverification only;not an independent material experiment."
+    },
+    {
+      "case": "resume_future_v1",
+      "resumed_h": 0.25,
+      "final_arrays": {
+        "T": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "theta": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "u": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "t_h": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "water_in": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "balance": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        },
+        "balanced": {
+          "exact_bytes": true,
+          "max_abs_difference": 0.0
+        }
+      },
+      "all_final_arrays_bitwise_equal": true,
+      "canonical_trajectory_values_exact": true,
+      "warm_reused": [
+        {
+          "complete": true,
+          "key": "warm_0x1.0000000000000p-2",
+          "t_h": 0.0
+        }
+      ],
+      "future_reused": [
+        {
+          "complete": false,
+          "key": "candidate_2732c2d6a053a0abc440a7bb",
+          "t_h": 0.25
+        }
+      ],
+      "scope": "Restartverification only;not an independent material experiment."
+    }
+  ],
+  "worker_source_sha256": "73580e05017c8b158a22ddd377950dd6b6a8c179aac2e974c6be66d98719eb1a"
+}

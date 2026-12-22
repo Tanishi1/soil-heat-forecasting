@@ -119,3 +119,10 @@ soilsens/results/corrective_research/stage2/thermal_curve_processing/** -text wh
 soilsens/results/corrective_research/stage2/constitutive_resolution/production_bounds_v1/** -text whitespace=cr-at-eol
 soilsens/results/corrective_research/stage2/constitutive_resolution/production_bounds_v1_stdout.txt -text whitespace=cr-at-eol
 soilsens/results/corrective_research/stage2/constitutive_resolution/thermal_processing_probe_stdout.txt -text whitespace=cr-at-eol
+soilsens/results/corrective_research/stage2/drying_reference/** -text whitespace=cr-at-eol
+soilsens/results/corrective_research/stage2/drying_exposure/reference_pilot_stdout.txt -text whitespace=cr-at-eol
+soilsens/scripts/darmstadt_reference_worker.py -text whitespace=cr-at-eol
+soilsens/scripts/freeze_darmstadt_reference.py -text whitespace=cr-at-eol
+soilsens/scripts/verify_reference_phase_resume.py -text whitespace=cr-at-eol
+soilsens/scripts/record_reference_checkpoint.py -text whitespace=cr-at-eol
+soilsens/tests/test_darmstadt_reference_rms.py -text whitespace=cr-at-eol

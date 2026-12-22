@@ -45,3 +45,5 @@ proposal/notes/V4_Q14_literature_section.md
 
 # Runtime OS locks contain no scientific result/state.
 soilsens/results/corrective_research/stage2/drying_exposure/full_v1/*/worker.lock
+
+soilsens/results/corrective_research/stage2/drying_reference/**/worker.lock
