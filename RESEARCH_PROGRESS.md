@@ -1,5 +1,13 @@
 # Corrective research progress
 
+## Complete source-exact controls;two active840h revalidations
+
+All12 matched96h+72h electrical controls are COMPLETE:two thermal source-processing methods across sand,silt,loam under both old and source-exact lookup. The accepted source-exact numerical correction changes a complete72h conductor trajectory by at most0.00289699108C and near-cable moisture by at most2.53780317e-08m3/m3 within these controls. This is a small numerical correction,not an explanation or experimental validation of Darmstadt discrepancies.
+
+368 full-suite tests,24 zero-discrepancy source-relation probes and8 real runner smokes remain verified. The final source-exact raw-minus-binned peak changes are+0.031726C(sand),+0.001679C(silt),+0.008694C(loam). No processing option is selected from these cable outputs;historical0.005 binning remains an exposed assumption. Material-specific hydraulic closures and all acceptance guards are preserved. All97 frozen numerical inputs remain unchanged;GRU weights/scalers/predictions are not retrained or replaced.
+
+Two separately source-frozen840h runs are ACTIVE. Original fine numerical control:complete96h warm-up and accepted assessment336.25h in checkpoint_004. Source-exact fine replay:accepted thermal prehistory t=-71.75h(24.25/96h) in exact_lookup_v2/checkpoint_002. These are captured durable times,not live in-memory times;do not score them as complete840h runs or mix their states. The new replay freezes85 source/input files at1fa8acca;its RUN_AND_RESUME.md gives the exact command. Both preserve accepted24h journal generations automatically;resume only if the corresponding worker has exited. Stage2 remains OPEN;loam/silt material consistency,Pierre,measurement convention,prehistory and rainfall/front discrepancies are unresolved. No main merge or UI changes.
+
 ## Source-exact lookup;368-test checkpoint
 
 The measured thermal-conductivity relation is now evaluated directly at its configured piecewise-linear source knots(PROPERTY_LOOKUP_VERSION=measured_source_relation_exact_v4). This removes the additional uniform-grid interpolation,which changed values at interior source knots. Source endpoints,gap refusals,dry-extension declarations,moisture observations,electrical losses,hydraulic capillary exponent0.5 and conservation guards are unchanged. Auxiliary capacity/Johansen lookup remains separately identifiable.

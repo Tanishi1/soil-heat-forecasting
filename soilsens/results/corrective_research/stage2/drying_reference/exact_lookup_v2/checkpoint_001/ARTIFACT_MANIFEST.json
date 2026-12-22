@@ -1,0 +1,45 @@
+{
+  "files": [
+    {
+      "path": "APPLIED_CONFIG.json",
+      "bytes": 235835,
+      "sha256": "fda1061dba2a584a1bdf8cf11607a71f18e3c6059d74a8a03e7a784783919491"
+    },
+    {
+      "path": "CHECKPOINT.json",
+      "bytes": 670,
+      "sha256": "d8f73da238b88a4ead06e5769a46e38a8f8b09f63cec5b86f09a7d8a72f241b3"
+    },
+    {
+      "path": "LIVE_STATUS.json",
+      "bytes": 62,
+      "sha256": "77b33f9b6fdfb246f56cfbf38336b92f6a923210c94fc17ce6b930f94e1312b1"
+    },
+    {
+      "path": "REQUEST.json",
+      "bytes": 7627,
+      "sha256": "9d8683b78d9801e1f481f28832d4233b1fe1d0ce0f26d7ac4ff163e2f1836484"
+    },
+    {
+      "path": "warm_journal/identity.json",
+      "bytes": 9135,
+      "sha256": "265757d69abdb2ac111d10c3c23612cfee0e3d3b8435fac7c3251c4e27479f63"
+    },
+    {
+      "path": "warm_journal/warm_0x1.0000000000000p-2/latest.json",
+      "bytes": 330,
+      "sha256": "8a316fe5d0860b1460f53badba9bf81f2351bed834b0510db4c8b062556b0ebc"
+    },
+    {
+      "path": "warm_journal/warm_0x1.0000000000000p-2/t_m0x1_7f00000000000pp6_78dfe95e1765.json",
+      "bytes": 1572,
+      "sha256": "98d79d91043bc0de68dce4988b86b5170ad63d5c55606557edd5900f79c97c06"
+    },
+    {
+      "path": "warm_journal/warm_0x1.0000000000000p-2/t_m0x1_7f00000000000pp6_78dfe95e1765.npz",
+      "bytes": 185347,
+      "sha256": "b9ad260f035943f383032e3989902a38d59572273713abdc0141f7a057908b12"
+    }
+  ],
+  "file_count": 8
+}

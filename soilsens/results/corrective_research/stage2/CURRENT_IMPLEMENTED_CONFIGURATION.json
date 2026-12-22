@@ -155,7 +155,7 @@
     "C016 explicit conductivity/provenance or refusal for missing-K materials"
   ],
   "primary_evidence_not_retrained": "Frozen GRUr checkpoints/scalers/predictions unchanged",
-  "verification": "368 live tests;24 exact measured-conductivity proofs;8 executable runner smokes;6 full historical-processing controls;new-version controls active;97 frozen inputs unchanged",
+  "verification": "368 tests;12 complete material controls;24 exact relation probes;8 runner smokes;97 immutable inputs;two840h revalidations active",
   "available_verified_alternatives": {
     "integrated_capacity": {
       "version": "porous_integrated_cs20_70_v1",
@@ -184,14 +184,16 @@
     "alternative": "raw_unique",
     "status": "optional verified source-processing sensitivity;not selected by cable MAE",
     "integration": "measured conductivity schema;installation/case builder;radial and coupled properties;assessment service;study profiles pin historical processing",
-    "full_controls": "thermal_curve_processing/full_v2",
-    "tests": 348
+    "full_controls": "12 complete across two numerical versions;see COMPLETE_THERMAL_CONTROLS.md",
+    "tests": 368
   },
   "property_lookup": {
     "version": "measured_source_relation_exact_v4",
     "measured_conductivity": "direct configured piecewise-linear source interpolation",
     "capacity_and_Johansen": "Existing auxiliary lookup and exact support fallbacks retained",
     "historical": "raw_endpoints_exact_support_v3 results remain separate",
-    "revalidation": "thermal_curve_processing/full_v3_exact plus separate source-frozen full840h pair"
+    "revalidation": "thermal_curve_processing/full_v3_exact plus separate source-frozen full840h pair",
+    "matched_maximum_temperature_effect_C": 0.0028969910841709634,
+    "status": "implemented_verified_integrated_enabled;paired840h_revalidation_active"
   }
 }

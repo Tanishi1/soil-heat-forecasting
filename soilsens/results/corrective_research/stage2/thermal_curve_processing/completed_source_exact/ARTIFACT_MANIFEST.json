@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "path": "EXACT_VS_LEGACY_LOOKUP_DIFFERENCES.csv",
+      "bytes": 1369,
+      "sha256": "124d44fe8ab5b80493c974671221b228e7ef37688b7778ccb60a0a2bee007aae"
+    },
+    {
+      "path": "SOURCE_EXACT_PROCESSING_DIFFERENCES.csv",
+      "bytes": 1071,
+      "sha256": "11ae0ad860eebd8c1d1dec79e99e510e5ff9fac847a86a4bfc5e0ee27becf825"
+    },
+    {
+      "path": "VERIFIED.json",
+      "bytes": 10110,
+      "sha256": "ec0b35b03f5701750f32b5265b5ad3350f209c88449bc2111f16de835f700bc1"
+    },
+    {
+      "path": "verified_sources/soilsens/scripts/finalize_thermal_lookup_controls.py",
+      "bytes": 11095,
+      "sha256": "0752ab4c4fbc5f83f42afefb9ef67da50034694e8b5e6a4fa4619f8a4db744de"
+    }
+  ],
+  "file_count": 4
+}

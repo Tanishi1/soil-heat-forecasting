@@ -1,0 +1,13 @@
+{
+  "module_origins": {
+    "coupled": "soilsens/src/physics/coupled.py",
+    "hydro": "soilsens/src/physics/hydro.py",
+    "surface": "soilsens/src/physics/surface.py",
+    "checkpoint_store": "soilsens/src/assessment/search_checkpoint.py",
+    "Darmstadt": "proposal/code/07_local_ground_model/reconstruct_darmstadt.py",
+    "thermal2d": "proposal/code/07_local_ground_model/cross_section_thermal_solver.py",
+    "radial": "proposal/code/07_local_ground_model/radial_thermal_solver.py"
+  },
+  "input_files_verified": 8,
+  "source_files": 46
+}

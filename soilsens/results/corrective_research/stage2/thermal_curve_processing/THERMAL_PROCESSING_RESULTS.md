@@ -1,3 +1,7 @@
+## Latest terminal-control checkpoint
+
+All12 material controls are now complete;read COMPLETE_THERMAL_CONTROLS.md. Both840h replays remain active with separate numerical-version provenance. The records below describe their earlier capture times.
+
 # Current continuation status
 
 The six controls described below are now complete at full_v2/comparison_v2. Their numerical lookup is historical;read EXACT_LOOKUP_RESULTS.md for the adopted source-exact correction and separate targeted revalidation.

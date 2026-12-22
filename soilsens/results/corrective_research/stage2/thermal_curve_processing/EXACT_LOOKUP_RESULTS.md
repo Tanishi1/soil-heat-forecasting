@@ -1,3 +1,7 @@
+## Latest terminal-control checkpoint
+
+All12 material controls are now complete;read COMPLETE_THERMAL_CONTROLS.md. Both840h replays remain active with separate numerical-version provenance. The records below describe their earlier capture times.
+
 # Source-exact measured conductivity and material-transfer controls
 
 The conductivity acceleration table introduced a second interpolation of the already configured source curve. At1500 nodes,the maximum sand discrepancy was0.186% for the historical binned relation and1.068% for raw unique theta;silt raw reached1.097%,FBF raw1.211%. Raw sand's3000-node maximum was larger than at1500 because irregular source-knot alignment need not give monotone error reduction. Direct vectorized interpolation of the measured relation removes this avoidable approximation without estimating a physical parameter or selecting a cable score.

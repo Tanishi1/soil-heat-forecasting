@@ -16,7 +16,7 @@
       "verified_search_table": "soilsens/results/corrective_research/stage1/COPPER_SEARCH_VERIFIED.csv"
     },
     "2": {
-      "status": "368_tests_source_exact_lookup_verified_complete_processing_controls_targeted_revalidation_active_stage2_open",
+      "status": "368_tests_12_material_controls_complete_two_source_frozen840h_revalidations_active_stage2_open",
       "path": "soilsens/results/corrective_research/stage2",
       "endpoint_report_sha256": "aec9b6f1215d08d6b46c1970de2704912dfe5bd65d2a888475c7ecd8b11d5a06",
       "conductivity_campaign": "soilsens/results/corrective_research/stage2/C005_v3/REQUESTED_CAMPAIGN.json",
@@ -121,7 +121,7 @@
       },
       "production_bounds": "soilsens/results/corrective_research/stage2/constitutive_resolution/production_bounds_v1/VERIFICATION.json",
       "thermal_processing": {
-        "status": "6_old_lookup_controls_complete_source_exact_correction_verified_revalidation_active",
+        "status": "12_full_controls_complete_840h_pair_active",
         "report": "soilsens/results/corrective_research/stage2/thermal_curve_processing/EXACT_LOOKUP_RESULTS.md",
         "request": "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/REQUESTED_CAMPAIGN.json",
         "request_sha256": "590a0c3e19fbf25ccc83b9af00e24f80d0de0bb4d80e693ec631ea553520f9e1",
@@ -134,16 +134,21 @@
         "runner_smokes_ok": 8,
         "corrected_controls_at_capture": {
           "requested": 6,
-          "successful": 3,
-          "terminal": 3
-        }
+          "successful": 6,
+          "terminal": 6
+        },
+        "final_control_report": "soilsens/results/corrective_research/stage2/thermal_curve_processing/COMPLETE_THERMAL_CONTROLS.md",
+        "completed_controls": 12,
+        "corrected_controls": 6,
+        "maximum_lookup_trajectory_change_C": 0.0028969910841709634,
+        "source_exact_lookup_adopted": true
       },
       "fine_reference": {
         "status": "active",
         "protocol": "soilsens/results/corrective_research/stage2/drying_reference/REFERENCE_RUN_AND_RESUME.md",
         "snapshot": "soilsens/results/corrective_research/stage2/drying_reference/FROZEN_PROJECT_MANIFEST.json",
         "snapshot_sha256": "41ecd858859929aba68f867464bc7fd13cca653f4c95695af78e5ca6caf675d0",
-        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/checkpoint_003/CHECKPOINT.json",
+        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/checkpoint_004/CHECKPOINT.json",
         "accepted": [
           {
             "phase": "warm_journal",
@@ -153,12 +158,27 @@
           },
           {
             "phase": "future_journal",
-            "t_h": 288.25,
+            "t_h": 336.25,
             "complete": false,
-            "state_sha256": "6b9b7bd9ebeb9b51ad5c02fd3d8b8a83640ffef2c6b89ec6dd842b75324be463"
+            "state_sha256": "7bc0651aff76747d8f81dd1dd697cf1792646abc82a47d48eba2af75679246cb"
           }
         ],
         "numerical_version": "raw_endpoints_exact_support_v3;historical fine control,not source-exact-v4"
+      },
+      "source_exact_fine_reference": {
+        "status": "active",
+        "source_manifest": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/FROZEN_PROJECT_MANIFEST.json",
+        "source_manifest_sha256": "da7a72f52dc5e4f2a57d778d1444a61482c8224c4b5909b58fe1580b6b77dbb3",
+        "checkpoint": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/checkpoint_002/CHECKPOINT.json",
+        "accepted": [
+          {
+            "phase": "warm_journal",
+            "t_h": -71.75,
+            "complete": false,
+            "state_sha256": "35ad59d8432fa54c2e4669016406c9032d631409991299b81cf11732a123cecf"
+          }
+        ],
+        "resume": "soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/RUN_AND_RESUME.md"
       }
     }
   },

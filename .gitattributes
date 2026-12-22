@@ -140,3 +140,5 @@ soilsens/tests/test_campaign_profile_contracts.py -text whitespace=cr-at-eol
 soilsens/tests/test_exact_measured_lookup.py -text whitespace=cr-at-eol
 soilsens/results/corrective_research/stage2/thermal_curve_processing/**/*.svg -diff -whitespace
 soilsens/results/corrective_research/stage2/thermal_curve_processing/verification_v1/*.txt -whitespace
+soilsens/scripts/finalize_thermal_lookup_controls.py -text whitespace=cr-at-eol
+soilsens/results/corrective_research/stage2/drying_reference/exact_lookup_v2/execution_tree/** -whitespace

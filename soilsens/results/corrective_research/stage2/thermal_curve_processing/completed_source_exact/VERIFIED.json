@@ -1,0 +1,83 @@
+{
+  "full_controls": 12,
+  "source_exact_controls": 6,
+  "tests": 368,
+  "maximum_lookup_change_C": 0.0028969910841709634,
+  "maximum_lookup_theta_change": 2.5378031703882087e-08,
+  "unchanged_physical_configs": true,
+  "source_binding_verified": true,
+  "source_results": {
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_binned_0p005/COMPLETED.json": "6875b6b8b12c9a8bf927906abfbf878305d0ebf60469b090d247e4da16d1a427",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_binned_0p005/request.json": "3831c879a120bde50daead752af971e682edf1cbd700d62cd9465ddb69f10a2d",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_binned_0p005/trajectory.csv": "fb76a3dca8597f4bd1f0594f3ee4c4701372a8857be3035e35fe44b09822b9a7",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_binned_0p005/warmup.csv": "55633ed75ae1497271c57e83cc9b160bd4235716e7c891d72dac67239ec7801e",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/sand_binned_0p005/COMPLETED.json": "7f7be95675700bbcbd716859e8c788638d3dd38e3a30106ea3fb1c5e4aadc97e",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/sand_binned_0p005/request.json": "f95d51bdeeda0d279f8ccf53f3eee00d6b28b65c7b2af2276021ac3d5df8ae16",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/sand_binned_0p005/trajectory.csv": "7a2d04794bcb0e95081b988cea5f4f4bd00bfe6bc975415c2d1dec1c6223efce",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/sand_binned_0p005/warmup.csv": "b9e5fda1c736a8fa10c5868b1b0a65a905135d251d3c26c49e5d2cea1963eecb",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_raw_unique/COMPLETED.json": "87620fc3b155ac3e90bd8de9defcefa0ff5b36c7d427e3d70b3e9ba5d536381c",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_raw_unique/request.json": "87f2055944574045bd747eb3c40bc44a992417675bbe5f284ec785a9851c3f1f",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_raw_unique/trajectory.csv": "95f4547bcb6a3b40da312a67f68d4b763c8c64990df8c31ef593b886ee514972",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/sand_raw_unique/warmup.csv": "14c62b310223d8537e7056e36a8570bf456944bc6d8e793e83135bca3416c164",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/sand_raw_unique/COMPLETED.json": "c8ddfb701211bd1fd8b556f772d4fb35e6ad8639cc1ebff374d2996beca51952",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/sand_raw_unique/request.json": "5c60da1960b90597172c8ce5ba557d45524fbbb2dbd3b17c54209d37fc023c6f",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/sand_raw_unique/trajectory.csv": "5083d0acf650622d8f27890b3f7068a13f7c23d1b688b954b93fb6ffadfbb2d2",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/sand_raw_unique/warmup.csv": "e22bd1ecc289aaba508116fcf74fad6b07eeab94cbe3de0d6280a3cd7e6104dd",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_binned_0p005/COMPLETED.json": "e174883a311d60dea1a398187b9b31d12f19c25b13e44f82a842ecda1499b806",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_binned_0p005/request.json": "a44eab0f6944442ee9758a180762d940b635804d9c52391aef31320ada2eab49",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_binned_0p005/trajectory.csv": "a97e9119560b471bd459728df3d8b82f385719962279cb9a0c8ec825b8649a17",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_binned_0p005/warmup.csv": "ecab4aae962a237c9e96c9d97c9e9ceae7c5ffa795e77a89add4dc8a83ee6373",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/silt_binned_0p005/COMPLETED.json": "daec048cd0a17704e24942faa66f769bd97b689644860027fe15031983041920",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/silt_binned_0p005/request.json": "a9e6aff71fadee2b17bbfe2b579fd054322d0f872fa42e8a8cfa4c3e546cd9f7",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/silt_binned_0p005/trajectory.csv": "40f5d9b6868e9da15ec58999c197000191933f028d97c00e74a1f7669ca1854b",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/silt_binned_0p005/warmup.csv": "cb0b0eb2a06b3d77642a8ac5d357ab6001aa032c69191b3949df390372046b64",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_raw_unique/COMPLETED.json": "e4703fa996213d5977523b1bb95715bfe4d35f0300f60873d791c2349a4db460",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_raw_unique/request.json": "b3e08606c45fb50a48b561204ef3185e0a482db136558ddcd7db05f4fbb25bf9",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_raw_unique/trajectory.csv": "477a217e126bb3b2e5da1623689a65f418bb709895d7a54a9cb887380b6a03e5",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/silt_raw_unique/warmup.csv": "4e2acaddd472720c48bec8afed60ad8b66c631531818e8dc00237ff8e4a3582c",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/silt_raw_unique/COMPLETED.json": "e270fec5f8bdfa0f9bb81fb50921202e9762da812e041334fbc8c5aca8097e72",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/silt_raw_unique/request.json": "cc8f9d71276e3dfbdfe3061312292d0831f6827df4d785e0b27dcf2019523d64",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/silt_raw_unique/trajectory.csv": "3cfc6608381a9b1912db020855915fcc141985d2ca7a094f1a51e413fcab7b98",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/silt_raw_unique/warmup.csv": "dbc0d1611ce88ed941a18e72e605bd7d047ef6063ed2a4a76f15d3735a09be4c",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_binned_0p005/COMPLETED.json": "6d4f6786ab18b0438b865561e5cc844bbb4e9484ac5802222899c5397447642b",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_binned_0p005/request.json": "8d1e81fed4a447ee82208189fb8c0d1e8ce8c1f46aabab8a29ab552cf07195ef",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_binned_0p005/trajectory.csv": "cf27e794fd9d4bd0fa47e7ba04a84e9f7a9c9dcf9f3797968eca68214bbb6632",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_binned_0p005/warmup.csv": "13ea768dcef9ebfce43d3212c44b0ca46675738e8689e200f5b2fff1f218fa80",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/loam_binned_0p005/COMPLETED.json": "3d7deb7cc0f8e2dd98fedae3d18d60413bef25e4b1c70915e3cd12216f90cd57",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/loam_binned_0p005/request.json": "10a2c0cbd824d39915d28d4b4ffdd054ac0ae1582dd888987ed842be4905e39f",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/loam_binned_0p005/trajectory.csv": "a3e1d1e48dc544c5930a7345ca79d9da46b9a3a0239cc089d403f2aea0a34877",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/loam_binned_0p005/warmup.csv": "e1346a6281ce071106cbe7dc3768976a5e0323a9451a54e7c93c111dd3644f79",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_raw_unique/COMPLETED.json": "f9784c8cd9f9e63380cdd992567919606094d83de8f7c936a91d5fa26b75fc4e",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_raw_unique/request.json": "893a2b0fa44786fd37a365bb427c29645d220462e37223fa0c0f75b814b9e390",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_raw_unique/trajectory.csv": "29f6e5eb9453fe068afd7c9b260405947f43817bd678e7f69f057f62e69ebe8c",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v2/loam_raw_unique/warmup.csv": "41c53cd5061becd9a72f79a0da955c7f8349bbae1a7345ea87c488a6cf0505b4",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/loam_raw_unique/COMPLETED.json": "df46f56a926005febfa344de9b93440ce93c24ac777f19cd37b104886387d0ab",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/loam_raw_unique/request.json": "9b51cfbd36b83af0ec1093bb4b3b46852bf690ebfbffe257ec41278eee2fa624",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/loam_raw_unique/trajectory.csv": "483c21650f78cd81429a6f1356890ab248ee69b8b3e4ea1160394cf81fcb097d",
+    "soilsens/results/corrective_research/stage2/thermal_curve_processing/full_v3_exact/loam_raw_unique/warmup.csv": "8c2ed74bc69736b6addb2ec171bb4466db1da2ffd3b31b3069d48fcaf0b1920e"
+  },
+  "consolidator_sha256": "0752ab4c4fbc5f83f42afefb9ef67da50034694e8b5e6a4fa4619f8a4db744de",
+  "old_fine_captured": [
+    {
+      "phase": "warm_journal",
+      "t_h": 0.0,
+      "complete": true,
+      "state_sha256": "862174cf622d9a2867a2f1ec5ba6d7c89c930873d83bdd808fae0debacbe0167"
+    },
+    {
+      "phase": "future_journal",
+      "t_h": 336.25,
+      "complete": false,
+      "state_sha256": "7bc0651aff76747d8f81dd1dd697cf1792646abc82a47d48eba2af75679246cb"
+    }
+  ],
+  "new_fine_captured": [
+    {
+      "phase": "warm_journal",
+      "t_h": -71.75,
+      "complete": false,
+      "state_sha256": "35ad59d8432fa54c2e4669016406c9032d631409991299b81cf11732a123cecf"
+    }
+  ],
+  "interpretation": "Complete matched numerical/processing controls;two840h physical revalidations active;no independent field-validation or final freeze."
+}
